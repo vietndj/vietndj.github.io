@@ -3,12 +3,12 @@
  * Do not edit manually. Re-run build_ideas_bank.py to update.
  */
 var FEDU_IDEAS_DATABASE = {
-  "generated_at": "2026-11-30T08:02:01+07:00",
-  "total_scene_items": 516,
-  "total_unique_ideas": 497,
-  "total_active_ideas": 437,
+  "generated_at": "2026-11-30T08:05:31+07:00",
+  "total_scene_items": 518,
+  "total_unique_ideas": 499,
+  "total_active_ideas": 439,
   "total_excluded_ideas": 60,
-  "total_creators": 300,
+  "total_creators": 301,
   "shooting_styles": [
     {
       "id": "walk-and-talk",
@@ -80,7 +80,7 @@ var FEDU_IDEAS_DATABASE = {
     "voice-over": 21,
     "talking-head": 48,
     "storytelling": 44,
-    "dien-anh": 243,
+    "dien-anh": 245,
     "chuyen-canh": 67,
     "theo-nhip-nhac": 0,
     "bts": 2
@@ -171,12 +171,12 @@ var FEDU_IDEAS_DATABASE = {
     "spa-lam-dep": 10,
     "thuong-hieu": 59,
     "thoi-trang": 28,
-    "am-thuc": 41,
+    "am-thuc": 42,
     "du-lich": 59,
     "cong-nghe": 27,
     "kien-truc": 27,
     "the-thao": 6,
-    "ky-thuat-quay": 173,
+    "ky-thuat-quay": 174,
     "ugc": 7
   },
   "x_factors": [
@@ -246,7 +246,7 @@ var FEDU_IDEAS_DATABASE = {
     }
   ],
   "country_stats": {
-    "us_eu": 342,
+    "us_eu": 344,
     "korea": 11,
     "india": 3,
     "japan": 7,
@@ -259,8 +259,8 @@ var FEDU_IDEAS_DATABASE = {
     "ad_bot_count": 5
   },
   "deleted_ids": [
-    "IG_@creator_video_Video_video",
-    "video"
+    "video",
+    "IG_@creator_video_Video_video"
   ],
   "creators_hub": [
     {
@@ -728,6 +728,18 @@ var FEDU_IDEAS_DATABASE = {
       ]
     },
     {
+      "handle": "@tokyodiary365",
+      "name": "Tokyodiary365",
+      "profile_url": "https://www.instagram.com/tokyodiary365/",
+      "video_count": 2,
+      "top_industry": "Bố cục",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40tokyodiary365_DgPk41ypi3r_Nothing_special._Just_an_ordinary_afternoon/shot_01_mid.webp",
+      "video_ids": [
+        "IG_@tokyodiary365_DgPk41ypi3r_Nothing_special._Just_an_ordinary_afternoon",
+        "IG_@tokyodiary365_DfdQmweJaZd_The_beauty_of_an_ordinary_day_in_Tokyo.⁡"
+      ]
+    },
+    {
       "handle": "@slaohuairen",
       "name": "Slaohuairen",
       "profile_url": "https://www.instagram.com/slaohuairen/",
@@ -1100,6 +1112,17 @@ var FEDU_IDEAS_DATABASE = {
       ]
     },
     {
+      "handle": "@bzhvng",
+      "name": "Bzhvng",
+      "profile_url": "https://www.instagram.com/bzhvng/",
+      "video_count": 1,
+      "top_industry": "F&B",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40bzhvng_DgQNIESioy6_A_weekend_away_%40fstoronto_Slow_mornings%2C_good/shot_01_mid.webp",
+      "video_ids": [
+        "IG_@bzhvng_DgQNIESioy6_A_weekend_away_@fstoronto_Slow_mornings,_good"
+      ]
+    },
+    {
       "handle": "@irynas_family_vlog",
       "name": "Irynas_Family_Vlog",
       "profile_url": "https://www.instagram.com/irynas_family_vlog/",
@@ -1295,17 +1318,6 @@ var FEDU_IDEAS_DATABASE = {
       "sample_thumb": "https://media.fedu.vn/images/IG_%40parallax_collective_DfoM-jckn-H_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@parallax_collective_DfoM-jckn-H_Carousel_Analysis"
-      ]
-    },
-    {
-      "handle": "@tokyodiary365",
-      "name": "Tokyodiary365",
-      "profile_url": "https://www.instagram.com/tokyodiary365/",
-      "video_count": 1,
-      "top_industry": "Du lịch",
-      "sample_thumb": "https://media.fedu.vn/images/IG_%40tokyodiary365_DfdQmweJaZd_The_beauty_of_an_ordinary_day_in_Tokyo.%E2%81%A1/shot_01_mid.webp",
-      "video_ids": [
-        "IG_@tokyodiary365_DfdQmweJaZd_The_beauty_of_an_ordinary_day_in_Tokyo.⁡"
       ]
     },
     {
@@ -3752,6 +3764,154 @@ var FEDU_IDEAS_DATABASE = {
     }
   ],
   "ideas": [
+    {
+      "id": "IG_@tokyodiary365_DgPk41ypi3r_Nothing_special._Just_an_ordinary_afternoon",
+      "shortcode": "DgPk41ypi3r",
+      "title_vi": "Nothing special. just an ordinary afternoon",
+      "quick_takeaway": "⚡ Sử dụng quy tắc 2s đầu (Visual Hook) để định hình nhịp điệu và không gian trước khi đi vào chi tiết. ➔ Dùng góc cận xen kẽ góc toàn để tạo nhịp co giãn thị giác (Breathe In - Breathe Out) cho người xem.",
+      "key_tech": "Establishing Hook Shot • Low-key Lighting • Close-Up / Macro Detail Shot • Medium Tracking Shot",
+      "shooting_style": {
+        "id": "dien-anh",
+        "name": "Chỉn Chu",
+        "en_name": "Cinematic Mastery",
+        "icon": "🎬",
+        "badge_color": "sky"
+      },
+      "industries": [
+        {
+          "id": "ky-thuat-quay",
+          "name": "Bố cục",
+          "en_name": "Filmmaking Mastery",
+          "icon": "🎯",
+          "badge_color": "blue",
+          "desc": "Bóc tách 4 cuts, góc máy điện ảnh, bố cục khung hình, kỹ thuật đánh đèn studio 3 điểm."
+        }
+      ],
+      "x_factors": [],
+      "tags": [
+        "Establishing Hook Shot",
+        "Low-key Lighting",
+        "Close-Up / Macro Detail Shot",
+        "Medium Tracking Shot"
+      ],
+      "country": {
+        "id": "us_eu",
+        "name": "Âu Mỹ",
+        "en_name": "US & Europe",
+        "flag": "🇺🇸/🇪🇺",
+        "badge_color": "purple"
+      },
+      "purpose": "Phân tích chuyên sâu ngôn ngữ điện ảnh và nghệ thuật thị giác cho @tokyodiary365",
+      "tech_tags": [
+        "Establishing Hook Shot",
+        "Low-key Lighting",
+        "Close-Up / Macro Detail Shot",
+        "Medium Tracking Shot"
+      ],
+      "transition_level": null,
+      "is_ad_bot": false,
+      "fedu_optimization": {},
+      "logic_explanation": "Tự động phân loại cấu trúc Chỉn Chu ngành Kỹ Thuật Quay Dựng & Điện Ảnh.",
+      "creator": {
+        "raw": "@tokyodiary365",
+        "name": "Tokyodiary365",
+        "handle": "@tokyodiary365",
+        "profile_url": "https://www.instagram.com/tokyodiary365/"
+      },
+      "ig_url": "https://www.instagram.com/reel/DgPk41ypi3r/",
+      "gdrive_folder": "https://drive.google.com/open?id=1mJY7b8oHmjasOlZceFAnZOeOovI1jfdy",
+      "media": {
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40tokyodiary365_DgPk41ypi3r_Nothing_special._Just_an_ordinary_afternoon/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40tokyodiary365_DgPk41ypi3r_Nothing_special._Just_an_ordinary_afternoon/shot_03_mid.webp",
+        "video_url": "https://media.fedu.vn/videos/oJnULM3xeKE",
+        "video_url_original": "https://media.fedu.vn/videos/oJnULM3xeKE",
+        "report_url": "reports/IG_@tokyodiary365_DgPk41ypi3r_Nothing_special._Just_an_ordinary_afternoon.html",
+        "shots_count": 8,
+        "duration": "14.4s",
+        "youtube_id": "oJnULM3xeKE",
+        "youtube_embed": "https://www.youtube.com/embed/oJnULM3xeKE",
+        "youtube_url": "https://youtu.be/oJnULM3xeKE"
+      },
+      "complexity": {
+        "id": "de",
+        "label": "🟢 Dễ làm theo (3-8 shots)"
+      },
+      "is_personal": false,
+      "is_excluded": false
+    },
+    {
+      "id": "IG_@bzhvng_DgQNIESioy6_A_weekend_away_@fstoronto_Slow_mornings,_good",
+      "shortcode": "DgQNIESioy6",
+      "title_vi": "A weekend away @fstoronto slow mornings, good",
+      "quick_takeaway": "⚡ Sử dụng quy tắc 2s đầu (Visual Hook) để định hình nhịp điệu và không gian trước khi đi vào chi tiết. ➔ Dùng góc cận xen kẽ góc toàn để tạo nhịp co giãn thị giác (Breathe In - Breathe Out) cho người xem.",
+      "key_tech": "Establishing Hook Shot • Low-key Lighting • Close-Up / Macro Detail Shot",
+      "shooting_style": {
+        "id": "dien-anh",
+        "name": "Chỉn Chu",
+        "en_name": "Cinematic Mastery",
+        "icon": "🎬",
+        "badge_color": "sky"
+      },
+      "industries": [
+        {
+          "id": "am-thuc",
+          "name": "F&B",
+          "en_name": "Food & Beverage",
+          "icon": "🍜",
+          "badge_color": "amber",
+          "desc": "Nghệ thuật bếp củi, quán cafe hè, hẻm ẩm thực đêm Yokocho, ASMR nấu nướng, đồ uống."
+        }
+      ],
+      "x_factors": [],
+      "tags": [
+        "Establishing Hook Shot",
+        "Low-key Lighting",
+        "Close-Up / Macro Detail Shot"
+      ],
+      "country": {
+        "id": "us_eu",
+        "name": "Âu Mỹ",
+        "en_name": "US & Europe",
+        "flag": "🇺🇸/🇪🇺",
+        "badge_color": "purple"
+      },
+      "purpose": "Phân tích chuyên sâu ngôn ngữ điện ảnh và nghệ thuật thị giác cho @bzhvng",
+      "tech_tags": [
+        "Establishing Hook Shot",
+        "Low-key Lighting",
+        "Close-Up / Macro Detail Shot"
+      ],
+      "transition_level": null,
+      "is_ad_bot": false,
+      "fedu_optimization": {},
+      "logic_explanation": "Tự động phân loại cấu trúc Chỉn Chu ngành Ẩm Thực & F&B.",
+      "creator": {
+        "raw": "@bzhvng",
+        "name": "Bzhvng",
+        "handle": "@bzhvng",
+        "profile_url": "https://www.instagram.com/bzhvng/"
+      },
+      "ig_url": "https://www.instagram.com/reel/DgQNIESioy6/",
+      "gdrive_folder": "https://drive.google.com/open?id=1-kFQ8_0WHve1BTcHQ_oTRQpGB6uBweVM",
+      "media": {
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40bzhvng_DgQNIESioy6_A_weekend_away_%40fstoronto_Slow_mornings%2C_good/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40bzhvng_DgQNIESioy6_A_weekend_away_%40fstoronto_Slow_mornings%2C_good/shot_03_mid.webp",
+        "video_url": "https://media.fedu.vn/videos/oQGDp775XDw",
+        "video_url_original": "https://media.fedu.vn/videos/oQGDp775XDw",
+        "report_url": "reports/IG_@bzhvng_DgQNIESioy6_A_weekend_away_@fstoronto_Slow_mornings,_good.html",
+        "shots_count": 41,
+        "duration": "45.6s",
+        "youtube_id": "oQGDp775XDw",
+        "youtube_embed": "https://www.youtube.com/embed/oQGDp775XDw",
+        "youtube_url": "https://youtu.be/oQGDp775XDw"
+      },
+      "complexity": {
+        "id": "nang-cao",
+        "label": "🔴 Nâng cao (>18 shots)"
+      },
+      "is_personal": false,
+      "is_excluded": false
+    },
     {
       "id": "IG_@irynas_family_vlog_DekvodaiVH_My_new_video_is_coming_out_this_Saturday_at_8",
       "shortcode": "DekvodaiVH_M",
@@ -21895,7 +22055,7 @@ var FEDU_IDEAS_DATABASE = {
       "gdrive_folder": "https://drive.google.com/open?id=1W18YrkZwvxirTC_zyeVWOHDyvSWfJzKu",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%40etaemin_DdoooYmq-cd_Get_ready_for_the_shoot/shot_01_mid.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40etaemin_DdoooYmq-cd_Get_ready_for_the_shoot/shot_02_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40etaemin_DdoooYmq-cd_Get_ready_for_the_shoot/shot_02_mid_thumb.webp",
         "video_url": "https://media.fedu.vn/videos/DdoooYmq-cd.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdoooYmq-cd.mp4",
         "report_url": "reports/IG_@etaemin_DdoooYmq-cd_Get_ready_for_the_shoot.html",
@@ -23451,8 +23611,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdbCdHFKZsP/",
       "gdrive_folder": "https://drive.google.com/open?id=1TrKEslz5f0-vToucfldVqxVIuHSb19Wp",
       "media": {
-        "thumb_hook": "https://media.fedu.vn/images/IG_%40hena_film_vlog_DdlmZczPsCE_%ED%98%BC%EC%9E%90_%EB%A7%8C%EB%93%9C%EB%8A%94%EB%8D%B0_%EC%B4%AC%EC%98%81%EC%9D%80_%EB%88%84%EA%B0%80_%ED%95%98%EB%83%90%EA%B3%A0%EC%9A%94%F0%9F%A4%B7%F0%9F%8F%BB%E2%80%8D%E2%99%80%EF%B8%8F_%EC%A0%9C%ED%92%88%EC%A0%9C%EA%B3%B5/shot_01_mid_thumb.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40hena_film_vlog_DdlmZczPsCE_%ED%98%BC%EC%9E%90_%EB%A7%8C%EB%93%9C%EB%8A%94%EB%8D%B0_%EC%B4%AC%EC%98%81%EC%9D%80_%EB%88%84%EA%B0%80_%ED%95%98%EB%83%90%EA%B3%A0%EC%9A%94%F0%9F%A4%B7%F0%9F%8F%BB%E2%80%8D%E2%99%80%EF%B8%8F_%EC%A0%9C%ED%92%88%EC%A0%9C%EA%B3%B5/shot_03_mid_thumb.webp",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40hena_film_vlog_DcVzQCSP1MR_Healing_Homecoming_Daily_Vlog/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40hena_film_vlog_DcVzQCSP1MR_Healing_Homecoming_Daily_Vlog/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdbCdHFKZsP.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdbCdHFKZsP.mp4",
         "report_url": "reports/IG_@hena_film_vlog_DdbCdHFKZsP_햇빛_없는_집,_음식_촬영_가능함🤔_제품제공.html",
@@ -24391,7 +24551,7 @@ var FEDU_IDEAS_DATABASE = {
       "gdrive_folder": "https://drive.google.com/open?id=1brLILpFYjHRn6bKUZbfgAS3fxVbdER6D",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%40JAEHYUNG_DdWa3o2zc0w_Video_by__hyungs/shot_01_mid.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40JAEHYUNG_DdWa3o2zc0w_Video_by__hyungs/shot_01_mid_thumb.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40JAEHYUNG_DdWa3o2zc0w_Video_by__hyungs/shot_01_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1cLJn5nqj8aZCrJsYOeoHVv40BGsPzCOl&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1cLJn5nqj8aZCrJsYOeoHVv40BGsPzCOl&export=download",
         "report_url": "reports/IG_@JAEHYUNG_DdWa3o2zc0w_Video_by__hyungs.html",
@@ -24708,7 +24868,7 @@ var FEDU_IDEAS_DATABASE = {
       "gdrive_folder": "https://drive.google.com/open?id=11ygVMIp2N-AbkDYAQ-nfVkRVAqmtcXq0",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%40%EA%B1%B0%EB%B6%81%EC%9D%B4_%EC%86%8C%EC%98%81_Db0tHr8Bs7x_Video_by_slowkoreanvlog/shot_01_mid.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40%EA%B1%B0%EB%B6%81%EC%9D%B4_%EC%86%8C%EC%98%81_Db0tHr8Bs7x_Video_by_slowkoreanvlog/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40%EA%B1%B0%EB%B6%81%EC%9D%B4_%EC%86%8C%EC%98%81_Db0tHr8Bs7x_Video_by_slowkoreanvlog/shot_01_mid_thumb.webp",
         "video_url": "https://drive.google.com/uc?id=1o9gqk252zhKePStPv_M_t6CKvsTGJtXy&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1o9gqk252zhKePStPv_M_t6CKvsTGJtXy&export=download",
         "report_url": "reports/IG_@거북이_소영_Db0tHr8Bs7x_Video_by_slowkoreanvlog.html",
@@ -25612,7 +25772,7 @@ var FEDU_IDEAS_DATABASE = {
       "gdrive_folder": "https://drive.google.com/open?id=1gkuAgqETeupD5LAnmo3D_fF1Vrs6OuVi",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%40%EC%8B%A0_%E1%84%8B%E1%85%B2%E1%84%8B%E1%85%B3%E1%86%AB_yueun_shin_DdQwL3Ahci1_Video_by_yuuxeun/shot_01_mid.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40%EC%8B%A0_%E1%84%8B%E1%85%B2%E1%84%8B%E1%85%B3%E1%86%AB_yueun_shin_DdQwL3Ahci1_Video_by_yuuxeun/shot_03_mid_thumb.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40%EC%8B%A0_%E1%84%8B%E1%85%B2%E1%84%8B%E1%85%B3%E1%86%AB_yueun_shin_DdQwL3Ahci1_Video_by_yuuxeun/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1lGJO0xQWVDaI52hP2-Xd1r6tePvGJBOF&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1lGJO0xQWVDaI52hP2-Xd1r6tePvGJBOF&export=download",
         "report_url": "reports/IG_@신_유은_yueun_shin_DdQwL3Ahci1_Video_by_yuuxeun.html",
@@ -25690,7 +25850,7 @@ var FEDU_IDEAS_DATABASE = {
       "gdrive_folder": "https://drive.google.com/open?id=1EK51Jedrou_VlxABkztbqV8V68B_HxKI",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%403413882081_Dcx7pQpS6zs_Video_by_syooaann/shot_01_mid.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%403413882081_Dcx7pQpS6zs_Video_by_syooaann/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%403413882081_Dcx7pQpS6zs_Video_by_syooaann/shot_01_mid_thumb.webp",
         "video_url": "https://drive.google.com/uc?id=1KCkjopt5p3xJCJPcxbeRSBts83Bu56g4&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1KCkjopt5p3xJCJPcxbeRSBts83Bu56g4&export=download",
         "report_url": "reports/IG_@3413882081_Dcx7pQpS6zs_Video_by_syooaann.html",
