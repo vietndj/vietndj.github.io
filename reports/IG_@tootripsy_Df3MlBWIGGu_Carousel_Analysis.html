@@ -1217,6 +1217,27 @@
         right: 16px;
     }
 }
+    
+        .carousel-counter-badge {
+            position: absolute; top: 12px; right: 12px; z-index: 30;
+            padding: 4px 10px; border-radius: 999px;
+            background: rgba(15, 23, 42, 0.72); color: #fff;
+            font-size: 12px; font-weight: 600; letter-spacing: 0.02em;
+            backdrop-filter: blur(6px); pointer-events: none;
+        }
+        .carousel-nav-overlay {
+            position: absolute; right: 10px; bottom: 72px;
+            display: flex; flex-direction: column; gap: 8px; z-index: 30;
+        }
+        .carousel-nav-btn {
+            width: 38px; height: 38px; border-radius: 50%;
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            background: rgba(15, 23, 42, 0.68); color: #fff; font-size: 14px;
+            cursor: pointer; display: flex; align-items: center; justify-content: center;
+            backdrop-filter: blur(6px); transition: background 0.15s ease, transform 0.15s ease;
+        }
+        .carousel-nav-btn:hover { background: rgba(15, 23, 42, 0.9); transform: scale(1.05); }
+
     </style>
 </head>
 <body>
@@ -1224,17 +1245,19 @@
 <div class="app-container">
     <div class="video-sidebar">
         <div class="video-wrap">
-            <style>.carousel-stack::-webkit-scrollbar { display: none; }</style>
-<div id="mainPlayer" data-yt-config="enablejsapi=1" class="carousel-stack" style="display:flex; flex-direction:column; gap:16px; height:100%; overflow-y:auto; scroll-snap-type:y mandatory; -ms-overflow-style:none; scrollbar-width:none;">
-<video src="https://media.fedu.vn/videos/carousel_slides/IG_%40tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_01.mp4" poster="https://media.fedu.vn/images/IG_@tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_01_mid.webp" controls autoplay muted playsinline loop preload="metadata" onerror="if(this.poster){var img=document.createElement('img');img.src=this.poster;img.style.cssText=this.style.cssText;this.replaceWith(img);}" style="flex:0 0 100%; width:100%; height:100%; object-fit:contain; scroll-snap-align:start; background:#000;"></video>
-<video src="https://media.fedu.vn/videos/carousel_slides/IG_%40tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_02.mp4" poster="https://media.fedu.vn/images/IG_@tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_02_mid.webp" controls muted playsinline loop preload="none" onerror="if(this.poster){var img=document.createElement('img');img.src=this.poster;img.style.cssText=this.style.cssText;this.replaceWith(img);}" style="flex:0 0 100%; width:100%; height:100%; object-fit:contain; scroll-snap-align:start; background:#000;"></video>
-<video src="https://media.fedu.vn/videos/carousel_slides/IG_%40tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_03.mp4" poster="https://media.fedu.vn/images/IG_@tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_03_mid.webp" controls muted playsinline loop preload="none" onerror="if(this.poster){var img=document.createElement('img');img.src=this.poster;img.style.cssText=this.style.cssText;this.replaceWith(img);}" style="flex:0 0 100%; width:100%; height:100%; object-fit:contain; scroll-snap-align:start; background:#000;"></video>
-<video src="https://media.fedu.vn/videos/carousel_slides/IG_%40tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_04.mp4" poster="https://media.fedu.vn/images/IG_@tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_04_mid.webp" controls muted playsinline loop preload="none" onerror="if(this.poster){var img=document.createElement('img');img.src=this.poster;img.style.cssText=this.style.cssText;this.replaceWith(img);}" style="flex:0 0 100%; width:100%; height:100%; object-fit:contain; scroll-snap-align:start; background:#000;"></video>
-<video src="https://media.fedu.vn/videos/carousel_slides/IG_%40tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_05.mp4" poster="https://media.fedu.vn/images/IG_@tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_05_mid.webp" controls muted playsinline loop preload="none" onerror="if(this.poster){var img=document.createElement('img');img.src=this.poster;img.style.cssText=this.style.cssText;this.replaceWith(img);}" style="flex:0 0 100%; width:100%; height:100%; object-fit:contain; scroll-snap-align:start; background:#000;"></video>
-<video src="https://media.fedu.vn/videos/carousel_slides/IG_%40tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_06.mp4" poster="https://media.fedu.vn/images/IG_@tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_06_mid.webp" controls muted playsinline loop preload="none" onerror="if(this.poster){var img=document.createElement('img');img.src=this.poster;img.style.cssText=this.style.cssText;this.replaceWith(img);}" style="flex:0 0 100%; width:100%; height:100%; object-fit:contain; scroll-snap-align:start; background:#000;"></video>
-<video src="https://media.fedu.vn/videos/carousel_slides/IG_%40tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_07.mp4" poster="https://media.fedu.vn/images/IG_@tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_07_mid.webp" controls muted playsinline loop preload="none" onerror="if(this.poster){var img=document.createElement('img');img.src=this.poster;img.style.cssText=this.style.cssText;this.replaceWith(img);}" style="flex:0 0 100%; width:100%; height:100%; object-fit:contain; scroll-snap-align:start; background:#000;"></video>
-<video src="https://media.fedu.vn/videos/carousel_slides/IG_%40tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_08.mp4" poster="https://media.fedu.vn/images/IG_@tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_08_mid.webp" controls muted playsinline loop preload="none" onerror="if(this.poster){var img=document.createElement('img');img.src=this.poster;img.style.cssText=this.style.cssText;this.replaceWith(img);}" style="flex:0 0 100%; width:100%; height:100%; object-fit:contain; scroll-snap-align:start; background:#000;"></video>
+<style>.carousel-stack::-webkit-scrollbar { display: none; }</style>
+<div id="mainPlayer" data-yt-config="enablejsapi=1" class="carousel-stack" style="display:flex; flex-direction:column; gap:0; width:100%; height:100%; overflow-y:auto; scroll-snap-type:y mandatory; -ms-overflow-style:none; scrollbar-width:none;">
+<video src="https://media.fedu.vn/videos/carousel_slides/IG_%40tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_01.mp4" poster="https://media.fedu.vn/images/IG_@tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_01_mid.webp" controls autoplay muted playsinline loop preload="metadata" style="flex:0 0 100%; width:100%; height:100%; object-fit:contain; scroll-snap-align:start; background:#000;"></video>
+<video src="https://media.fedu.vn/videos/carousel_slides/IG_%40tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_02.mp4" poster="https://media.fedu.vn/images/IG_@tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_02_mid.webp" controls muted playsinline loop preload="metadata" style="flex:0 0 100%; width:100%; height:100%; object-fit:contain; scroll-snap-align:start; background:#000;"></video>
+<video src="https://media.fedu.vn/videos/carousel_slides/IG_%40tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_03.mp4" poster="https://media.fedu.vn/images/IG_@tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_03_mid.webp" controls muted playsinline loop preload="none" style="flex:0 0 100%; width:100%; height:100%; object-fit:contain; scroll-snap-align:start; background:#000;"></video>
+<video src="https://media.fedu.vn/videos/carousel_slides/IG_%40tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_04.mp4" poster="https://media.fedu.vn/images/IG_@tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_04_mid.webp" controls muted playsinline loop preload="none" style="flex:0 0 100%; width:100%; height:100%; object-fit:contain; scroll-snap-align:start; background:#000;"></video>
+<video src="https://media.fedu.vn/videos/carousel_slides/IG_%40tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_05.mp4" poster="https://media.fedu.vn/images/IG_@tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_05_mid.webp" controls muted playsinline loop preload="none" style="flex:0 0 100%; width:100%; height:100%; object-fit:contain; scroll-snap-align:start; background:#000;"></video>
+<video src="https://media.fedu.vn/videos/carousel_slides/IG_%40tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_06.mp4" poster="https://media.fedu.vn/images/IG_@tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_06_mid.webp" controls muted playsinline loop preload="none" style="flex:0 0 100%; width:100%; height:100%; object-fit:contain; scroll-snap-align:start; background:#000;"></video>
+<video src="https://media.fedu.vn/videos/carousel_slides/IG_%40tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_07.mp4" poster="https://media.fedu.vn/images/IG_@tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_07_mid.webp" controls muted playsinline loop preload="none" style="flex:0 0 100%; width:100%; height:100%; object-fit:contain; scroll-snap-align:start; background:#000;"></video>
+<video src="https://media.fedu.vn/videos/carousel_slides/IG_%40tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_08.mp4" poster="https://media.fedu.vn/images/IG_@tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_08_mid.webp" controls muted playsinline loop preload="none" style="flex:0 0 100%; width:100%; height:100%; object-fit:contain; scroll-snap-align:start; background:#000;"></video>
 </div>
+<div class="carousel-counter-badge" id="carouselCounterBadge">Slide 1 / 8</div>
+<div class="carousel-nav-overlay"><button type="button" class="carousel-nav-btn" onclick="stepCarouselSlide(-1)" aria-label="Slide trước">▲</button><button type="button" class="carousel-nav-btn" onclick="stepCarouselSlide(1)" aria-label="Slide tiếp">▼</button></div>
         </div>
         <!--OPEN_EXT_BTN--><a id="openExternalVideoBtn" href="https://www.youtube.com/watch?v=ZTBkPz4OP-Q" target="_blank" rel="noopener noreferrer" class="open-yt-tab-btn"><span>▶️ Mở riêng trên YouTube (Tab mới) ↗</span></a><!--/OPEN_EXT_BTN-->
         <div class="video-controls">
@@ -1791,15 +1814,110 @@ const candidateUrls = getCandidateUrls(rawVideoSrc);
 let candidateIdx = 0;
 const player = document.getElementById('mainPlayer');
 let activeCarouselVideo = null;
+let activeCarouselIndex = 0;
+let carouselLockUntil = 0;
+let carouselScrollTimer = null;
 window.isYtMuted = false;
+
+function getCarouselSlides() {
+    var stack = document.querySelector('.carousel-stack');
+    if (!stack) return [];
+    return Array.prototype.slice.call(stack.children).filter(function(el) {
+        return el.tagName === 'VIDEO' || el.tagName === 'IMG' || el.tagName === 'IFRAME';
+    });
+}
 
 function getActiveVideo() {
     var stack = document.querySelector('.carousel-stack');
     if (stack) {
         if (activeCarouselVideo && stack.contains(activeCarouselVideo)) return activeCarouselVideo;
+        var slides = getCarouselSlides();
+        var cur = slides[activeCarouselIndex];
+        if (cur && cur.tagName === 'VIDEO') return cur;
         return stack.querySelector('video');
     }
     return (player && player.tagName === 'VIDEO') ? player : null;
+}
+
+function activateCarouselSlide(idx, shouldScroll, shouldPlay) {
+    var stack = document.querySelector('.carousel-stack');
+    var slides = getCarouselSlides();
+    if (!stack || slides.length === 0) return;
+    if (idx < 0) idx = 0;
+    if (idx >= slides.length) idx = slides.length - 1;
+    activeCarouselIndex = idx;
+
+    var badge = document.getElementById('carouselCounterBadge');
+    if (badge) badge.textContent = 'Slide ' + (idx + 1) + ' / ' + slides.length;
+
+    var shotLabel = 'SHOT ' + String(idx + 1).padStart(2, '0');
+    var tag = document.getElementById('shotStatusTag');
+    if (tag) tag.innerText = shotLabel + ' • Slide ' + (idx + 1) + '/' + slides.length + ' (Đang xem)';
+
+    document.querySelectorAll('.shot-card').forEach(function(c) { c.classList.remove('active-playing'); });
+    var cardById = document.getElementById('shot-card-' + (idx + 1));
+    if (cardById) {
+        cardById.classList.add('active-playing');
+    } else {
+        var cards = document.querySelectorAll('.shot-card');
+        for (var i = 0; i < cards.length; i++) {
+            if (cards[i].innerText.indexOf(shotLabel) !== -1) {
+                cards[i].classList.add('active-playing');
+                break;
+            }
+        }
+    }
+
+    slides.forEach(function(el, sIdx) {
+        if (sIdx !== idx) {
+            if (el.tagName === 'VIDEO') {
+                el.pause();
+            } else if (el.tagName === 'IFRAME' && el.contentWindow) {
+                el.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'pauseVideo', args: [] }), '*');
+            }
+        }
+    });
+
+    var target = slides[idx];
+    if (target) {
+        if (shouldScroll) {
+            carouselLockUntil = Date.now() + 750;
+            stack.scrollTo({ top: target.offsetTop, behavior: 'smooth' });
+        }
+        if (target.tagName === 'VIDEO') {
+            activeCarouselVideo = target;
+            if (target.preload === 'none') target.preload = 'auto';
+            if (target.readyState === 0) target.load();
+            if (shouldScroll) {
+                try { target.currentTime = 0; } catch (e) {}
+            }
+            if (shouldPlay) {
+                var p = target.play();
+                if (p !== undefined) {
+                    p.catch(function() {
+                        target.muted = true;
+                        target.play().catch(function() {});
+                    });
+                }
+            }
+        } else if (target.tagName === 'IFRAME' && target.contentWindow) {
+            if (shouldScroll) {
+                target.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'seekTo', args: [0, true] }), '*');
+            }
+            if (shouldPlay) {
+                target.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'playVideo', args: [] }), '*');
+            }
+        }
+    }
+
+    var nextSlide = slides[idx + 1];
+    if (nextSlide && nextSlide.tagName === 'VIDEO' && nextSlide.preload === 'none') {
+        nextSlide.preload = 'metadata';
+    }
+}
+
+function stepCarouselSlide(delta) {
+    activateCarouselSlide(activeCarouselIndex + delta, true, true);
 }
 
 function loadVideoCandidate() {
@@ -1816,44 +1934,37 @@ if (player && player.tagName === 'VIDEO') {
         if (candidateIdx < candidateUrls.length) loadVideoCandidate();
     };
     loadVideoCandidate();
-} else if (player && player.classList.contains('carousel-stack')) {
-    var cVids = player.querySelectorAll('video');
-    if (cVids.length > 0) activeCarouselVideo = cVids[0];
-    if ('IntersectionObserver' in window && cVids.length > 0) {
-        var obs = new IntersectionObserver(function(entries) {
-            entries.forEach(function(entry) {
-                var v = entry.target;
-                if (entry.isIntersecting && entry.intersectionRatio >= 0.6) {
-                    activeCarouselVideo = v;
-                    if (v.preload === 'none') v.preload = 'metadata';
-                    v.play().catch(function(){});
-                } else {
-                    v.pause();
-                }
-            });
-        }, { root: player, threshold: [0.2, 0.65] });
-        cVids.forEach(function(v) { obs.observe(v); });
-    }
+} else if (document.querySelector('.carousel-stack')) {
+    var cStack = document.querySelector('.carousel-stack');
+    activateCarouselSlide(0, false, true);
+    cStack.addEventListener('scroll', function() {
+        if (Date.now() < carouselLockUntil) return;
+        if (carouselScrollTimer) clearTimeout(carouselScrollTimer);
+        carouselScrollTimer = setTimeout(function() {
+            if (Date.now() < carouselLockUntil) return;
+            var h = cStack.clientHeight || 1;
+            var nextIdx = Math.round(cStack.scrollTop / h);
+            if (nextIdx !== activeCarouselIndex) {
+                activateCarouselSlide(nextIdx, false, true);
+            }
+        }, 110);
+    }, { passive: true });
 }
 
 function playShot(startTime, endTime, label) {
     var stack = document.querySelector('.carousel-stack');
-    if (stack) {
+    if (stack && getCarouselSlides().length > 0) {
         var match = label ? label.match(/SHOT\s+(\d+)/i) : null;
         var slideIndex = 0;
         if (match) {
-            slideIndex = parseInt(match[1]) - 1;
+            slideIndex = parseInt(match[1], 10) - 1;
         } else if (startTime > 0) {
             slideIndex = Math.floor(startTime);
         }
-        var target = stack.querySelectorAll('video, img')[slideIndex];
-        if (target) {
-            target.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-            stack.querySelectorAll('video').forEach(function(v) { v.pause(); });
-            if (target.tagName === 'VIDEO') { target.currentTime = 0; target.play().catch(function(){}); }
+        activateCarouselSlide(slideIndex, true, true);
+        if (window.innerWidth < 1024) {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
         }
-        var tag = document.getElementById('shotStatusTag');
-        if (tag) tag.innerText = (label || ('Slide ' + (slideIndex+1))) + ' (Đang xem)';
         return;
     }
     if (!player) return;
@@ -1944,7 +2055,7 @@ function toggleMute(btn) {
 }
 
 function togglePlayerFullscreen() {
-    var v = document.getElementById('mainPlayer');
+    var v = getActiveVideo() || document.querySelector('.video-wrap') || document.getElementById('mainPlayer');
     if (!v) return;
     if (!document.fullscreenElement && !document.webkitFullscreenElement) {
         if (v.requestFullscreen) v.requestFullscreen().catch(function(){});
@@ -1965,9 +2076,12 @@ document.addEventListener('keydown', function(e) {
         closeLightbox();
         toggleDrawer(false);
     }
-    if (e.key === ' ' && document.activeElement.tagName !== 'INPUT') {
-        e.preventDefault();
-        if (player) player.paused ? player.play() : player.pause();
+    if (e.key === ' ' && e.target.tagName !== 'INPUT' && e.target.tagName !== 'TEXTAREA') {
+        var av = getActiveVideo();
+        if (av) {
+            e.preventDefault();
+            av.paused ? av.play().catch(function(){}) : av.pause();
+        }
     }
 });
 
