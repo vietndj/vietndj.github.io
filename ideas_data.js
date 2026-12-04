@@ -3,10 +3,10 @@
  * Do not edit manually. Re-run build_ideas_bank.py to update.
  */
 var FEDU_IDEAS_DATABASE = {
-  "generated_at": "2026-12-03T16:34:50+07:00",
-  "total_scene_items": 545,
-  "total_unique_ideas": 526,
-  "total_active_ideas": 466,
+  "generated_at": "2026-12-04T08:15:21+07:00",
+  "total_scene_items": 546,
+  "total_unique_ideas": 527,
+  "total_active_ideas": 467,
   "total_excluded_ideas": 60,
   "total_creators": 312,
   "shooting_styles": [
@@ -77,10 +77,10 @@ var FEDU_IDEAS_DATABASE = {
   ],
   "shooting_style_stats": {
     "walk-and-talk": 12,
-    "voice-over": 21,
+    "voice-over": 22,
     "talking-head": 50,
-    "storytelling": 49,
-    "dien-anh": 262,
+    "storytelling": 50,
+    "dien-anh": 261,
     "chuyen-canh": 70,
     "theo-nhip-nhac": 0,
     "bts": 2
@@ -176,7 +176,7 @@ var FEDU_IDEAS_DATABASE = {
     "cong-nghe": 27,
     "kien-truc": 27,
     "the-thao": 6,
-    "ky-thuat-quay": 187,
+    "ky-thuat-quay": 188,
     "ugc": 7
   },
   "x_factors": [
@@ -246,7 +246,7 @@ var FEDU_IDEAS_DATABASE = {
     }
   ],
   "country_stats": {
-    "us_eu": 371,
+    "us_eu": 372,
     "korea": 11,
     "india": 3,
     "japan": 7,
@@ -259,8 +259,8 @@ var FEDU_IDEAS_DATABASE = {
     "ad_bot_count": 5
   },
   "deleted_ids": [
-    "video",
-    "IG_@creator_video_Video_video"
+    "IG_@creator_video_Video_video",
+    "video"
   ],
   "creators_hub": [
     {
@@ -453,10 +453,11 @@ var FEDU_IDEAS_DATABASE = {
       "handle": "@jade.got.curious",
       "name": "Jade Got Curious",
       "profile_url": "https://www.instagram.com/jade.got.curious/",
-      "video_count": 6,
-      "top_industry": "Xây kênh",
-      "sample_thumb": "https://media.fedu.vn/images/IG_%40jade.got.curious_DgXrf_fEVd3_Carousel_Analysis/slide_01_mid.webp",
+      "video_count": 7,
+      "top_industry": "Bố cục",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40jade.got.curious_DgeLySfxHo8_Want_to_be_rookies_together%F0%9F%91%87Comment_%E2%80%9CQuest%E2%80%9D_t/shot_01_mid.webp",
       "video_ids": [
+        "IG_@jade.got.curious_DgeLySfxHo8_Want_to_be_rookies_together👇Comment_“Quest”_t",
         "IG_@jade.got.curious_DgXrf_fEVd3_Carousel_Analysis",
         "IG_@jade.got.curious_DRbJNaajYUd_Reminder_230_Rest_isn’t_optional",
         "IG_@jade.got.curious_DfDgb_3xBNZ_Your_weird_interests_might_be_how_your_people",
@@ -2871,7 +2872,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/yuuxeun/",
       "video_count": 1,
       "top_industry": "Thời trang",
-      "sample_thumb": "https://media.fedu.vn/images/IG_%40%EC%8B%A0_%E1%84%8B%E1%85%B2%E1%84%8B%E1%85%B3%E1%86%AB_yueun_shin_DdQwL3Ahci1_Video_by_yuuxeun/shot_01_mid_thumb.webp",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40%EC%8B%A0_%E1%84%8B%E1%85%B2%E1%84%8B%E1%85%B3%E1%86%AB_yueun_shin_DdQwL3Ahci1_Video_by_yuuxeun/shot_01_mid.webp",
       "video_ids": [
         "IG_@신_유은_yueun_shin_DdQwL3Ahci1_Video_by_yuuxeun"
       ]
@@ -3901,6 +3902,79 @@ var FEDU_IDEAS_DATABASE = {
     }
   ],
   "ideas": [
+    {
+      "id": "IG_@jade.got.curious_DgeLySfxHo8_Want_to_be_rookies_together👇Comment_“Quest”_t",
+      "shortcode": "DgeLySfxHo8",
+      "title_vi": "Want to be rookies together👇comment “quest” t",
+      "quick_takeaway": "⚡ Sử dụng quy tắc 2s đầu (Visual Hook) để định hình nhịp điệu và không gian trước khi đi vào chi tiết. ➔ Dùng góc cận xen kẽ góc toàn để tạo nhịp co giãn thị giác (Breathe In - Breathe Out) cho người xem.",
+      "key_tech": "Establishing Hook Shot • Close-Up / Macro Detail Shot • Medium Tracking Shot",
+      "shooting_style": {
+        "id": "voice-over",
+        "name": "Lồng Tiếng",
+        "en_name": "Voice Over",
+        "icon": "🎙️",
+        "badge_color": "purple"
+      },
+      "industries": [
+        {
+          "id": "ky-thuat-quay",
+          "name": "Bố cục",
+          "en_name": "Filmmaking Mastery",
+          "icon": "🎯",
+          "badge_color": "blue",
+          "desc": "Bóc tách 4 cuts, góc máy điện ảnh, bố cục khung hình, kỹ thuật đánh đèn studio 3 điểm."
+        }
+      ],
+      "x_factors": [],
+      "tags": [
+        "Establishing Hook Shot",
+        "Close-Up / Macro Detail Shot",
+        "Medium Tracking Shot"
+      ],
+      "country": {
+        "id": "us_eu",
+        "name": "Âu Mỹ",
+        "en_name": "US & Europe",
+        "flag": "🇺🇸/🇪🇺",
+        "badge_color": "purple"
+      },
+      "purpose": "Phân tích chuyên sâu ngôn ngữ điện ảnh và nghệ thuật thị giác cho @jade.got.curious",
+      "tech_tags": [
+        "Establishing Hook Shot",
+        "Close-Up / Macro Detail Shot",
+        "Medium Tracking Shot"
+      ],
+      "transition_level": null,
+      "is_ad_bot": false,
+      "fedu_optimization": {},
+      "logic_explanation": "Tự động phân loại cấu trúc Voice Over ngành Kỹ Thuật Quay Dựng & Điện Ảnh.",
+      "creator": {
+        "raw": "@jade.got.curious",
+        "name": "Jade Got Curious",
+        "handle": "@jade.got.curious",
+        "profile_url": "https://www.instagram.com/jade.got.curious/"
+      },
+      "ig_url": "https://www.instagram.com/reel/DgeLySfxHo8/",
+      "gdrive_folder": "https://drive.google.com/open?id=1MVgdM38aX_c4rDMM1da9AKFVuovvSZYe",
+      "media": {
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40jade.got.curious_DgeLySfxHo8_Want_to_be_rookies_together%F0%9F%91%87Comment_%E2%80%9CQuest%E2%80%9D_t/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40jade.got.curious_DgeLySfxHo8_Want_to_be_rookies_together%F0%9F%91%87Comment_%E2%80%9CQuest%E2%80%9D_t/shot_03_mid.webp",
+        "video_url": "https://media.fedu.vn/videos/DgeLySfxHo8.mp4",
+        "video_url_original": "https://media.fedu.vn/videos/DgeLySfxHo8.mp4",
+        "report_url": "reports/IG_@jade.got.curious_DgeLySfxHo8_Want_to_be_rookies_together👇Comment_“Quest”_t.html",
+        "shots_count": 69,
+        "duration": "104.1s",
+        "youtube_id": "",
+        "youtube_embed": "",
+        "youtube_url": ""
+      },
+      "complexity": {
+        "id": "nang-cao",
+        "label": "🔴 Nâng cao (>18 shots)"
+      },
+      "is_personal": false,
+      "is_excluded": false
+    },
     {
       "id": "IG_@nana_icroom_DgFMrI9T5KO_a_calm_life_🍃🫖",
       "shortcode": "DgFMrI9T5KO",
@@ -4980,8 +5054,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@yegor.sky_DgZxi_fisNl_Boring_vs_Creative_shots",
       "shortcode": "DgZxi_fisNl",
-      "title_vi": "Đổi chỗ đặt máy trong phòng từ phẳng sang có chiều sâu",
-      "quick_takeaway": "So sánh 3 cặp góc đặt máy trong phòng cho 3 sinh hoạt thường ngày (rửa tay, bấm điện thoại, đọc sách): bóc tách đâu là mẹo khoe góc lạ làm nhòe thông tin, đâu là lỗi tham lá tiền cảnh đè mặt, và vì sao cảnh cuối xoay trục 90 độ đón sáng cửa sổ mới thực sự dùng được lâu dài.",
+      "title_vi": "Giải phẫu 3 cặp góc quay trong phòng: cách giữ góc lạ đáy chậu mà không lộ rác rìa khung",
+      "quick_takeaway": "Góc lạ đặt dưới đáy chậu rửa chỉ phát huy trọn lực hút khi kiểm soát sạch bốn rìa góc rộng 0.5x không lộ bồn cầu và gọt bỏ đoạn thò tay bấm máy.",
       "key_tech": "Establishing Hook Shot • Close-Up / Macro Detail Shot",
       "shooting_style": {
         "id": "dien-anh",
@@ -5017,7 +5091,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Phân tích chuyên sâu ngôn ngữ điện ảnh và nghệ thuật thị giác cho @yegor.sky",
+      "purpose": "Giải phẫu 3 cặp góc thường và góc sáng tạo trong phòng: cách bảo toàn góc POV đáy chậu 0.5x mà sạch rìa khung.",
       "tech_tags": [
         "Trước và sau",
         "Tiền cảnh tạo chiều sâu",
@@ -6150,8 +6224,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@tokyodiary365_DgPk41ypi3r_Nothing_special._Just_an_ordinary_afternoon",
       "shortcode": "DgPk41ypi3r",
-      "title_vi": "Tập ghép 8 cảnh đường phố tĩnh bằng bố cục đường dẫn",
-      "quick_takeaway": "Chuỗi 8 cảnh tĩnh ngoài trời tận dụng nắng xiên buổi chiều, khung lồng khung và chuyển động tự nhiên của tàu xe để kể lát cắt buổi chiều bình yên mà không cần lời thoại.",
+      "title_vi": "Tám góc máy tĩnh dùng đường dẫn vỉa hè, cổng ga và bóng nắng chiều tại Tokyo",
+      "quick_takeaway": "Quay đường phố đời thường muốn sạch và có hồn thì đừng vừa đi vừa lia máy: hãy đứng yên tìm một đường dẫn (lan can, bậc thang, ray tàu), khóa máy vuông góc và đợi đúng một người hoặc đoàn tàu đi qua vùng sáng.",
       "key_tech": "Establishing Hook Shot • Low-key Lighting • Close-Up / Macro Detail Shot • Medium Tracking Shot",
       "shooting_style": {
         "id": "dien-anh",
@@ -6189,7 +6263,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Học cách cầm điện thoại đứng yên tại chỗ, dùng zoom 2x-3x và canh đúng khoảnh khắc có người hoặc xe lọt vào điểm sáng để tạo thước phim có chiều sâu.",
+      "purpose": "Mổ xẻ 8 góc đường phố buổi chiều tại Tokyo quay bằng máy khóa tĩnh: cách tận dụng hàng rào đường sắt, cổng ga, mảng sáng tối hiệu thuốc và trạm chắn tàu để tạo chiều sâu.",
       "tech_tags": [
         "b-roll đường phố",
         "Bố cục 1/3 & Đường dẫn mắt",
@@ -6653,8 +6727,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@100004411368773_2152154579020934_9.6K_views_·_71_reactions_Một_trong_nhưng_dạn",
       "shortcode": "2152154579020934",
-      "title_vi": "Giơ điện thoại ngang mặt vừa thử quả vừa nói ngoài vườn",
-      "quick_takeaway": "Cầm điện thoại 1 tay ở cự ly 50cm kết hợp mic cài áo bắt tiếng cắn giòn thật, xoay người đổi phông nền hơn 90 độ ngay giây đầu và dùng 11 vết cắt khít khoảng nghỉ (Jump Cut) để giữ nhịp nói truyền cảm hứng suốt 43 giây.",
+      "title_vi": "Đóng cứng một góc tự cầm máy suốt 43 giây làm chìm chùm chà là tươi",
+      "quick_takeaway": "Khi nói về món ăn trên tay, bắt buộc chèn cảnh đặc tả cận ruột quả thay vì chỉ quay mặt mình.",
       "key_tech": "Establishing Hook Shot • Close-Up / Macro Detail Shot",
       "shooting_style": {
         "id": "walk-and-talk",
@@ -6691,7 +6765,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Phân tích chuyên sâu ngôn ngữ điện ảnh và nghệ thuật thị giác cho @100004411368773",
+      "purpose": "Bài học từ lỗi sai: Tự cầm máy quay một góc trung cận suốt 43 giây làm chìm sản phẩm và lộ cắt giật.",
       "tech_tags": [
         "Cầm máy selfie 1 tay",
         "Vừa đi vừa nói (Walk & Talk)",
@@ -7080,8 +7154,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@yula_andrieieva_DgHoOfvxkgp_day_29_of_learning_cinematography…",
       "shortcode": "DgHoOfvxkgp",
-      "title_vi": "Quay B-Roll cận thao tác bàn phím và màn hình làm việc",
-      "quick_takeaway": "Video thực hành các góc máy cận cảnh (Macro) và đặc tả (Extreme Close-up) để kể chuyện về quá trình làm việc.",
+      "title_vi": "Giữ cảnh gõ phím tám giây tối mù rồi phơi chữ gõ bừa lên màn hình",
+      "quick_takeaway": "Mọi cảnh cận màn hình phải hiện nội dung công việc thật và luôn có mặt người thật chốt cuối bài.",
       "key_tech": "Establishing Hook Shot • Low-key Lighting • Close-Up / Macro Detail Shot",
       "shooting_style": {
         "id": "dien-anh",
@@ -7117,7 +7191,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Học viên biết cách thay đổi cỡ cảnh linh hoạt để tạo nhịp điệu cho các cảnh quay tĩnh tại bàn.",
+      "purpose": "Bài học từ lỗi sai: Kéo dài cảnh tối hơn 8 giây và quay cận màn hình gõ chữ rác làm mất uy tín.",
       "tech_tags": [
         "Cận cảnh (CU: quay sát chi tiết)",
         "b-roll máy tính",
@@ -7497,8 +7571,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@iman.lizi_Df7QOGHoLpa_the_little_comforts_I_never_get_tired_of_☕️",
       "shortcode": "Df7QOGHoLpa",
-      "title_vi": "Tám góc máy tĩnh bắt khói trầm, ánh nến và nắng xiên ấm áp trong nhà",
-      "quick_takeaway": "Chuỗi 8 cảnh khóa cứng chân máy tận dụng chuyển động nhỏ của dòng cà phê, lửa nến, khói trầm và nắng xiên để giữ mắt người xem trọn 9 giây mà không cần lộ mặt hay lời thoại.",
+      "title_vi": "Tám góc máy khóa tĩnh bắt nắng xiên, ánh nến và làn khói trầm trong phòng khách",
+      "quick_takeaway": "Quay khói trà, khói trầm hay nến trong nhà bắt buộc phải khóa chân máy đứng yên, chọn mảng tường râm tối làm nền phía sau làn khói và để nắng cửa sổ chiếu xiên ngang thay vì chiếu thẳng từ sau lưng vật.",
       "key_tech": "Establishing Hook Shot • Close-Up / Macro Detail Shot",
       "shooting_style": {
         "id": "dien-anh",
@@ -7534,7 +7608,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Học viên áp dụng ngay cách dùng chân máy cố định kết hợp đèn bàn vàng, nến và khói trầm để tự quay video không gian quán, homestay, nội thất hoặc sản phẩm chăm sóc nhà cửa.",
+      "purpose": "Đối chiếu 8 góc quay tĩnh trong phòng khách lúc nắng xiên: so sánh trực tiếp lỗi mất khói trầm trên nền cửa sổ trắng (Cảnh 05) với cách tách cột khói rõ nét trên nền tường râm (Cảnh 07).",
       "tech_tags": [
         "b-roll tại nhà",
         "góc máy tĩnh",
@@ -7744,8 +7818,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@pholua.official_Deq3H1Xs6ZI_Video_by_pholua.official",
       "shortcode": "Deq3H1Xs6ZI",
-      "title_vi": "Mười ba cảnh quay tô phở gà từ nồi nước dùng trong bếp ra bàn ăn",
-      "quick_takeaway": "Tránh nhốt 83% cận cảnh và đứng lì 1 góc rồi đắp chớp sáng che vết cắt; rút gọn còn 5 lần bấm Quay–Pause lệch góc >= 30° cho 1 món duy nhất và kết bằng khách ăn thật.",
+      "title_vi": "Quay quán phở sân vườn nhưng nhốt 83% thời lượng góc cận rồi đắp 9 nháy sáng",
+      "quick_takeaway": "Quay món nước 15 giây chỉ đi liền mạch một tô duy nhất; mở ngay bằng làn khói bếp, bước lệch góc 30° mỗi lần dừng máy để nối thẳng và kết bằng thực khách ăn thật.",
       "key_tech": "Establishing Hook Shot • Close-Up / Macro Detail Shot • High-key Lighting • Medium Tracking Shot",
       "shooting_style": {
         "id": "dien-anh",
@@ -7783,7 +7857,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Mẫu đối chứng rút kinh nghiệm quay món ăn: 4 điểm giữ (nền tối bắt khói, da gà bóng, đẩy tô, thảm cói) và 5 lỗi cần tránh (83% cận cảnh, đứng lì góc 45°, lạm dụng 9 lần chớp mờ, loạn món, kết thiếu người ăn).",
+      "purpose": "Bài học từ lỗi sai quán phở sân vườn: tránh mở đầu bằng bàn trống, nhốt 83% cận cảnh một góc rồi đắp 9 lần chớp sáng chồng mờ và trộn lẫn hai món làm khách rối.",
       "tech_tags": [
         "quay ẩm thực",
         "phở gà",
@@ -8481,7 +8555,7 @@ var FEDU_IDEAS_DATABASE = {
       "gdrive_folder": "https://drive.google.com/open?id=11vu3OpH9_OhpFSQw7pG30sKqsN_mjXTA",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%40maxgoldberg_DfAbG-rkch0_maxgoldbergSKYLAR_-_Fated_Flame%40skylarvp_of_c/shot_01_mid.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40maxgoldberg_DfAbG-rkch0_maxgoldbergSKYLAR_-_Fated_Flame%40skylarvp_of_c/shot_02_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40maxgoldberg_DfAbG-rkch0_maxgoldbergSKYLAR_-_Fated_Flame%40skylarvp_of_c/shot_01_mid_thumb.webp",
         "video_url": "https://media.fedu.vn/videos/swec_CEijzE",
         "video_url_original": "https://media.fedu.vn/videos/swec_CEijzE",
         "report_url": "reports/IG_@maxgoldberg_DfAbG-rkch0_maxgoldbergSKYLAR_-_Fated_Flame@skylarvp_of_c.html",
@@ -8993,8 +9067,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@jazziesillona_DfkDMLeS3OX_here’s_a_guide_to_help_you_film_and_edit_with",
       "shortcode": "DfkDMLeS3OX",
-      "title_vi": "Năm góc đặt máy tĩnh kể trọn chuyến đi tàu bằng ánh sáng cửa sổ",
-      "quick_takeaway": "Video dài 14 cảnh hướng dẫn trọn bộ công thức 5 góc máy đặt tĩnh cơ bản giúp biến bất kỳ chuyến đi tàu xe nào thành một câu chuyện hình ảnh có đầu có cuối chỉ bằng ánh sáng cửa sổ tự nhiên.",
+      "title_vi": "Năm cỡ cảnh kể chuyện chuyến tàu từ toàn cảnh ngoài kính đến bóng nắng vách gỗ",
+      "quick_takeaway": "Đi tàu hay xe khách chỉ cần 5 cảnh khóa tĩnh mỗi cảnh 3 giây: áp sát kính lấy cảnh rộng, lùi lại lấy người bên cửa, đóng khung qua viền cửa sổ, quay cận tách trà đón nắng và bắt bóng đổ cuối chiều.",
       "key_tech": "Establishing Hook Shot • Close-Up / Macro Detail Shot • Low-key Lighting",
       "shooting_style": {
         "id": "dien-anh",
@@ -9031,7 +9105,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Học viên nắm ngay khung sườn 5 cảnh quay thực tế (nơi đến, bản thân trong khung, cảnh nhìn thấy, việc trải nghiệm, chi tiết nắng bóng kết bài) để tự cầm điện thoại quay vlog hành trình chỉn chu mà không cần lộ mặt nói thoại.",
+      "purpose": "Phân tích bộ 6 cảnh kể chuyện chuyến tàu (1 mở bài + 5 cỡ cảnh từ toàn cảnh thảo nguyên đến chi tiết bóng nắng chiều) kèm cách khử bóng phản chiếu trên kính tàu.",
       "tech_tags": [
         "5 góc máy kể chuyện",
         "quay trên tàu hỏa",
@@ -9902,8 +9976,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@worldwithreece_Df0GeOJiA0W_Use_this_shot_for_your_next_video_02",
       "shortcode": "Df0GeOJiA0W",
-      "title_vi": "Chín góc cận chi tiết đón nắng cửa sổ cho đồ uống và sách tại bàn",
-      "quick_takeaway": "Các video dạng 'Steal this shot' là rổ gia vị để nhặt mỗi bài 1 cảnh cận; đừng bê nguyên cả 9 cảnh cận ghép liền nhau mà phải xen góc rộng bàn ngồi và gương mặt người thật.",
+      "title_vi": "Gom 9 cảnh toàn dí sát 20cm không lối thở rồi chèn hốc mắt mở trừng giật mình",
+      "quick_takeaway": "Video gom cảnh cận lẻ chỉ dùng để nhặt tối đa 1–2 cảnh làm gia vị; bài đăng hoàn chỉnh bắt buộc mở góc rộng bàn ngồi và kết bằng gương mặt người thưởng thức.",
       "key_tech": "Góc máy • B-Roll Chỉn Chu • Góc Máy Đời Thường • Góc Nhìn POV • Establishing Hook Shot • Close-Up / Macro Detail Shot • Low-key Lighting",
       "shooting_style": {
         "id": "dien-anh",
@@ -9951,7 +10025,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Mẫu học có chọn lọc (Gói 4 cảnh cận lẻ đón nắng cửa sổ): mượn lẻ cú đặt ly ngược sáng và xòe trang sách dưới vệt nắng rất đẹp, nhưng đừng chép thành 1 bài 100% siêu cận không có không gian.",
+      "purpose": "Bài học từ lỗi sai gói cảnh cận cửa sổ: tránh ghép liền 9/9 cảnh dí sát 20cm làm mù không gian quán và tránh chèn cảnh siêu cận con mắt gây giật mình.",
       "tech_tags": [
         "cảnh cận chi tiết",
         "ánh sáng cửa sổ",
@@ -10008,8 +10082,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@imustafakucuk_Dd2DoW7u55z_Can’t_sleep",
       "shortcode": "Dd2DoW7u55z",
-      "title_vi": "Tám góc cận làm việc đêm khuya tại bàn nối vòng lặp mở đóng máy tính",
-      "quick_takeaway": "Kể trọn tâm trạng thức khuya làm việc lúc 00:01 không cần lời thoại nhờ 8 góc cận cảnh ánh sáng ấm áp và thủ thuật mở - đóng nắp laptop tạo vòng lặp vô tận.",
+      "title_vi": "Bảy cảnh dựng phim đêm khuya nối vòng lặp mở nắp máy tính với nhịp quét tối",
+      "quick_takeaway": "Khi quay góc làm việc ban đêm với đèn bàn, chỉ lấy ánh sáng hắt lên tay và mặt chứ không để bóng đèn trần trụi lọt thẳng vào ống kính; muốn tạo vòng lặp cuối về đầu, hãy quay cảnh mở và đóng nắp máy trên cùng một chân máy cố định.",
       "key_tech": "Establishing Hook Shot • Low-key Lighting • Close-Up / Macro Detail Shot",
       "shooting_style": {
         "id": "dien-anh",
@@ -10055,7 +10129,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Học viên áp dụng ngay cách tắt đèn trần, dùng 1 đèn ngủ vàng ấm kết hợp ánh sáng màn hình để tự quay chuỗi cảnh làm việc tại bàn chỉn chu bằng điện thoại.",
+      "purpose": "Giải phẫu 7 cảnh làm việc đêm khuya của @imustafakucuk: kỹ thuật quay 1 lần tách đôi tạo vòng lặp mở – gập nắp máy tính, quét tối sang đồng hồ 00:01 và cách giấu bóng đèn bàn cháy sáng.",
       "tech_tags": [
         "b-roll bàn làm việc",
         "quay thiếu sáng",
@@ -11704,8 +11778,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@iman.lizi_Dfj5RUro7oG_the_table,_where_my_favorite_part_of_the_day",
       "shortcode": "Dfj5RUro7oG",
-      "title_vi": "Chín góc tĩnh buổi sáng bên bàn gỗ với khói trầm và ấm rót cà phê",
-      "quick_takeaway": "Video sử dụng chuỗi cảnh quay phụ (B-Roll) với ánh sáng tự nhiên và đạo cụ tối giản để tạo không khí bình yên.",
+      "title_vi": "Băm vụn 9 cảnh bàn trà trong 10 giây không thấy nổi một gương mặt người",
+      "quick_takeaway": "Dọn bớt đồ thừa trên bàn, giữ cảnh đủ 2,5 giây và bắt buộc có gương mặt người thật cuối bài.",
       "key_tech": "Establishing Hook Shot • Close-Up / Macro Detail Shot",
       "shooting_style": {
         "id": "dien-anh",
@@ -11741,7 +11815,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Học viên học được cách sắp xếp bố cục bàn và tận dụng ánh sáng cửa sổ để quay clip chill.",
+      "purpose": "Bài học từ lỗi sai: Tránh băm vụn cảnh tĩnh vật 1 giây bày rối mặt bàn mà vắng mặt con người.",
       "tech_tags": [
         "b-roll",
         "quay phim điện thoại",
@@ -11870,8 +11944,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@nata_kravchunas_DeWup5NInz0_The_beauty_of_Budapest,_static_shots",
       "shortcode": "DeWup5NInz0",
-      "title_vi": "Mười khung hình giữ máy đứng yên ghi lại kiến trúc và nhịp sống phố xá",
-      "quick_takeaway": "Giữ máy đứng yên chờ tàu xe tự trôi qua khung là mẹo rất sang, nhưng đi dẫn đoàn đừng ghép 10 cảnh kiến trúc xa rời rạc mà hãy xen cận cảnh ăn uống và kết bằng nụ cười của khách.",
+      "title_vi": "Quay du lịch châu Âu nhưng ngâm 4,2 giây tắc đường và ghép 10 góc xa vắng khách",
+      "quick_takeaway": "Quay du lịch dẫn đoàn phải mở ngay biểu tượng điểm đến trong 2 giây đầu, xen cận cảnh ăn uống trải nghiệm và kết bằng gương mặt du khách thay vì mái nhà trống.",
       "key_tech": "Establishing Hook Shot • Medium Tracking Shot • Close-Up / Macro Detail Shot",
       "shooting_style": {
         "id": "dien-anh",
@@ -11907,7 +11981,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Mẫu học có chọn lọc cho ngành Du lịch: học kỹ thuật giữ yên khung máy ngang thẳng đường chân trời và đợi tàu chạy qua khung, nhưng cần cắt ngắn cảnh mở 4,17s và thêm cận cảnh trải nghiệm cùng gương mặt du khách.",
+      "purpose": "Bài học từ lỗi sai video du lịch: tránh đốt 4,17 giây mở màn vào đường phố tắc xe và ghép 10 cảnh kiến trúc xa rời rạc thiếu cận cảnh ẩm thực lẫn nụ cười du khách.",
       "tech_tags": [
         "b-roll tĩnh",
         "budapest",
@@ -12325,8 +12399,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@mukgenie_DfmbzVhKMNW_미친_미박삼겹_땜에_을지로_다시_가야_됨_초불집",
       "shortcode": "DfmbzVhKMNW",
-      "title_vi": "14 cảnh cận xếp thịt nướng, rưới sốt và xúc cơm canh cắt khớp trống",
-      "quick_takeaway": "Quay đồ nướng đừng chúi máy xuống mặt bàn suốt 14 cảnh; hãy giữ 2 cú cận thịt xém vàng rồi mở rộng ra không gian bàn nướng hút khói sạch và kết bằng khách cuốn rau ăn thật.",
+      "title_vi": "Quay quán thịt nướng nhưng chúi sát mặt bàn inox 100% thời lượng, giấu sạch chỗ ngồi",
+      "quick_takeaway": "Khách đi ăn nướng rất sợ quán bí ám mùi; sau cú cận thịt xém vàng đầu tiên phải lùi rộng thấy bàn ghế, ống hút khói và kết bằng khách cuốn rau xanh ăn thật.",
       "key_tech": "Establishing Hook Shot • Medium Tracking Shot • Close-Up / Macro Detail Shot",
       "shooting_style": {
         "id": "dien-anh",
@@ -12365,7 +12439,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Mẫu đối chứng quán nướng F&B: học cách dùng nền cơm trắng tôn màu thịt xém vàng, nhưng tránh lỗi dí 100% cận cảnh mặt bàn inox làm mất sạch không gian quán và gây ngấy.",
+      "purpose": "Bài học từ lỗi sai quán thịt nướng: tránh chúi sát mặt bàn inox 100% thời lượng làm mất sạch không gian quán, cắt giật cùng góc chúc và dội ngập sốt đỏ gây ngấy.",
       "tech_tags": [
         "thịt nướng Hàn Quốc",
         "quay đồ ăn tại bàn",
@@ -13593,8 +13667,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@neolumo.uralsk_DfZnR-dMeSl_💉_Ботокстан_қорқудың_қажеті_жоқ",
       "shortcode": "DfZnR-dMeSl",
-      "title_vi": "Chuyên viên thẩm mỹ cầm hộp thuốc và kim tiêm thật giải đáp nỗi sợ",
-      "quick_takeaway": "💡 Điểm ăn tiền: Đập tan tâm lý sợ đau của khách làm đẹp bằng cách giơ trực tiếp hộp thuốc, quay cận cảnh đầu kim siêu mảnh và đổi 6 góc bối cảnh trong phòng khám để giữ mắt người xem suốt 80 giây.",
+      "title_vi": "Giải thích tiêm thẩm mỹ không đau nhưng đứng nói suông 68 giây trên 80 giây",
+      "quick_takeaway": "Video giải thích dịch vụ thẩm mỹ không được nói suông quá 6 giây một góc; phải đưa đầu kim và biểu cảm êm ái của khách thật lên hình.",
       "key_tech": "Establishing Hook Shot • Close-Up / Macro Detail Shot • High-key Lighting",
       "shooting_style": {
         "id": "talking-head",
@@ -13629,7 +13703,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "🎯 Áp dụng cho chủ Spa & Phòng khám: Cầm sản phẩm và dụng cụ thật trên tay khi nói trước ống kính, kết hợp đổi góc đứng (trước rèm, qua gương, cạnh giường khách, ngồi ghế) để video tư vấn dài không bị nhàm chán.",
+      "purpose": "Bài học từ lỗi sai video chuyên gia Spa: tránh đứng ngồi nói chay kéo lê 80 giây, cắt trùng góc trước gương và kết bằng tấm logo tĩnh.",
       "tech_tags": [
         "Hook 2s đầu (cảnh mở màn giữ chân người xem)",
         "Trung cảnh (MS: lấy từ thắt lưng trở lên)",
@@ -14738,8 +14812,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@1995shomedecor_7704316044847877397_Nhà_bà_nào_nhiều_giày_thì_tham_khảo_dạng_tủ_g",
       "shortcode": "IG_@1995shomedecor_7704316044847877397_Nhà_bà_nào_nhiều_giày_thì_tham_khảo_dạng_tủ_g",
-      "title_vi": "Biến góc tường trống thành tủ giày kèm hiệu ứng hiện đồ từng ngăn",
-      "quick_takeaway": "Quay nội thất phải có 1 góc chéo 45° dọc lối đi để khách thấy tủ không làm chật nhà, người giới thiệu đứng nép sang hông thay vì quay lưng chắn tủ và bỏ sạch sticker hoạt hình.",
+      "title_vi": "Quay tủ giày đặt đóng nhưng đứng chắn lưng giữa tủ và dán nhãn mèo lòe loẹt",
+      "quick_takeaway": "Quay tủ nội thất bắt buộc có 1 góc chéo 45° dọc lối đi để chứng minh không chật nhà, người dẫn đứng nép sang hông và gỡ sạch nhãn hoạt hình.",
       "key_tech": "Establishing Hook Shot • Close-Up / Macro Detail Shot • High-key Lighting • Medium Tracking Shot • Low-key Lighting",
       "shooting_style": {
         "id": "chuyen-canh",
@@ -14775,7 +14849,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Mẫu đối chứng nội thất tủ đóng riêng: giữ cách khoe khoang che cầu dao điện và đổi màu vân gỗ, nhưng tránh lỗi đứng quay lưng chắn tủ, thiếu góc chéo lối đi và dán nhãn hoạt hình làm giảm độ sang.",
+      "purpose": "Bài học từ lỗi sai nội thất đặt đóng: tránh đứng quay lưng chắn giữa mặt tủ, dán nhãn mèo hoạt hình và quên góc chéo dọc hành lang làm khách không đo được độ rộng lối đi.",
       "tech_tags": [
         "static-tripod",
         "before-after-reveal",
@@ -15060,8 +15134,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@ssmbx_22_De66aAuyeE-_DASHIMAKI_dual_pov🍳",
       "shortcode": "De66aAuyeE-",
-      "title_vi": "Ghép hai góc quay cùng lúc cảnh tráng trứng cuộn và xếp hộp cơm",
-      "quick_takeaway": "Khi đã có 2 góc máy lệch nhau 90°, hãy cắt dựng xen kẽ từng khung tràn màn hình thay vì ghép chia đôi trên–dưới suốt 10 cảnh làm mắt người xem phân tán.",
+      "title_vi": "Quay sẵn hai góc vuông góc nhưng ghép chia đôi 10 cảnh làm món trứng bé một nửa",
+      "quick_takeaway": "Khi có 2 góc máy vuông góc 90°, hãy cắt dựng xen kẽ từng khung tràn màn hình thay vì ép chia đôi trên–dưới suốt 10 cảnh làm món ăn teo nhỏ.",
       "key_tech": "Establishing Hook Shot • Medium Tracking Shot • Low-key Lighting • Close-Up / Macro Detail Shot",
       "shooting_style": {
         "id": "dien-anh",
@@ -15097,7 +15171,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Mẫu học có chọn lọc cho bếp F&B: học cách đặt 2 góc máy lệch 90° (đỉnh chảo và ngang hông) cùng phối màu hộp cơm, nhưng bỏ lối chia đôi màn hình kéo dài 10 cảnh làm món ăn bé một nửa.",
+      "purpose": "Bài học từ lỗi sai bếp ăn: tránh ghép chia đôi màn hình suốt 10 cảnh làm chảo trứng bé một nửa và tránh khóa 1 chân máy cuối bài cắt nhòe lưỡi dao.",
       "tech_tags": [
         "Góc cao / Flatlay (chụp thẳng từ trên xuống)",
         "Cận cảnh (CU: quay sát chi tiết)",
@@ -15303,8 +15377,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@worldwithreece_Der2Xm_skf9_Shot_ideas_you_can_use_to_film_your_life",
       "shortcode": "Der2Xm_skf9",
-      "title_vi": "Năm góc đặt điện thoại lạ mắt từ ngăn tủ lạnh đến gương xe ngoài phố",
-      "quick_takeaway": "Biến 5 khoảnh khắc đời thường thành thước phim có chiều sâu nhờ đặt máy trong tủ lạnh, tận dụng vũng nước phản chiếu, khung gương ô tô, vật cản tiền cảnh và ngược sáng hoàng hôn.",
+      "title_vi": "Năm góc đặt máy đời thường từ ngăn tủ lạnh đến vũng nước phản chiếu",
+      "quick_takeaway": "Góc nhìn xuyên khe và gương chiếu hậu chỉ phát huy tác dụng khi phần tiền cảnh xung quanh tối hơn chủ thể; hễ rìa khung hoặc tiền cảnh bị cháy trắng, mắt người xem sẽ trượt khỏi nhân vật chính.",
       "key_tech": "Góc máy • B-Roll Chỉn Chu • Góc Máy Đời Thường • Góc Nhìn POV • Establishing Hook Shot • Low-key Lighting • Close-Up / Macro Detail Shot",
       "shooting_style": {
         "id": "dien-anh",
@@ -15341,7 +15415,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Học viên lấy ngay làm bài tập thực hành 5 góc đặt điện thoại cố định một mình không cần người quay phụ để gom kho cảnh phụ (B-Roll) cho kênh cá nhân.",
+      "purpose": "Giải phẫu 5 ý tưởng góc máy đời sống của @worldwithreece (6 cảnh thật, 2 giây/cảnh): cách giữ góc POV tủ lạnh, phản chiếu mặt nước và tránh bẫy lóa sáng tiền cảnh.",
       "tech_tags": [
         "Cận cảnh (CU: quay sát chi tiết)",
         "Bố cục 1/3 & Đường dẫn mắt",
@@ -15622,8 +15696,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@yula_andrieieva_DezFNT-s1Ny_You_don’t_need_a_complicated_scene_to_make_a",
       "shortcode": "DezFNT-s1Ny",
-      "title_vi": "Biến cảnh tưới cây tại quầy bếp thành tám góc máy đẹp mắt",
-      "quick_takeaway": "⚡ Sử dụng quy tắc 2s đầu (Visual Hook) để định hình nhịp điệu và không gian trước khi đi vào chi tiết. ➔ Dùng góc cận xen kẽ góc toàn để tạo nhịp co giãn thị giác (Breathe In - Breathe Out) cho người xem.",
+      "title_vi": "Sáu cỡ cảnh quay một góc tưới cây quầy bếp không cần đổi bối cảnh",
+      "quick_takeaway": "Muốn quay một việc đơn giản trong nhà thành chuỗi hình cuốn hút, đừng đổi bối cảnh mà hãy đổi khoảng cách và độ cao đặt máy qua 6 nấc: Toàn – Trung – Cận tay – Xuyên khe – Góc thấp – Siêu cận chi tiết.",
       "key_tech": "Establishing Hook Shot • Close-Up / Macro Detail Shot • Low-key Lighting",
       "shooting_style": {
         "id": "dien-anh",
@@ -15660,7 +15734,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Phân tích chuyên sâu ngôn ngữ điện ảnh và nghệ thuật thị giác cho @yula_andrieieva",
+      "purpose": "Giải phẫu công thức 1 bối cảnh 6 cỡ cảnh (One Scene Six Shots) tưới cây trên đảo bếp của @yula_andrieieva: cách tách cỡ cảnh và tránh lọt thanh đèn trần cháy sáng.",
       "tech_tags": [
         "Công thức 6 cỡ cảnh",
         "Tiền cảnh mờ (Shoot Through)",
@@ -15946,8 +16020,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@susuletas_DdE2qP1o3hQ_Huzuru_evinde_bulanlar_🌿🫶🏻",
       "shortcode": "DdE2qP1o3hQ",
-      "title_vi": "Quay 15 cảnh góc nhà chuyển từ nắng chiều sang ánh nến ấm buổi tối",
-      "quick_takeaway": "Quay phòng nghỉ hay góc nhà đừng băm 0,4 giây qua 15 món đồ nhỏ lẻ; hãy mở 1 góc rộng thấy trọn căn phòng, giữ nhịp cắt êm 2 giây và kết bằng người thật ngồi thư giãn.",
+      "title_vi": "Quay không gian sống nhưng băm 15 góc tĩnh vật vụn và treo chữ sai chính tả",
+      "quick_takeaway": "Quay homestay hay góc nhà đừng băm 0,4 giây qua 15 món đồ lẻ; phải mở 1 góc rộng thấy trọn phòng, giữ nhịp 2 giây và kết bằng người thật ngồi thư giãn.",
       "key_tech": "Establishing Hook Shot • Close-Up / Macro Detail Shot • Low-key Lighting",
       "shooting_style": {
         "id": "dien-anh",
@@ -15983,7 +16057,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Mẫu đối chứng không gian sống & homestay: học cách bắt bóng nắng rèm voan và khói trầm trên nền tối, nhưng tránh lỗi ghép 15 cảnh tĩnh vật vụn 0,4s làm mù bố cục căn phòng và gõ sai chính tả chữ giữa màn hình.",
+      "purpose": "Bài học từ lỗi sai không gian sống & homestay: tránh băm 15 góc tĩnh vật vụn 0,4 giây không thấy hình thù căn phòng, treo chữ sai chính tả và kết bằng đồ vật xoay vắng người.",
       "tech_tags": [
         "Không gian sống",
         "B-Roll đời thường",
@@ -16191,8 +16265,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@khan.ayan9_DeUMZwQtAHM_blink",
       "shortcode": "DeUMZwQtAHM",
-      "title_vi": "Chuyển cảnh nối tám đồ vật hình tròn trùng tâm từ bàn học xuống bếp",
-      "quick_takeaway": "Kỹ thuật nối đồng dạng hình tròn chỉ đắt khi dùng đúng 1 lần giữa hai vật có liên kết câu chuyện; ghép liền 8 đồ vật lặt vặt ở tốc độ 0,4 giây chỉ để khoe dựng chứ không bán được hàng.",
+      "title_vi": "Nhồi 6 đồ vật tròn rời rạc nháy 0,4 giây làm khách hoa mắt không hiểu bán gì",
+      "quick_takeaway": "Chuyển cảnh đồng dạng hình tròn chỉ dùng tối đa 1 lần giữa hai vật có liên kết nhân quả thật; nhồi hàng loạt đồ vật rời rạc ở tốc độ 0,4 giây làm rỗng thông tin bán hàng.",
       "key_tech": "Establishing Hook Shot • Close-Up / Macro Detail Shot • Low-key Lighting",
       "shooting_style": {
         "id": "dien-anh",
@@ -16227,7 +16301,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Mẫu học có chọn lọc về chuyển cảnh đồng dạng (Match Cut): mượn cụm nối có nhân quả từ vòng lửa bếp sang nồi trà và cốc trà, nhưng tránh bẫy nhồi 8 vật tròn rời rạc cắt 0,4s gây mỏi mắt.",
+      "purpose": "Bài học từ lỗi sai chuyển cảnh đồng dạng: tránh nhồi 6 đồ vật tròn vô nghĩa cắt nháy 0,4 giây gây chói mắt và làm khách không hiểu kênh bán sản phẩm gì.",
       "tech_tags": [
         "Match Cut",
         "Cận cảnh (CU)",
@@ -16823,8 +16897,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@jade.got.curious_DepzH7jxO0z_Nothing_in_these_shots_was_special._A_shadow",
       "shortcode": "DepzH7jxO0z",
-      "title_vi": "So sánh góc rộng lộn xộn với góc phóng cận cắt bỏ vật thừa rối mắt",
-      "quick_takeaway": "Bài tập thực chiến về nghệ thuật Phép Trừ trong bố cục (Framing & Telephoto Zoom): Đặt 3 bối cảnh đời thường lộn xộn (quán cà phê, cây ven đường, đài phun nước cạnh xe ủi công trường) đối chiếu trực diện với cú máy zoom cận 3x-5x và ngược sáng giờ vàng, kết lại bằng khoảnh khắc hậu trường người bố cùng cầm điện thoại tập quay.",
+      "title_vi": "Giải phẫu 3 cặp đối chứng từ 1x rộng rối sang Zoom 2x–3x đón nắng thấp (gộp chuẩn 8 cảnh thật)",
+      "quick_takeaway": "Không cần tìm bối cảnh cầu kỳ: đứng yên bấm Zoom 2x–3x khóa Tĩnh lúc nắng thấp giúp xóa sạch rác nền (ghế xám, rào sắt, xe ủi vàng), miễn là cắt thẳng không lạm dụng kỹ xảo phóng mờ.",
       "key_tech": "Establishing Hook Shot • Close-Up / Macro Detail Shot • Medium Tracking Shot • Wide Establishing Shot",
       "shooting_style": {
         "id": "dien-anh",
@@ -16859,7 +16933,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Phân tích chuyên sâu ngôn ngữ điện ảnh và nghệ thuật thị giác cho @jade.got.curious",
+      "purpose": "Giải phẫu điện ảnh 4 cặp song song (gộp chuẩn 8 cảnh thật từ 14 mảnh vụn): đối chiếu trực diện góc 1x dính bàn ghế/rào sắt/xe ủi với góc Zoom 2x–3x khóa tĩnh đón nắng chiều.",
       "tech_tags": [
         "Bố cục 1/3 & Đường dẫn mắt",
         "Cận cảnh (CU)",
@@ -17584,8 +17658,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@yula_andrieieva_DeaMdF4RjPv_day_5_of_learning_cinematography…",
       "shortcode": "DeaMdF4RjPv",
-      "title_vi": "Quay cảnh mở tủ lạnh lấy nước và rót ra cốc bằng góc nhìn lạ",
-      "quick_takeaway": "Đừng lấy lòng bàn tay che ống kính để chuyển cảnh vì vừa nhòe đục vừa dễ bẩn kính, và khi quay cận chiếc cốc liên tiếp nhớ đổi từ góc ngang sang góc chéo 45° thay vì phóng thẳng cùng một trục.",
+      "title_vi": "Giải phẫu chuỗi 8 cảnh lấy nước từ góc đặt trong tủ lạnh tới cận rót ly tách sáng",
+      "quick_takeaway": "Khi quay chuỗi đồ uống tại nhà, hãy phối hợp góc POV đặt trong lòng tủ lạnh (khóa sáng −0,7 EV, lùi vật 12cm) với góc cận 2x–3x nền tối đón sáng ngược xuyên qua bọt nước.",
       "key_tech": "Establishing Hook Shot • Low-key Lighting • Close-Up / Macro Detail Shot • High-key Lighting",
       "shooting_style": {
         "id": "dien-anh",
@@ -17623,7 +17697,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Mẫu rút kinh nghiệm sát sườn cho người mới tập quay: học cú nối hành động bật nắp lon và tiền cảnh lá cây cửa sổ, đồng thời tránh 2 lỗi kinh điển là úp tay che bít ống kính và cắt phóng gần trên cùng một trục ngang 0°.",
+      "purpose": "Giải phẫu chuỗi 8 cảnh lấy nước từ góc POV đặt trong tủ lạnh đến đặc tả 2x–3x rót nước vào thành ly tách sáng.",
       "tech_tags": [
         "Góc máy POV tủ lạnh",
         "Chuyển cảnh che ống kính",
@@ -17813,7 +17887,7 @@ var FEDU_IDEAS_DATABASE = {
       "gdrive_folder": "",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%40medium.lady_DeNRxHJPgse_No_shade_no_shame%2C_please_put_down_your_phone/shot_01_mid.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40medium.lady_DeNRxHJPgse_No_shade_no_shame%2C_please_put_down_your_phone/shot_02_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40medium.lady_DeNRxHJPgse_No_shade_no_shame%2C_please_put_down_your_phone/shot_01_mid.webp",
         "video_url": "https://media.fedu.vn/videos/8oIelIZi_4c",
         "video_url_original": "https://media.fedu.vn/videos/8oIelIZi_4c",
         "report_url": "reports/IG_@medium.lady_DeNRxHJPgse_No_shade_no_shame,_please_put_down_your_phone.html",
@@ -18665,8 +18739,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@page_vrn_DdT9nr_o_SP_Каким_бы_ни_был_ваш_завтрак,_в_P+AGE_он_будет",
       "shortcode": "DdT9nr_o_SP",
-      "title_vi": "Quay thực đơn bữa sáng bằng cách xoay đĩa đồng tâm và cắt cận nhân bánh",
-      "quick_takeaway": "Đồ ăn sáng cần nhịp 1,5–2,5 giây để mắt kịp cảm nhận độ mềm sánh; đừng xoay đĩa nhòe hình hay băm 0,3 giây nhảy cóc 4 món khiến khách xem xong chẳng nhớ nổi món nào.",
+      "title_vi": "Quảng cáo bữa sáng thư thái nhưng băm nát 14 cảnh trong 7 giây làm khách hoa mắt",
+      "quick_takeaway": "Món ăn sáng cần tối thiểu 1,8–2,5 giây tĩnh trên mỗi khung để mắt cảm nhận độ mềm sánh và ánh nắng quán, thay vì cắt nháy giật cục theo nhạc nhanh.",
       "key_tech": "Chuyển cảnh 1 • Spin Match Cut • Macro Food Porn • Visual Hook • Yolk Ooze Money Shot",
       "shooting_style": {
         "id": "chuyen-canh",
@@ -18700,7 +18774,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Mẫu đối chứng thực đơn bữa sáng: giữ lại cú rạch lòng đỏ trứng 1 giây và xắn cốt bánh xốp, nhưng tránh lỗi băm nát 14 cảnh trong 7 giây (0,4s/cảnh) và xoay đĩa nhòe mờ làm khách hoa mắt.",
+      "purpose": "Bài học từ lỗi sai thực đơn bữa sáng: tránh băm nát 14 cảnh trong 7 giây (0,16–0,5s/cảnh), xoay đĩa nhòe mờ và nhảy loạn 4 món làm khách hoa mắt quên sạch thực đơn.",
       "tech_tags": [
         "am-thuc",
         "review-do-an",
@@ -21117,8 +21191,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@framebygeorge_DdMh8uRukGJ_Day_16_learning_cinematography",
       "shortcode": "DdMh8uRukGJ",
-      "title_vi": "Quay cốc nước nóng bốc khói nổi bật nhờ chọn nền tối và vệt nắng hẹp",
-      "quick_takeaway": "Thực hành ánh sáng Cinematic (Learning Cinematography) từ việc setup máy ảnh đến tận dụng nguồn sáng phụ (vệt nắng, bóng râm) cho cảnh tĩnh vật.",
+      "title_vi": "Mất hai cảnh khoe máy ảnh rồi bỏ rơi đồ uống sang năm cảnh tĩnh",
+      "quick_takeaway": "Mỗi cảnh B-Roll phải nối tiếp hành động của nhân vật chính và chốt bài bằng gương mặt người thật.",
       "key_tech": "Establishing Hook Shot • Close-Up / Macro Detail Shot • Low-key Lighting",
       "shooting_style": {
         "id": "dien-anh",
@@ -21150,7 +21224,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Phân tích chuyên sâu ngôn ngữ điện ảnh và nghệ thuật thị giác cho @framebygeorge",
+      "purpose": "Bài học từ lỗi sai: Khoe máy đầu bài rồi cắt sang 5 cảnh cây lá tĩnh làm đứt mạch và vắng bóng con người.",
       "tech_tags": [
         "Low-key Lighting",
         "Chiaroscuro",
@@ -21263,8 +21337,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@framebygeorge_DdcH-N-ONJw_Day_21_learning_cinematography",
       "shortcode": "DdcH-N-ONJw",
-      "title_vi": "Quay góc bếp buổi sáng với bình hoa bên cửa sổ và ly cà phê ngược nắng",
-      "quick_takeaway": "Khắc họa vẻ đẹp của ánh sáng tự nhiên qua những góc cận cảnh sinh hoạt đời thường",
+      "title_vi": "Chín cảnh nhảy loạn trong nhà ra cổng mạng nhện mà giấu kín mặt người",
+      "quick_takeaway": "Giữ thống nhất một trục không gian sạch sáng và luôn cho thấy rõ mặt người thật ở cảnh kết.",
       "key_tech": "Establishing Hook Shot • Low-key Lighting • Close-Up / Macro Detail Shot",
       "shooting_style": {
         "id": "storytelling",
@@ -21296,7 +21370,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Phân tích chuyên sâu ngôn ngữ điện ảnh và nghệ thuật thị giác cho @framebygeorge",
+      "purpose": "Bài học từ lỗi sai: Nhảy loạn không gian từ bếp ra cổng mạng nhện và cắt cụt đầu làm hỏng mạch cảm nhận.",
       "tech_tags": [
         "Window Light",
         "Macro Detail",
@@ -22022,8 +22096,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@takashi.film_DddqrBQy8lQ_One_day,_Vietnam._🇻🇳",
       "shortcode": "DddqrBQy8lQ",
-      "title_vi": "Mười một khung hình đối xứng ghi lại vẻ đẹp làng nghề và đồng quê Việt",
-      "quick_takeaway": "Một ngày tại Việt Nam qua lăng kính điện ảnh: nghệ thuật kết hợp giữa hoa văn hình học làng nghề bản địa và chân dung con người lao động mộc mạc.",
+      "title_vi": "Mười khung hình đối xứng tâm ghi lại làng hương, đan đó tre và non nước Việt Nam",
+      "quick_takeaway": "Muốn ghép 10 địa điểm khác nhau trong 10 giây mà không rối mắt, hãy khóa mọi chủ thể chính (nón lá, người thợ, mái đền) vào đúng chính tâm khung hình .5 để mắt người xem đứng yên một chỗ khi cảnh thay đổi.",
       "key_tech": "Establishing Hook Shot • Low-key Lighting • Close-Up / Macro Detail Shot • Wide Establishing Shot • Medium Tracking Shot",
       "shooting_style": {
         "id": "storytelling",
@@ -22057,7 +22131,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Phân tích chuyên sâu ngôn ngữ điện ảnh và nghệ thuật thị giác cho @takashi.film",
+      "purpose": "Bài tham khảo 10 khung hình đối xứng tâm quay làng nghề Việt Nam của @takashi.film: học quy luật neo tâm .5 khi cắt nhanh và cách quy đổi góc cao về điện thoại.",
       "tech_tags": [
         "One Day In Vietnam",
         "Làng Nghề Truyền Thống",
@@ -22465,7 +22539,7 @@ var FEDU_IDEAS_DATABASE = {
       "gdrive_folder": "https://drive.google.com/open?id=1jpYV1rRzpuPRMXcYkd1oVjIxfm7pBZFo",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%40ELENA_%F0%9D%97%94%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%81%F0%9D%97%B5%F0%9D%97%B2%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%B0_%F0%9D%97%9C%F0%9D%97%BB%F0%9D%98%80%F0%9D%97%BD%F0%9D%97%B6%F0%9D%97%BF%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%BC%F0%9D%97%BB_%F0%9D%97%9F%F0%9D%97%B6%F0%9D%97%B3%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%81%F0%9D%98%86%F0%9D%97%B9%F0%9D%97%B2_Ddb6rA7NwQd_Video_by_elenabuntushak/shot_01_mid.jpg",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40ELENA_%F0%9D%97%94%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%81%F0%9D%97%B5%F0%9D%97%B2%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%B0_%F0%9D%97%9C%F0%9D%97%BB%F0%9D%98%80%F0%9D%97%BD%F0%9D%97%B6%F0%9D%97%BF%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%BC%F0%9D%97%BB_%F0%9D%97%9F%F0%9D%97%B6%F0%9D%97%B3%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%81%F0%9D%98%86%F0%9D%97%B9%F0%9D%97%B2_Ddb6rA7NwQd_Video_by_elenabuntushak/shot_01_mid.jpg",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40ELENA_%F0%9D%97%94%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%81%F0%9D%97%B5%F0%9D%97%B2%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%B0_%F0%9D%97%9C%F0%9D%97%BB%F0%9D%98%80%F0%9D%97%BD%F0%9D%97%B6%F0%9D%97%BF%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%BC%F0%9D%97%BB_%F0%9D%97%9F%F0%9D%97%B6%F0%9D%97%B3%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%81%F0%9D%98%86%F0%9D%97%B9%F0%9D%97%B2_Ddb6rA7NwQd_Video_by_elenabuntushak/shot_02_mid.jpg",
         "video_url": "https://media.fedu.vn/videos/Ddb6rA7NwQd.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Ddb6rA7NwQd.mp4",
         "report_url": "reports/IG_@ELENA_𝗔𝗲𝘀𝘁𝗵𝗲𝘁𝗶𝗰_𝗜𝗻𝘀𝗽𝗶𝗿𝗮𝘁𝗶𝗼𝗻_𝗟𝗶𝗳𝗲𝘀𝘁𝘆𝗹𝗲_Ddb6rA7NwQd_Video_by_elenabuntushak.html",
@@ -23557,8 +23631,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@adz.mov_DdGQQL-ih_O_the_land_of_smiles_🇹🇭_#thailand_#cinematograp",
       "shortcode": "DdGQQL-ih_O",
-      "title_vi": "Chuỗi cảnh ngắn ghi lại vẻ đẹp đường phố và con người Thái Lan theo nhạc",
-      "quick_takeaway": "⚡ Sử dụng quy tắc 2s đầu (Visual Hook) để định hình nhịp điệu và không gian trước khi đi vào chi tiết. ➔ Dùng góc cận xen kẽ góc toàn để tạo nhịp co giãn thị giác (Breathe In - Breathe Out) cho người xem.",
+      "title_vi": "Kể chuyện xứ sở nụ cười nhưng băm 11 cảnh dưới 0,7 giây toàn lưng xe và rác",
+      "quick_takeaway": "Quay du lịch theo chủ đề con người phải giữ mỗi cảnh 2–3 giây nhìn rõ gương mặt chính diện, lọc sạch rác rìa khung và kết bằng nụ cười thật.",
       "key_tech": "Establishing Hook Shot • Low-key Lighting • Close-Up / Macro Detail Shot • Medium Tracking Shot",
       "shooting_style": {
         "id": "talking-head",
@@ -23591,7 +23665,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Phân tích chuyên sâu ngôn ngữ điện ảnh và nghệ thuật thị giác cho @adz.mov",
+      "purpose": "Bài học từ lỗi sai video du lịch: tránh băm 11 cảnh dưới 0,7 giây, quay toàn bóng lưng xe cộ lạc chủ đề và kết bằng tòa nhà trống.",
       "tech_tags": [
         "Establishing Hook Shot",
         "Low-key Lighting",
@@ -24254,8 +24328,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@jigummmmm_DdnqexOTN8A_설거지하는_모습도_예쁘게_찍을_수_있냐고요",
       "shortcode": "DdnqexOTN8A",
-      "title_vi": "Biến cảnh rửa ly chén quen thuộc thành mười khung hình cận cảnh bắt mắt",
-      "quick_takeaway": "⚡ Mở Màn Đảo Khung Hình: Nhìn xuyên giàn inox úp ly thủy tinh trong suốt ➔ Cú Chốt Cảm Xúc: Tráng ly thủy tinh dưới chùm tia sen trong suốt như pha lê",
+      "title_vi": "Mười góc cận rửa ly chén trong bếp hẹp giấu sạch đồ lặt vặt rìa bồn",
+      "quick_takeaway": "Quay việc nhà trong căn bếp nhỏ không cần dọn cả gian phòng: chỉ cần khóa tiêu cự 2x–3x vào đúng vùng nước chảy, bọt xà phòng và mặt kính ly, tuyệt đối tránh góc lửng lơ làm lộ nắp cống hay chai lọ trên thành bồn.",
       "key_tech": "Establishing Hook Shot • Close-Up / Macro Detail Shot • Medium Tracking Shot • Low-key Lighting",
       "shooting_style": {
         "id": "dien-anh",
@@ -24289,7 +24363,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Phân tích chuyên sâu ngôn ngữ điện ảnh và nghệ thuật thị giác cho @jigummmmm",
+      "purpose": "Giải phẫu 15 nhịp rửa ly chén của @jigummmmm gom thành 5 cụm 10 cảnh cận liên hoàn: cách giấu rìa bếp chật bằng tiêu cự cận, cắt nhảy cỡ cảnh 0,5 giây và nhìn xuyên hàng ly thủy tinh.",
       "tech_tags": [
         "Vlog Đời Thường",
         "Micro-Actions",
@@ -24466,7 +24540,7 @@ var FEDU_IDEAS_DATABASE = {
       "gdrive_folder": "https://drive.google.com/open?id=1W18YrkZwvxirTC_zyeVWOHDyvSWfJzKu",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%40etaemin_DdoooYmq-cd_Get_ready_for_the_shoot/shot_01_mid.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40etaemin_DdoooYmq-cd_Get_ready_for_the_shoot/shot_01_mid_thumb.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40etaemin_DdoooYmq-cd_Get_ready_for_the_shoot/shot_02_mid_thumb.webp",
         "video_url": "https://media.fedu.vn/videos/DdoooYmq-cd.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdoooYmq-cd.mp4",
         "report_url": "reports/IG_@etaemin_DdoooYmq-cd_Get_ready_for_the_shoot.html",
@@ -27201,7 +27275,7 @@ var FEDU_IDEAS_DATABASE = {
       "gdrive_folder": "https://drive.google.com/open?id=1cnS_6mtlO52naIU-DIE-pRJoiEN8nys8",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%40Five_Oars_Coffee_Roasters_DcxcVGtxjNl_Video_by_focr.sg/shot_01_mid.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40Five_Oars_Coffee_Roasters_DcxcVGtxjNl_Video_by_focr.sg/shot_01_mid_thumb.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Five_Oars_Coffee_Roasters_DcxcVGtxjNl_Video_by_focr.sg/shot_02_mid_thumb.webp",
         "video_url": "https://drive.google.com/uc?id=1QpXLSybzXgrShstQexi8sX3JS9oYgQR0&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1QpXLSybzXgrShstQexi8sX3JS9oYgQR0&export=download",
         "report_url": "reports/IG_@Five_Oars_Coffee_Roasters_DcxcVGtxjNl_Video_by_focr.sg.html",
@@ -27955,8 +28029,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@Pascal_Blaurock_DdT9CF7tGzn_Video_by_pascal_blaurock",
       "shortcode": "DdT9CF7tGzn",
-      "title_vi": "Thử gắn ống kính rời cho điện thoại rồi nối 5 cảnh ngoài phố",
-      "quick_takeaway": "⚡ Biến iPhone thành máy quay điện ảnh: Dùng hook treo lơ lửng máy trong studio để chặn feed ➔ Cắt sang cảnh lộn ngược bóng nước bắt trọn vệt flare anamorphic ngoài trời.",
+      "title_vi": "Giải phẫu thước phim rừng thông quay bằng ngàm Anamorphic 1.33x trên điện thoại (gộp chuẩn 8 cảnh thật)",
+      "quick_takeaway": "Ống kính Anamorphic 1.33x chỉ phát huy sức mạnh khi khóa máy tĩnh trước đường dẫn tự nhiên (cầu gỗ, mặt hồ đối xứng, dòng suối) và ánh sáng dịu dưới tán cây; đừng phá hỏng cảm xúc bằng màn băm nháy 0,4 giây lúc khoe thiết bị.",
       "key_tech": "Instagram Liked 24h: Video • 9 Of 18 • By @pascal_blaurock • Shared September 15 • 2026 • Establishing Hook Shot • Low-key Lighting • Close-Up / Macro Detail Shot",
       "shooting_style": {
         "id": "dien-anh",
@@ -27990,7 +28064,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Kỹ thuật quay iPhone điện ảnh ngoài trời & Thiết lập lens Anamorphic",
+      "purpose": "Giải phẫu điện ảnh 4 cụm song song (gộp 9 mảnh băm lắp ống kính về Cụm 1 và bung 6 thước phim rừng thông Anamorphic 1.33x) theo thước 6 chữ.",
       "tech_tags": [
         "Instagram Liked 24h: Video",
         "9 Of 18",
@@ -28182,7 +28256,7 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdQwL3Ahci1/",
       "gdrive_folder": "https://drive.google.com/open?id=1gkuAgqETeupD5LAnmo3D_fF1Vrs6OuVi",
       "media": {
-        "thumb_hook": "https://media.fedu.vn/images/IG_%40%EC%8B%A0_%E1%84%8B%E1%85%B2%E1%84%8B%E1%85%B3%E1%86%AB_yueun_shin_DdQwL3Ahci1_Video_by_yuuxeun/shot_01_mid_thumb.webp",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40%EC%8B%A0_%E1%84%8B%E1%85%B2%E1%84%8B%E1%85%B3%E1%86%AB_yueun_shin_DdQwL3Ahci1_Video_by_yuuxeun/shot_01_mid.webp",
         "thumb_key": "https://media.fedu.vn/images/IG_%40%EC%8B%A0_%E1%84%8B%E1%85%B2%E1%84%8B%E1%85%B3%E1%86%AB_yueun_shin_DdQwL3Ahci1_Video_by_yuuxeun/shot_03_mid_thumb.webp",
         "video_url": "https://drive.google.com/uc?id=1lGJO0xQWVDaI52hP2-Xd1r6tePvGJBOF&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1lGJO0xQWVDaI52hP2-Xd1r6tePvGJBOF&export=download",
@@ -34530,8 +34604,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@yegor.sky_Dc-6BFdi7bU_Cinematic_Suitcase_Sequence",
       "shortcode": "Dc-6BFdi7bU",
-      "title_vi": "Biến cảnh xếp vali ở nhà thành phim ngắn bằng 10 góc đặt máy lạ",
-      "quick_takeaway": "Không cần thiết bị phức tạp, chỉ cần thay đổi góc nhìn (Eye level -> Top down -> Trunk POV -> Worm's eye view) và tận dụng nắp vali / quần áo tạo cú lau đen chuyển cảnh là có thể biến bất kỳ vật phẩm thường nhật nào thành thước phim điện ảnh cuốn hút.",
+      "title_vi": "Mười góc quay xếp đồ vào vali từ điểm đặt đáy hộp đến ngàm gắn cần kéo",
+      "quick_takeaway": "Khi đặt máy trong đáy vali hoặc gắn lên lưng vali nhìn ngược lên, bắt buộc phải thấy được mép thành vali làm điểm tựa khung hình và chỉnh góc nghiêng đúng tầm mặt người kéo để không biến 60% khung hình thành cảnh quay trần nhà.",
       "key_tech": "Cinematic Object Sequence • Multi-Angle Storytelling • Trunk POV (Inside-Suitcase Shot) • Occlusion Black Wipe & Match Cut • Macro Zipper Detail • Worm's Eye View Floor Tracking Parallax",
       "shooting_style": {
         "id": "dien-anh",
@@ -34565,7 +34639,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Biến chiếc vali du lịch thường nhật thành chuỗi cảnh phim điện ảnh, kỹ thuật chơi với góc máy đa dạng, Low angle, Over-the-shoulder, Macro zipper, Parallax rolling wheel",
+      "purpose": "Giải phẫu chuỗi 10 cảnh xếp đồ vali của @yegor.sky: cách giữ góc POV trong đáy vali, kẹp máy trên cần kéo (Snorricam vật thể) và chỉnh góc nghiêng tránh lộ điều hòa trần nhà.",
       "tech_tags": [
         "Cinematic Object Sequence",
         "Playing with Angles",
@@ -35034,8 +35108,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@neolumo.uralsk_DcOUP2PsMsP_Medical_Commercial_Authority",
       "shortcode": "DcOUP2PsMsP",
-      "title_vi": "Giới thiệu phòng khám kết hợp chuyên gia tư vấn và máy móc hiện đại",
-      "quick_takeaway": "Bóc tách chuẩn mực video quảng cáo thương mại (Commercial Video) cho phòng khám y tế: Ánh sáng High-key trong trẻo tạo niềm tin, chuyển động lia máy gimbal mượt mà qua thiết bị công nghệ sinh học, và nhịp dựng giới thiệu chuyên gia kèm C...",
+      "title_vi": "Quay giới thiệu máy đo sức khỏe 45 giây mà khách ngồi yên chờ thuyết trình",
+      "quick_takeaway": "Xếp đúng trình tự gắn máy đến đọc số liệu, tuyệt đối không bắt khách ngồi yên làm nền.",
       "key_tech": "High-key Clinical Trust Lighting, Smooth Tech Gimbal Glide, Expert Authority Positioning, Diagnostic B-roll Clarity, WhatsApp CTA",
       "shooting_style": {
         "id": "walk-and-talk",
@@ -35068,7 +35142,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Giới thiệu dịch vụ y tế thương mại (Authority)",
+      "purpose": "Bài học từ lỗi sai: Tránh bắt khách ngồi bất động làm nền thuyết trình và đảo lộn trình tự khám.",
       "tech_tags": [
         "Medical Documentary Framing",
         "Slow Creep-in",
@@ -35271,15 +35345,15 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@srdtrv_DcbJDDNi7h8_Behind_The_Scenes_Directing_Mastery",
       "shortcode": "DcbJDDNi7h8",
-      "title_vi": "Đối chiếu cảnh hậu trường đạo diễn cầm máy với thước phim thành phẩm",
-      "quick_takeaway": "Phân tích video hậu trường (Behind The Scenes - BTS): Sự đối chiếu giữa góc nhìn thực tế của người cầm máy và thành phẩm điện ảnh xuất hiện trên màn hình monitor, bài học về cách điều phối chuyển động nhân vật và ánh sáng đèn ngoài trời.",
+      "title_vi": "Giải phẫu nhật ký một ngày đi làm góc 0.5x gắn ngực: khi nào có nhịp, khi nào méo cánh tay và đổ tường",
+      "quick_takeaway": "Ống 0.5x gắn ngực chỉ nên dùng làm gia vị 2–3 cảnh thao tác tay; nếu lạm dụng cả bài sẽ làm cánh tay kéo nhão biến dạng và đánh mất các góc cận 2x tôn tay nghề.",
       "key_tech": "BTS vs Monitor Match Comparison, Real-world Gimbal Movement, Natural Daylight Diffusion, Subject Direction & Blocking",
       "shooting_style": {
-        "id": "dien-anh",
-        "name": "Chỉn Chu",
-        "en_name": "Cinematic Mastery",
-        "icon": "🎬",
-        "badge_color": "sky"
+        "id": "storytelling",
+        "name": "Kể Chuyện",
+        "en_name": "Storytelling",
+        "icon": "📖",
+        "badge_color": "amber"
       },
       "industries": [
         {
@@ -35305,7 +35379,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Bóc tách hậu trường làm phim thực chiến của đạo diễn",
+      "purpose": "Giải phẫu 5 cụm khung giờ (10 cảnh thật) quay bằng góc nhìn thứ nhất 0.5x: chỉ rõ giới hạn biến dạng cánh tay/đổ trục tường của ống 0.5x và cách xen kẽ góc tĩnh 2x.",
       "tech_tags": [
         "BTS Camera Rig",
         "Director Monitoring",
@@ -35682,8 +35756,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@photoknack.in_DcD30ThT7Zm_Small_Balcony_Big_Frame_Perspective",
       "shortcode": "DcD30ThT7Zm",
-      "title_vi": "Cách tận dụng lan can ban công nhỏ tạo 4 góc quay có chiều sâu",
-      "quick_takeaway": "Bóc tách tư duy khai thác không gian hạn chế của nhiếp ảnh gia và đạo diễn: Biến góc ban công nhỏ hẹp thành khung hình điện ảnh triệu view thông qua việc tận dụng lan can sắt làm tiền cảnh đóng khung (Framing Railing), bắt vệt nắng xiên ...",
+      "title_vi": "Bốn cách đặt chân máy xuyên song cửa và tán cây mở rộng góc ban công hẹp",
+      "quick_takeaway": "Ban công hẹp muốn quay có chiều sâu thì đừng đặt máy chung khoảng đứng với người: hãy lùi máy vào trong phòng quay xuyên song cửa hoặc giấu máy sau chậu cây, miễn sao căn cho mắt nhân vật lọt hẳn vào khe trống.",
       "key_tech": "Railing Foreground Natural Framing, Golden Hour Slanted Sunlight, Depth Compression in Small Space, Perspective Shift Technique",
       "shooting_style": {
         "id": "talking-head",
@@ -35716,7 +35790,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇮🇳",
         "badge_color": "amber"
       },
-      "purpose": "Kỹ thuật đánh đèn studio 3 điểm chuyên nghiệp",
+      "purpose": "Mổ xẻ 4 cách đặt chân máy quay một mình ở ban công nhỏ (chia đôi màn hình Thành phẩm trên - Hậu trường dưới): xuyên song cửa, ép sát vách đá, nấp sau tán lá và kẹp dọc hai bên lan can.",
       "tech_tags": [
         "3-Point Key Fill Rim",
         "Lighting Ratio Contrast",
@@ -35763,8 +35837,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@nana_icroom_Db-jmp6TXNT_5_Japanese_Vlog_Compositions",
       "shortcode": "Db-jmp6TXNT",
-      "title_vi": "Luyện 5 góc đặt máy cố định trong phòng theo kiểu tối giản Nhật",
-      "quick_takeaway": "Bóc tách 5 bố cục quay vlog phong cách Nhật Bản (Slow Living & Aesthetic Room): 1. Bố cục đối xứng trục cửa Shoji, 2.",
+      "title_vi": "Giải phẫu 5 công thức đặt máy cố định quay vlog kiểu Nhật (gộp chuẩn 10 cảnh thật từ 20 mảnh vụn)",
+      "quick_takeaway": "Quay một mình trong căn hộ nhỏ không cần lia máy phức tạp: khóa cứng chân máy, mượn vạt áo hoặc mép tường làm lớp đệm 1/5 rìa khung và bấm cận vào 1 thao tác tay dưới sáng cửa sổ là đủ sạch và sâu.",
       "key_tech": "Shoji Door Symmetry, Waist-level Neutral Angle, Sheer Curtain Light Diffuser, Static Frame Entry, Layered Doorway Peeking",
       "shooting_style": {
         "id": "dien-anh",
@@ -35797,7 +35871,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇰🇷",
         "badge_color": "pink"
       },
-      "purpose": "5 bố cục quay không gian căn hộ phong cách Nhật",
+      "purpose": "Giải phẫu 5 công thức đặt chân máy cố định quay vlog tối giản trong nhà (gộp chuẩn 10 cảnh đại diện từ 20 mảnh băm cũ) theo thước 6 chữ điện ảnh.",
       "tech_tags": [
         "Apartment Corner Framing",
         "Soft Diffused Light",
@@ -35844,8 +35918,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@lacapturevisuals_DZWRDtqMNWq_Coffee_Shop_Broll_Mastery",
       "shortcode": "DZWRDtqMNWq",
-      "title_vi": "Mẫu 6 góc quay cảnh phụ dễ làm ngay trong một buổi đi cà phê",
-      "quick_takeaway": "Bóc tách 6 góc quay B-roll quán cà phê chuẩn điện ảnh: Từ chi tiết rót sữa tạo hình Latte Art, hơi khói bốc lên từ ly espresso nóng, ánh sáng tự nhiên hắt qua rèm cửa sổ, đến thao tác gõ phím bên bàn gỗ mộc mạc và âm thanh ASMR tiếng máy...",
+      "title_vi": "Dạy quay quán cà phê mà 5 cảnh toàn đi bộ và chữ vàng chìm nền",
+      "quick_takeaway": "Đổi cỡ cảnh dứt khoát từ toàn sang cận, lót nền tối cho chữ và chốt cuối bằng gương mặt thật.",
       "key_tech": "Latte Art Macro Pouring, Espresso Steam Lighting, Natural Window Side-light, Wooden Texture Contrast, ASMR Coffee Foley",
       "shooting_style": {
         "id": "dien-anh",
@@ -35878,7 +35952,7 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "6 góc quay B-roll bắt trọn cảm xúc quán cà phê",
+      "purpose": "Bài học từ lỗi sai: Tránh lạm dụng cảnh toàn đi bộ che tiền cảnh rối mắt và chữ vàng chìm nền.",
       "tech_tags": [
         "Coffee Pour Macro",
         "Window Light Shadow",
