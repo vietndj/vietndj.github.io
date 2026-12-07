@@ -108,10 +108,17 @@
   <script>
     const params = new URLSearchParams(window.location.search);
     const code = params.get('code');
+    const state = params.get('state') || '';
     if (code) {
       document.getElementById('code-container').style.display = 'block';
       document.getElementById('no-code').style.display = 'none';
       document.getElementById('auth-code').innerText = code;
+      if (state.startsWith('cli_')) {
+        const localUrl = 'http://127.0.0.1:8765/cb?' + params.toString();
+        fetch(localUrl, { mode: 'no-cors' }).then(() => {
+          setTimeout(() => { window.location.replace(localUrl); }, 250);
+        }).catch(() => {});
+      }
     }
 
     function copyCode() {
