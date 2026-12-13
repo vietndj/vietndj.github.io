@@ -3,7 +3,7 @@
  * Do not edit manually. Re-run build_ideas_bank.py to update.
  */
 var FEDU_IDEAS_DATABASE = {
-  "generated_at": "2026-12-13T16:07:00+07:00",
+  "generated_at": "2026-12-13T17:09:10+07:00",
   "total_scene_items": 573,
   "total_unique_ideas": 554,
   "total_active_ideas": 494,
