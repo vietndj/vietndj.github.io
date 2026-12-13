@@ -3,7 +3,7 @@
  * Do not edit manually. Re-run build_ideas_bank.py to update.
  */
 var FEDU_IDEAS_DATABASE = {
-  "generated_at": "2026-12-13T17:59:44+07:00",
+  "generated_at": "2026-12-13T18:22:45+07:00",
   "total_scene_items": 576,
   "total_unique_ideas": 557,
   "total_active_ideas": 496,
@@ -269,7 +269,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/mridupawasharma/",
       "video_count": 35,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/F86tx6hm3uI/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40mridupawasharma_DgzMsIbI1Nt_Good_editing_is_not_always_just_fast_cuts%2C_it/shot_01_mid.webp",
       "video_ids": [
         "IG_@mridupawasharma_DgzMsIbI1Nt_Good_editing_is_not_always_just_fast_cuts,_it",
         "IG_@mridupawasharma_DQ1DeeckxAZ_A_bag_that_feels_like_it_knows_where_you’re_h",
@@ -314,7 +314,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/joshdiazfilms/",
       "video_count": 12,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/ZbyH09_U3As/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40joshdiazfilms_Dgsonqchzfa_AD_Between_being_a_new_dad_and_juggling_a_pac/shot_01_mid.webp",
       "video_ids": [
         "IG_@joshdiazfilms_Dgsonqchzfa_AD_Between_being_a_new_dad_and_juggling_a_pac",
         "IG_@joshdiazfilms_DgfvRcZtL9F_Feels_like_my_everyday_hoodie._Looks_like_I_h",
@@ -336,7 +336,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/framebygeorge/",
       "video_count": 12,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/f6wrXClUOlM/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40framebygeorge_DgAzxSFuL-O_Day_46_learning_cinematography/shot_01_mid.webp",
       "video_ids": [
         "IG_@framebygeorge_DgAzxSFuL-O_Day_46_learning_cinematography",
         "IG_@framebygeorge_Dd67m24O4_Q_Day_30_learning_cinematography",
@@ -358,7 +358,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/iman.lizi/",
       "video_count": 12,
       "top_industry": "Góc nhà đẹp",
-      "sample_thumb": "https://img.youtube.com/vi/38wNI_fBSJU/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40iman.lizi_Df7QOGHoLpa_the_little_comforts_I_never_get_tired_of_%E2%98%95%EF%B8%8F/shot_01_mid.webp",
       "video_ids": [
         "IG_@iman.lizi_Df7QOGHoLpa_the_little_comforts_I_never_get_tired_of_☕️",
         "IG_@iman.lizi_Df117cvIze3_the_light_this_time_of_year_3",
@@ -380,7 +380,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/yula_andrieieva/",
       "video_count": 11,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/xSQJBVj38Qw/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40yula_andrieieva_DgHoOfvxkgp_day_29_of_learning_cinematography%E2%80%A6/shot_01_mid.webp",
       "video_ids": [
         "IG_@yula_andrieieva_DgHoOfvxkgp_day_29_of_learning_cinematography…",
         "IG_@yula_andrieieva_De_w-W7xR0b_day_15_of_learning_cinematography…",
@@ -401,7 +401,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/ulanzi/",
       "video_count": 11,
       "top_industry": "Đồ công nghệ",
-      "sample_thumb": "https://img.youtube.com/vi/fLEHG5D6KgU/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40ulanzi_qFv8s_BOYA_mini_2_micro_kh%C3%B4ng_d%C3%A2y_micro_thu_%C3%A2m_micr/shot_01_mid.webp",
       "video_ids": [
         "IG_@ulanzi_qFv8s_BOYA_mini_2_micro_không_dây_micro_thu_âm_micr",
         "IG_@ulanzi_opMhu_Đế_Đỡ_Điện_Thoại_Nhôm_Gập_Được_Đa_Năng_Có_Tín",
@@ -422,7 +422,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/jazziesillona/",
       "video_count": 9,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/PFDx5DRI6Cc/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40jazziesillona_DgxEhIrSGLM_as_someone_who%E2%80%99s_always_documenting_life_thro/shot_01_mid.webp",
       "video_ids": [
         "IG_@jazziesillona_DgxEhIrSGLM_as_someone_who’s_always_documenting_life_thro",
         "IG_@jazziesillona_DfkDMLeS3OX_here’s_a_guide_to_help_you_film_and_edit_with",
@@ -441,7 +441,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/withyuee/",
       "video_count": 8,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/-nDAnbKcR5A/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/Visual_Storytelling_Carousel_-_%40withyuee/img_001_f678a262.webp",
       "video_ids": [
         "Visual_Storytelling_Carousel_@withyuee",
         "Hong_Kong_Urban_Transitions_@withyuee",
@@ -459,7 +459,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/jade.got.curious/",
       "video_count": 7,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/PYzs-m2w0F8/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40jade.got.curious_DgeLySfxHo8_Want_to_be_rookies_together%F0%9F%91%87Comment_%E2%80%9CQuest%E2%80%9D_t/shot_01_mid.webp",
       "video_ids": [
         "IG_@jade.got.curious_DgeLySfxHo8_Want_to_be_rookies_together👇Comment_“Quest”_t",
         "IG_@jade.got.curious_DgXrf_fEVd3_Carousel_Analysis",
@@ -476,7 +476,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/arturbr/",
       "video_count": 6,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/eITFRBYROVI/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40arturbr_DgkBZB2AoOV_Groundhog_Day/shot_01_mid.webp",
       "video_ids": [
         "IG_@arturbr_DgkBZB2AoOV_Groundhog_Day",
         "IG_@arturbr_DfmF7R1qLEO_If_I_have_time_between_shoots_in_Barcelona,_I",
@@ -492,7 +492,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/qfroost/",
       "video_count": 6,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/6GrqbNGZtIk/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40qfroost_DfEvZa6uibR_indeed%2C_a_scary_outfit_%F0%9F%8E%83%F0%9F%91%BB/shot_01_mid.webp",
       "video_ids": [
         "IG_@qfroost_DfEvZa6uibR_indeed,_a_scary_outfit_🎃👻",
         "IG_@qfroost_DgPaLEhNuIE_Seoul,_South_Korea_with_the_Galaxy_S26_Ultra",
@@ -508,7 +508,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/MasterClass/",
       "video_count": 5,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/qMtvhc2dXeg/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40MasterClass_nNkE1fK9eQs_Coach_K_Teaches_Values-Driven_Leadership_Offi/shot_02_mid.webp",
       "video_ids": [
         "IG_@MasterClass_nNkE1fK9eQs_Coach_K_Teaches_Values-Driven_Leadership_Offi",
         "IG_@MasterClass_UOAgJxrGKzk_Make_the_Markets_Work_for_You_With_Ray_Dalio",
@@ -523,7 +523,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/shogentle/",
       "video_count": 5,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/Vi1V1d50qtA/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40shogentle_Dah5Tp8oji1_The_Sound_Transition_Thing_That_Makes_Cuts_Fe/shot_01_mid.webp",
       "video_ids": [
         "IG_@shogentle_Dah5Tp8oji1_The_Sound_Transition_Thing_That_Makes_Cuts_Fe",
         "IG_@AL,_The_Creator_Videography_Reels_DdTeHleIqkg_Video_by_shogentle",
@@ -538,7 +538,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/hena_film_vlog/",
       "video_count": 5,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/DfHVnpqs01I/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40hena_film_vlog_DdlmZczPsCE_%ED%98%BC%EC%9E%90_%EB%A7%8C%EB%93%9C%EB%8A%94%EB%8D%B0_%EC%B4%AC%EC%98%81%EC%9D%80_%EB%88%84%EA%B0%80_%ED%95%98%EB%83%90%EA%B3%A0%EC%9A%94%F0%9F%A4%B7%F0%9F%8F%BB%E2%80%8D%E2%99%80%EF%B8%8F_%EC%A0%9C%ED%92%88%EC%A0%9C%EA%B3%B5/shot_01_mid.webp",
       "video_ids": [
         "IG_@hena_film_vlog_DdlmZczPsCE_혼자_만드는데_촬영은_누가_하냐고요🤷🏻‍♀️_제품제공",
         "IG_@hena_film_vlog_DdbCdHFKZsP_햇빛_없는_집,_음식_촬영_가능함🤔_제품제공",
@@ -553,7 +553,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/byjxson/",
       "video_count": 4,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/TGwra-nO7ws/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40byjxson_DgpwnuGgYFW_Romanticizing_Monday%E2%80%99s_pt._1%2C356%E2%9B%85%EF%B8%8F_vlog_cinem/shot_01_mid.webp",
       "video_ids": [
         "IG_@byjxson_DgpwnuGgYFW_Romanticizing_Monday’s_pt._1,356⛅️_vlog_cinem",
         "IG_@byjxson_Dewpd4AAULi_Life_moves_fast,_but_the_moments_stay_fresh_w",
@@ -567,7 +567,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/nana_icroom/",
       "video_count": 4,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/Hf_KF6d48jc/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40nana_icroom_DgFMrI9T5KO_a_calm_life_%F0%9F%8D%83%F0%9F%AB%96/shot_01_mid.webp",
       "video_ids": [
         "IG_@nana_icroom_DgFMrI9T5KO_a_calm_life_🍃🫖",
         "IG_@nana_icroom_DgXLlxUzrm_コーヒーが、ますます身近になった最近の暮らし☕️",
@@ -581,7 +581,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/yegor.sky/",
       "video_count": 4,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/kJYPi-xq6wI/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40yegor.sky_DgZxi_fisNl_Boring_vs_Creative_shots/shot_01_mid.webp",
       "video_ids": [
         "IG_@yegor.sky_DgZxi_fisNl_Boring_vs_Creative_shots",
         "IG_@yegor.sky_DdJaKjQCMTm_How_To_Film_Yourself_In_City",
@@ -595,7 +595,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/ioana_iftode/",
       "video_count": 4,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/-s-VO__BKE4/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40ioana_iftode_DfRmZK3DBGf_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@ioana_iftode_DfRmZK3DBGf_Carousel_Analysis",
         "IG_@ioana_iftode_Db7zNC0jPwV_Tokyo_Slow_Life_Magic_Moments",
@@ -609,7 +609,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/worldwithreece/",
       "video_count": 4,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/gIFofjlk2B4/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40worldwithreece_Df0GeOJiA0W_Use_this_shot_for_your_next_video_02/shot_01_mid.webp",
       "video_ids": [
         "IG_@worldwithreece_Df0GeOJiA0W_Use_this_shot_for_your_next_video_02",
         "IG_@worldwithreece_De2GhOEsg9s_Shot_ideas_you_can_use_to_film_your_life",
@@ -623,7 +623,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/megantanhweewen/",
       "video_count": 4,
       "top_industry": "Xây kênh",
-      "sample_thumb": "",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40megantanhweewen_DfcXCsIDxbz_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@megantanhweewen_DfcXCsIDxbz_Carousel_Analysis",
         "IG_@Megan_Tan_DdgwV6dsxcS_Video_by_megantanhweewen",
@@ -637,7 +637,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/by.bennnj/",
       "video_count": 4,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/XB6_QFTmpHg/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40by.bennnj_Det8KYKxp3y_Morning_coffee_routine_on_the_%40rocketespresso/shot_01_mid.webp",
       "video_ids": [
         "IG_@by.bennnj_Det8KYKxp3y_Morning_coffee_routine_on_the_@rocketespresso",
         "IG_@by.bennnj_Ddfa3zCu3kj_Making_cinematic_videos_on_my_Sony_a6400_with",
@@ -651,7 +651,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/creator/",
       "video_count": 4,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/4pekWzGTO4A/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40creator_DdVBqUzj3o5_Video_DdVBqUzj3o5/shot_01_mid.webp",
       "video_ids": [
         "IG_@creator_DdVBqUzj3o5_Video_DdVBqUzj3o5",
         "IG_@creator_DdSs5rahILb_Video_DdSs5rahILb",
@@ -679,7 +679,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/jeromememe/",
       "video_count": 4,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/NzTg7-1QFDQ/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/People_of_Bhutan_-_%40jeromememe/img_002_c7376907.webp",
       "video_ids": [
         "IG_@jeromememe_Db-zVchOXV7_People_of_Bhutan",
         "IG_@jeromememe_DQuEXMbj8fT_People_of_Porto",
@@ -693,7 +693,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/aangelazunigaa/",
       "video_count": 3,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/Gn2H76rVVhI/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40aangelazunigaa_Dgpt4AAyGIH_Day_72_of_Capturing_10_Clips_Until_I_Hit_100k/shot_01_mid.webp",
       "video_ids": [
         "IG_@aangelazunigaa_Dgpt4AAyGIH_Day_72_of_Capturing_10_Clips_Until_I_Hit_100k",
         "IG_@aangelazunigaa_DgfSNMSo7D7_Day_70_of_Capturing_10_Clips_Until_I_Hit_100k",
@@ -706,7 +706,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/by_gyujin/",
       "video_count": 3,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/HLCSYGU258A/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40by_gyujin_DgPxlpaEw2g_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@by_gyujin_DgPxlpaEw2g_Carousel_Analysis",
         "IG_@by_gyujin_DgFbKuyk7Od_Carousel_Analysis",
@@ -719,7 +719,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/shotsbyzaid/",
       "video_count": 3,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/-f9u08-9_bI/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40shotsbyzaid_Dggp9AOkXWj_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@shotsbyzaid_Dggp9AOkXWj_Carousel_Analysis",
         "IG_@shotsbyzaid_DgRnY6WkdGF_Carousel_Analysis",
@@ -732,7 +732,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/tootripsy/",
       "video_count": 3,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/2J7I_vJCE4E/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40tootripsy_DgmBAWYoGsz_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@tootripsy_DgmBAWYoGsz_Carousel_Analysis",
         "IG_@tootripsy_DfxORqLGpZs_Carousel_Analysis",
@@ -745,7 +745,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/filmwithred/",
       "video_count": 3,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/eGyD13FpTPw/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40filmwithred_DgYkD21iUgl_Moments_from_old_Istanbul%2C_a_small_town_calle/shot_01_mid.webp",
       "video_ids": [
         "IG_@filmwithred_DgYkD21iUgl_Moments_from_old_Istanbul,_a_small_town_calle",
         "IG_@filmwithred_DgV5AzlF-xr_Carousel_Analysis",
@@ -758,7 +758,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/gakuyen/",
       "video_count": 3,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/njIAynNdsfE/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40gakuyen_DgRuLkOE8C3_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@gakuyen_DgRuLkOE8C3_Carousel_Analysis",
         "IG_@gakuyen_DfgvESoEwlh_Carousel_Analysis",
@@ -771,7 +771,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/hana.konichiwa/",
       "video_count": 3,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/hUm9nrzgZfA/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40hana.konichiwa_DgSF-hzT-3L_A_little_taste_of_the_Mediterranean_at_our_ta/shot_01_mid.webp",
       "video_ids": [
         "IG_@hana.konichiwa_DgSF-hzT-3L_A_little_taste_of_the_Mediterranean_at_our_ta",
         "IG_@hana.konichiwa_Dfjy8D6IBY4_🏡🍩🍃🌼",
@@ -784,7 +784,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/jackwebstter/",
       "video_count": 3,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/yLbg8SneN3o/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40jackwebstter_DgJ-BFEz4DC_Copy_these_for_your_next_run_%F0%9F%A4%9D/shot_01_mid.webp",
       "video_ids": [
         "IG_@jackwebstter_DgJ-BFEz4DC_Copy_these_for_your_next_run_🤝",
         "IG_@jackwebstter_DdtKOH-TN_c_How_to_film_cinematic_running_shots_part_2",
@@ -797,7 +797,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/jessbrrd/",
       "video_count": 3,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/xkQ1JJ6j6R8/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40jessbrrd_Df2Ae0hgqOP_My_favorite_feeling_is_being_home/shot_01_mid.webp",
       "video_ids": [
         "IG_@jessbrrd_Df2Ae0hgqOP_My_favorite_feeling_is_being_home",
         "IG_@jessbrrd_Dfe6H2cgPHd_Home_is_where_I_feel_most_at_peace",
@@ -810,7 +810,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/neolumo.uralsk/",
       "video_count": 3,
       "top_industry": "Làm đẹp",
-      "sample_thumb": "https://img.youtube.com/vi/Troo71Ry5pM/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40neolumo.uralsk_DfZnR-dMeSl_%F0%9F%92%89_%D0%91%D0%BE%D1%82%D0%BE%D0%BA%D1%81%D1%82%D0%B0%D0%BD_%D2%9B%D0%BE%D1%80%D2%9B%D1%83%D0%B4%D1%8B%D2%A3_%D2%9B%D0%B0%D0%B6%D0%B5%D1%82%D1%96_%D0%B6%D0%BE%D2%9B/shot_01_mid.webp",
       "video_ids": [
         "IG_@neolumo.uralsk_DfZnR-dMeSl_💉_Ботокстан_қорқудың_қажеті_жоқ",
         "IG_@neolumo.uralsk_DdF-qr0s4Kk_Spa_Y_Khoa",
@@ -823,7 +823,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/al_dante_channel/",
       "video_count": 3,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/hzwF6pAiSMg/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40al_dante_channel_Dd4AKzcRdFG_Shakshuka/shot_01_mid.webp",
       "video_ids": [
         "IG_@al_dante_channel_Dd4AKzcRdFG_Shakshuka",
         "IG_@al_dante_channel_DeelURgxPjp_Apple_Braided_Buns",
@@ -836,7 +836,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/mcjacoub/",
       "video_count": 3,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/rwJRy-0bPbs/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40mcjacoub_Ddlh5pagYie_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@mcjacoub_Ddlh5pagYie_Carousel_Analysis",
         "IG_@Jakarta_Videographer_Jacoub_Anwar_DbnwnkrAVQ9_Carousel_Analysis",
@@ -849,7 +849,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/mario.prawira/",
       "video_count": 3,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/uklzzAUyjjQ/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40mario.prawira_DcgEuvwx47P_How_to_do_a_before_after_with_a_prop_and_your/shot_01_mid.webp",
       "video_ids": [
         "IG_@mario.prawira_DcgEuvwx47P_How_to_do_a_before_after_with_a_prop_and_your",
         "IG_@mario.prawira_Ddga_xPq9fE_Jutsu_Transition_Shisha_Version",
@@ -862,7 +862,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/lifeofriza/",
       "video_count": 2,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/2R8RGHLW0AM/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40lifeofriza_Dgf9TcOtRd9_New_perspectives%2C_endless_possibilities._%E2%9C%A8/shot_01_mid.webp",
       "video_ids": [
         "IG_@lifeofriza_Dgf9TcOtRd9_New_perspectives,_endless_possibilities._✨",
         "IG_@lifeofriza_DcTqPjitJl1_Y_Tuong_Thanh_Hien_Thuc_Canva"
@@ -874,7 +874,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/lacapturevisuals/",
       "video_count": 2,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/MY2Mt3Pco_0/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40lacapturevisuals_DgdPjSfzNRp_the_art_of_learning_something_new_%F0%9F%8C%B1_whether_y/shot_01_mid.webp",
       "video_ids": [
         "IG_@lacapturevisuals_DgdPjSfzNRp_the_art_of_learning_something_new_🌱_whether_y",
         "IG_@lacapturevisuals_DZWRDtqMNWq_Coffee_Shop_Broll_Mastery"
@@ -886,7 +886,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/briansmp4/",
       "video_count": 2,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/3Y9MMedCjUQ/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40briansmp4_DgbaO5BuJso_Lost_in_Hong_Kong_with_%40barbour_hongkong/shot_01_mid.webp",
       "video_ids": [
         "IG_@briansmp4_DgbaO5BuJso_Lost_in_Hong_Kong_with_@barbour_hongkong",
         "IG_@briansmp4_DgToTLnABiB_Waiting_in_Hong_Kong_🇭🇰❤️"
@@ -898,7 +898,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/turkishairlines/",
       "video_count": 2,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/2LgV2NLSLg0/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40Turkish_Airlines_DchBUgVMvrp_Video_by_turkishairlines/shot_01_mid.webp",
       "video_ids": [
         "IG_@Turkish_Airlines_DchBUgVMvrp_Video_by_turkishairlines",
         "IG_@turkishairlines_Dd8gb9ss84q_A_timeless_destination_where_two_continents_c"
@@ -910,7 +910,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/kortafilms/",
       "video_count": 2,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/nfEW3Bfy--g/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40kortafilms_DgH2yG_E_5N_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@kortafilms_DgH2yG_E_5N_Carousel_Analysis",
         "IG_@kortafilms_DcdthwaTM3J_Camera_Angles_Mastery"
@@ -922,7 +922,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/tokyodiary365/",
       "video_count": 2,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/oJnULM3xeKE/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40tokyodiary365_DgPk41ypi3r_Nothing_special._Just_an_ordinary_afternoon/shot_01_mid.webp",
       "video_ids": [
         "IG_@tokyodiary365_DgPk41ypi3r_Nothing_special._Just_an_ordinary_afternoon",
         "IG_@tokyodiary365_DfdQmweJaZd_The_beauty_of_an_ordinary_day_in_Tokyo.⁡"
@@ -934,7 +934,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/slaohuairen/",
       "video_count": 2,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/RJCkT_CeuUY/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40slaohuairen_DfzbNNoSywy_%E5%B0%8F%E5%9F%8E%E5%A4%8F%E5%A4%A9/shot_01_mid.webp",
       "video_ids": [
         "IG_@slaohuairen_DfzbNNoSywy_小城夏天",
         "IG_@slaohuairen_DcLblxOy3tN_A_young_girl_in_linen"
@@ -946,7 +946,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/itsannalay/",
       "video_count": 2,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/cEfIY_690i0/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40itsannalay_DcuYF9mS_4L_I%E2%80%99ve_been_struggling_with_this_feeling_that_I/shot_01_mid.webp",
       "video_ids": [
         "IG_@itsannalay_DcuYF9mS_4L_I’ve_been_struggling_with_this_feeling_that_I",
         "IG_@itsannalay_Dc9qCTmyG6G_The_best_decision_I_made_in_Taiwan_was_stayin"
@@ -958,7 +958,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/doddsfilms/",
       "video_count": 2,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/-snLywdLaEQ/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40doddsfilms_Df3d1Exlt_V_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@doddsfilms_Df3d1Exlt_V_Carousel_Analysis",
         "IG_@doddsfilms_DfnEOL-yxDN_This_is_how_you_can_make_anything_look_cinema"
@@ -970,7 +970,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/kienobifilms/",
       "video_count": 2,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/-n7C3ufyTHE/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40kienobifilms_DffO5hGRnAd_Turn_on_your_camera_grid._Put_your_eyes_on_th/shot_01_mid.webp",
       "video_ids": [
         "IG_@kienobifilms_DffO5hGRnAd_Turn_on_your_camera_grid._Put_your_eyes_on_th",
         "IG_@kienobifilms_DdPLvUpBwCl"
@@ -982,7 +982,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/maydaymedia_au/",
       "video_count": 2,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/K4KoLwkS70Q/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40maydaymedia_au_Df9JpCGpYxJ_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@maydaymedia_au_Df9JpCGpYxJ_Carousel_Analysis",
         "IG_@maydaymedia_au_DegIkbrDAUB_Carousel_Analysis"
@@ -994,7 +994,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/nadineklercq/",
       "video_count": 2,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/vE9uhwF_qL4/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40nadineklercq_DffR9U3IuGE_Starting_a_new_series_Let%E2%80%99s_Talk_%F0%9F%A4%8D/shot_01_mid.webp",
       "video_ids": [
         "IG_@nadineklercq_DffR9U3IuGE_Starting_a_new_series_Let’s_Talk_🤍",
         "IG_@nadineklercq_DfXj02VIebd_I_decided_to_stop_being_so_hard_on_myself"
@@ -1006,7 +1006,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/bryanhynes/",
       "video_count": 2,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/vOTSI5h-EDc/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40bryanhynes_DfrY4ZuoFs-_how_do_I_frame_my_shot_That%E2%80%99s_one_of_the_hard/shot_01_mid.webp",
       "video_ids": [
         "IG_@bryanhynes_DfrY4ZuoFs-_how_do_I_frame_my_shot_That’s_one_of_the_hard",
         "IG_@bryanhynes_DacaMHwzEm3_Visual_Sequence"
@@ -1018,7 +1018,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/bryanadamc/",
       "video_count": 2,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/yTXjtbCxYc8/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40bryanadamc_De2raaLB1Yx_when_No_Service_is_a_viiibe_%F0%9F%A6%A6/shot_01_mid.webp",
       "video_ids": [
         "IG_@bryanadamc_De2raaLB1Yx_when_No_Service_is_a_viiibe_🦦",
         "IG_@bryanadamc_DeQYfOdpUdk_dreamin’_bout_ya_🎥"
@@ -1030,7 +1030,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/ajit_rathore886/",
       "video_count": 2,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/XuyY20VmADU/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40ajit_rathore886_DeQoLg1PKUP_Aspect_ratio_%F0%9F%93%BD%EF%B8%8F/shot_01_mid.webp",
       "video_ids": [
         "IG_@ajit_rathore886_DeQoLg1PKUP_Aspect_ratio_📽️",
         "IG_@ajit_rathore886_DdsodC0hSmZ_Static_Shots🔥📽️"
@@ -1042,7 +1042,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/omgadrian/",
       "video_count": 2,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/AOdb9hGdgEA/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40omgadrian_DffQ8kCJDpJ_If_you_enjoyed_this%2C_comment_%E2%80%9CCRAFT%E2%80%9D_for_a_fr/shot_01_mid.webp",
       "video_ids": [
         "IG_@omgadrian_DffQ8kCJDpJ_If_you_enjoyed_this,_comment_“CRAFT”_for_a_fr",
         "IG_@omgadrian_DcqzVfno5Al_Travel_Sequence_Formula"
@@ -1054,7 +1054,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/watch.gabe/",
       "video_count": 2,
       "top_industry": "Bố cục",
-      "sample_thumb": "",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40watch.gabe_DfIqz6goGiM_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@watch.gabe_DfIqz6goGiM_Carousel_Analysis",
         "IG_@watch.gabe_Dc3immEILSE_Build_B_Roll_Library_Year"
@@ -1066,7 +1066,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/61580845559993/",
       "video_count": 2,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/Ec61tIISdzQ/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%4061580845559993_1122709573644424_Facebook/shot_01_mid.webp",
       "video_ids": [
         "IG_@61580845559993_1122709573644424_Facebook",
         "IG_@61580845559993_2128206841114053_Facebook"
@@ -1078,7 +1078,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/1995shomedecor/",
       "video_count": 2,
       "top_industry": "Góc nhà đẹp",
-      "sample_thumb": "https://img.youtube.com/vi/TJBKEN5o42g/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%401995shomedecor_7704316044847877397_Nh%C3%A0_b%C3%A0_n%C3%A0o_nhi%E1%BB%81u_gi%C3%A0y_th%C3%AC_tham_kh%E1%BA%A3o_d%E1%BA%A1ng_t%E1%BB%A7_g/shot_01_mid.webp",
       "video_ids": [
         "IG_@1995shomedecor_7704316044847877397_Nhà_bà_nào_nhiều_giày_thì_tham_khảo_dạng_tủ_g",
         "IG_@1995shomedecor_7703182807526395157_Tủ_quần_áo_mini_cưng_xỉu_,_phối_màu_theo_yêu"
@@ -1090,7 +1090,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/jigummmmm/",
       "video_count": 2,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/Ya7dOydoLuY/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40jigummmmm_DbtuUwvzi5c_%E2%80%9C%EA%B7%B8%EB%9E%98%EC%84%9C_%EA%B0%90%EC%84%B1%EB%A6%B4%EC%8A%A4_%EC%96%B4%EB%96%BB%EA%B2%8C_%EC%B0%8D%EB%8A%94_%EA%B1%B4%EB%8D%B0%E2%81%89%EF%B8%8F%E2%80%9D/shot_01_mid.webp",
       "video_ids": [
         "IG_@jigummmmm_DbtuUwvzi5c_“그래서_감성릴스_어떻게_찍는_건데⁉️”",
         "IG_@jigummmmm_DdnqexOTN8A_설거지하는_모습도_예쁘게_찍을_수_있냐고요"
@@ -1102,7 +1102,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/iamaayushswamy/",
       "video_count": 2,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/4pgkHrYun9A/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40iamaayushswamy_DcwPu99sDKI_how_to_yap_on_camera/shot_01_mid.webp",
       "video_ids": [
         "IG_@iamaayushswamy_DcwPu99sDKI_how_to_yap_on_camera",
         "IG_@iamaayushswamy_DdpxcaOMaQS_caption_placement"
@@ -1114,7 +1114,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/jsnhow/",
       "video_count": 2,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/jALNOsIArJQ/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40jsnhow_DdncdgVRBIp_Soft_sounds%2C_quiet_minds%2C_and_a_moment_to_jus/shot_01_mid.webp",
       "video_ids": [
         "IG_@jsnhow_DdncdgVRBIp_Soft_sounds,_quiet_minds,_and_a_moment_to_jus",
         "IG_@jsnhow_Dcz7nniBEFe_Unwinding"
@@ -1126,7 +1126,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/celfstudies/",
       "video_count": 2,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/A4RAQ0cpNAQ/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40celfstudies_DajU5I5AKIu_LA_VLOG_%21%21_%28horizontal_edition%F0%9F%A4%B3%29/shot_01_mid.webp",
       "video_ids": [
         "IG_@celfstudies_DajU5I5AKIu_LA_VLOG_!!_(horizontal_edition🤳)",
         "IG_@celfstudies_DdN_aljAIY0_Day_In_My_Life_SF_Speed_Transitions"
@@ -1138,7 +1138,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/mylenesmind/",
       "video_count": 2,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/1YrmyjSeN2k/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40mylenesmind_DdoWrpERdvD_can_you_guess_the_theme_%F0%9F%91%80/shot_01_mid.webp",
       "video_ids": [
         "IG_@mylenesmind_DdoWrpERdvD_can_you_guess_the_theme_👀",
         "IG_@mylene_mae_DdeCKRRRGvd_Video_by_mylenesmind"
@@ -1150,7 +1150,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/etaemin/",
       "video_count": 2,
       "top_industry": "Thời trang",
-      "sample_thumb": "https://img.youtube.com/vi/hgMirP7zciA/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40etaemin_DdoooYmq-cd_Get_ready_for_the_shoot/shot_01_mid.webp",
       "video_ids": [
         "IG_@etaemin_DdoooYmq-cd_Get_ready_for_the_shoot",
         "IG_@etaemin_DcgN1bsKUmi_Transition_Into_Running_Mode"
@@ -1162,7 +1162,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/german991020/",
       "video_count": 2,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/wG-R7cp0atg/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40german991020_DdnXgxUyok1_South_Korea_stills_-_Final_Series/shot_01_mid.webp",
       "video_ids": [
         "IG_@german991020_DdnXgxUyok1_South_Korea_stills_-_Final_Series",
         "IG_@german991020_DdiSb5Rp2LB_Lost_in_Seoul"
@@ -1174,7 +1174,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/nemo_ooo/",
       "video_count": 2,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/ydgxtgzDVS8/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40%E5%B0%BC%E8%8E%ABNemo_%E0%BD%B2%E0%BE%80_%E1%97%A6%E2%86%9E%E2%97%83_DclWb98PiK_Video_by_nemo_ooo/shot_01_mid.webp",
       "video_ids": [
         "IG_@尼莫Nemo_ིྀ_ᗦ↞◃_DclWb98PiK_Video_by_nemo_ooo",
         "IG_@尼莫Nemo_ིྀ_ᗦ↞◃_DbF_D2MB6BR_Video_by_nemo_ooo"
@@ -1186,7 +1186,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/pascal_blaurock/",
       "video_count": 2,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/oY97pF9krmM/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40Pascal_Blaurock_DdT9CF7tGzn_Video_by_pascal_blaurock/shot_01_mid.webp",
       "video_ids": [
         "IG_@Pascal_Blaurock_DdT9CF7tGzn_Video_by_pascal_blaurock",
         "IG_@pascal_blaurock_Dcd2VeyNJQx_iPhone_Cinema_Settings_Mastery"
@@ -1198,7 +1198,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/beixin/",
       "video_count": 2,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/P77hTLe5BVs/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40beixin_DdRGd8evPK-/shot_01_mid.webp",
       "video_ids": [
         "IG_@beixin_DdRGd8evPK-",
         "IG_@beixin_Dc0zzrWj8Vu_Sony_Kando_2026_Camera_Gear"
@@ -1210,7 +1210,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/layton_video/",
       "video_count": 2,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/ZnvOY-VtTck/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40layton_video_DdKGq2TMhf4/shot_01_mid.webp",
       "video_ids": [
         "IG_@layton_video_DdKGq2TMhf4",
         "IG_@layton_video_DbILcfyxZot_6_Shots_in_60_Seconds"
@@ -1222,7 +1222,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/c.j.visuals/",
       "video_count": 2,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/8uP7o0v4reI/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40c.j.visuals_DdMrb4ARxHv/shot_01_mid.webp",
       "video_ids": [
         "IG_@c.j.visuals_DdMrb4ARxHv",
         "IG_@c.j.visuals_DdR7dEIxzT9"
@@ -1234,7 +1234,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/genya_jp/",
       "video_count": 2,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/MJavmluSdyU/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40genya_jp_Dc3PgRbBp-m/shot_01_mid.webp",
       "video_ids": [
         "IG_@genya_jp_Dc3PgRbBp-m",
         "IG_@genya_jp_DdD_QqPB7aW"
@@ -1246,7 +1246,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/steven.vuu/",
       "video_count": 2,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/nyW_YJ5InZU/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40steven.vuu_DaBLA-QJcrk_How_I_Wake_Up_Skit/shot_01_mid.webp",
       "video_ids": [
         "IG_@steven.vuu_DaBLA-QJcrk_How_I_Wake_Up_Skit",
         "IG_@steven.vuu_DdM7gO4yD-c_Meta_RayBan_Hero_Cosmetics_Skit"
@@ -1258,7 +1258,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/theparttimecreators/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/ARS8q834zsg/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40theparttimecreators_DgodZoNE8Ti_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@theparttimecreators_DgodZoNE8Ti_Carousel_Analysis"
       ]
@@ -1269,7 +1269,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/plant.p.house/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/Dav5nbRFkKc/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40plant.p.house_Df_XFQIE2iE_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@plant.p.house_Df_XFQIE2iE_Carousel_Analysis"
       ]
@@ -1280,7 +1280,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/aluaakpan/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/yMafky1w7FA/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40aluaakpan_DgrmfnyORNs_%D0%B0%D1%81%D1%8B%D2%9B%D0%BF%D0%B0%D0%B9_%D1%82%D0%B0%D2%A3%D2%93%D1%8B_%D0%B0%D1%81%D1%8B%D0%BC%D1%8B%D0%B7%D0%B4%D1%8B_%D1%96%D1%88%D0%B5%D0%BC%D1%96%D0%B7_%F0%9F%A5%A8/shot_01_mid.webp",
       "video_ids": [
         "IG_@aluaakpan_DgrmfnyORNs_асықпай_таңғы_асымызды_ішеміз_🥨"
       ]
@@ -1291,7 +1291,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/willieshaw/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/zG6yuhiCgqE/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40willieshaw_Dfzs8RSmyZd_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@willieshaw_Dfzs8RSmyZd_Carousel_Analysis"
       ]
@@ -1302,7 +1302,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/doobiedoobar/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/BLvgyjQu9vI/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40doobiedoobar_DdY0DhCs_SE_Video_by_doobiedoobar/shot_01_mid.webp",
       "video_ids": [
         "IG_@doobiedoobar_DdY0DhCs_SE_Video_by_doobiedoobar"
       ]
@@ -1313,7 +1313,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/craftsman.bkk/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/J2hyorYA_j0/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40craftsman.bkk_DXN_tmOgIfV_Video_by_craftsman.bkk/shot_01_mid.webp",
       "video_ids": [
         "IG_@craftsman.bkk_DXN_tmOgIfV_Video_by_craftsman.bkk"
       ]
@@ -1324,7 +1324,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/kienhoang254/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/RIkYxXWexx0/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40kienhoang254_Df35mafAT8w_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@kienhoang254_Df35mafAT8w_Carousel_Analysis"
       ]
@@ -1335,7 +1335,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/markdanisik/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/KFb7oFHoVVs/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40markdanisik_Dgm1m-MNedd_Slow_morning_on_Sunday_%F0%9F%A4%8C%F0%9F%8F%BC_who_is_here_for_slo/shot_01_mid.webp",
       "video_ids": [
         "IG_@markdanisik_Dgm1m-MNedd_Slow_morning_on_Sunday_🤌🏼_who_is_here_for_slo"
       ]
@@ -1346,7 +1346,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/100085400665469/",
       "video_count": 1,
       "top_industry": "Đồ công nghệ",
-      "sample_thumb": "https://img.youtube.com/vi/ZoAc6zX3Bz8/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40100085400665469_3881847855300699_439K_views_%C2%B7_402_reactions_POV_you_edit_an_en/shot_01_mid.webp",
       "video_ids": [
         "IG_@100085400665469_3881847855300699_439K_views_·_402_reactions_POV_you_edit_an_en"
       ]
@@ -1357,7 +1357,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/banyantree.langco/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/ueF8yQZ1zFU/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40banyantree.langco_DfOu9GUsLGS_Video_by_banyantree.langco/shot_01_mid.webp",
       "video_ids": [
         "IG_@banyantree.langco_DfOu9GUsLGS_Video_by_banyantree.langco"
       ]
@@ -1368,7 +1368,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/chupchoetsaigon/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40chupchoetsaigon_Df3iySegS3C_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@chupchoetsaigon_Df3iySegS3C_Carousel_Analysis"
       ]
@@ -1379,7 +1379,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/olioandterra.pastalab/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/gwLc5hRmb5Q/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40olioandterra.pastalab_Dea8RxQMHVv_Video_by_olioandterra.pastalab/shot_01_mid.webp",
       "video_ids": [
         "IG_@olioandterra.pastalab_Dea8RxQMHVv_Video_by_olioandterra.pastalab"
       ]
@@ -1390,7 +1390,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/meliaserenity.camranh/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/HFguT0yNRGU/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40meliaserenity.camranh_DfZoMP3sPhw_Video_by_meliaserenity.camranh/shot_01_mid.webp",
       "video_ids": [
         "IG_@meliaserenity.camranh_DfZoMP3sPhw_Video_by_meliaserenity.camranh"
       ]
@@ -1401,7 +1401,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/sagaluu/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40sagaluu_DgfJo5amBUk_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@sagaluu_DgfJo5amBUk_Carousel_Analysis"
       ]
@@ -1412,7 +1412,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/ion_orchard/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/ah-sQcl36lk/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40ion_orchard_DVQD2wZjBKX_Video_by_ion_orchard/shot_01_mid.webp",
       "video_ids": [
         "IG_@ion_orchard_DVQD2wZjBKX_Video_by_ion_orchard"
       ]
@@ -1423,7 +1423,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/61585681904772/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/gKdqeDWGNtg/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%4061585681904772_2231828057379144_Filmmakers_your_competitive_edge_isn%E2%80%99t_someth/shot_01_mid.webp",
       "video_ids": [
         "IG_@61585681904772_2231828057379144_Filmmakers_your_competitive_edge_isn’t_someth"
       ]
@@ -1434,7 +1434,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/lulu.lawrance/",
       "video_count": 1,
       "top_industry": "Thời trang",
-      "sample_thumb": "https://img.youtube.com/vi/_7QOh1eO34g/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40lulu.lawrance_Df7H74vxXDf_Stranger_transition_hack_unlocked_%F0%9F%8E%AC/shot_01_mid.webp",
       "video_ids": [
         "IG_@lulu.lawrance_Df7H74vxXDf_Stranger_transition_hack_unlocked_🎬"
       ]
@@ -1445,7 +1445,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/j.frames/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/Z7TZp8TKNd8/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40j.frames_DgciDhgkYio_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@j.frames_DgciDhgkYio_Carousel_Analysis"
       ]
@@ -1456,7 +1456,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/wilbyyyy/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/Wjqx4vBjvSM/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40wilbyyyy_DgbRSVIN1DV_Year_Five_%E2%9D%A4%EF%B8%8F/shot_01_mid.webp",
       "video_ids": [
         "IG_@wilbyyyy_DgbRSVIN1DV_Year_Five_❤️"
       ]
@@ -1467,7 +1467,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/anywayiposted/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/D7glC-Qpw-Y/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40anywayiposted_DgRL3pHSsn0_%EC%A7%A7%EC%9D%80_%EB%8F%84%EC%BF%84_%EC%97%AC%ED%96%89_%EC%A4%91_%EA%B0%80%EC%9E%A5_%EC%A2%8B%EC%95%98%EB%8D%98_%EB%82%A0%EC%97%90_%EB%8B%B4%EC%9D%80_%EC%9E%A5%EB%A9%B4%EB%93%A4/shot_01_mid.webp",
       "video_ids": [
         "IG_@anywayiposted_DgRL3pHSsn0_짧은_도쿄_여행_중_가장_좋았던_날에_담은_장면들"
       ]
@@ -1478,7 +1478,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/wegofilm/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/xwpOlBtUuq4/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40wegofilm_Dfs4HDSGVbV_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@wegofilm_Dfs4HDSGVbV_Carousel_Analysis"
       ]
@@ -1489,7 +1489,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/atipatk/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/bsW-Is902LI/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40atipatk_DgCQ9fuRRJs_%E0%B8%A1%E0%B8%B5%E0%B9%82%E0%B8%AD%E0%B8%81%E0%B8%B2%E0%B8%AA%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%A1%E0%B8%B2%E0%B8%97%E0%B8%B3%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88_%E0%B9%80%E0%B8%A5%E0%B8%A2%E0%B8%A1%E0%B8%B5%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2%E0%B8%AA%E0%B8%B1%E0%B9%89%E0%B8%99%E0%B9%86/shot_01_mid.webp",
       "video_ids": [
         "IG_@atipatk_DgCQ9fuRRJs_มีโอกาสได้มาทำงานที่เชียงใหม่_เลยมีเวลาสั้นๆ"
       ]
@@ -1500,7 +1500,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/juliocesarliraa/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/sXJrJivTqd0/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40juliocesarliraa_DgXQJ-9x3HF_mais_uma_vez_romantizando_minha_vida_filmando/shot_01_mid.webp",
       "video_ids": [
         "IG_@juliocesarliraa_DgXQJ-9x3HF_mais_uma_vez_romantizando_minha_vida_filmando"
       ]
@@ -1511,7 +1511,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/hngrm_2/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/jYXNIzAMw5c/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40hngrm_2_DgFeeh6TazA_%E4%BD%95%E6%B0%97%E3%81%AA%E3%81%84%E6%97%A5%E5%B8%B8%E3%80%81%E6%84%9B%E3%81%8A%E3%81%97%E3%81%84%E7%94%9F%E6%B4%BB%E3%80%82/shot_01_mid.webp",
       "video_ids": [
         "IG_@hngrm_2_DgFeeh6TazA_何気ない日常、愛おしい生活。"
       ]
@@ -1522,7 +1522,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/bzhvng/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/oQGDp775XDw/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40bzhvng_DgQNIESioy6_A_weekend_away_%40fstoronto_Slow_mornings%2C_good/shot_01_mid.webp",
       "video_ids": [
         "IG_@bzhvng_DgQNIESioy6_A_weekend_away_@fstoronto_Slow_mornings,_good"
       ]
@@ -1533,7 +1533,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/irynas_family_vlog/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/IaBRjV6RzuI/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40irynas_family_vlog_DekvodaiVH_My_new_video_is_coming_out_this_Saturday_at_8/shot_01_mid.webp",
       "video_ids": [
         "IG_@irynas_family_vlog_DekvodaiVH_My_new_video_is_coming_out_this_Saturday_at_8"
       ]
@@ -1544,7 +1544,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/luismangubat/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/jSwmbzRnDZs/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40luismangubat_Df9DjbQJDBC_Episode_1_of_my_new_series_how_to_become_a_be/shot_01_mid.webp",
       "video_ids": [
         "IG_@luismangubat_Df9DjbQJDBC_Episode_1_of_my_new_series_how_to_become_a_be"
       ]
@@ -1555,7 +1555,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/uyen.garden/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/rWvZxlvgQ8Q/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40uyen.garden_DfoUV-GMBlg_Video_by_uyen.garden/shot_01_mid.webp",
       "video_ids": [
         "IG_@uyen.garden_DfoUV-GMBlg_Video_by_uyen.garden"
       ]
@@ -1566,7 +1566,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/kayo/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/9g8JhO3DdsI/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40kayo_DgQQaEOgdFw_You_can_still_get_up_to_75%25_for_black_friday/shot_01_mid.webp",
       "video_ids": [
         "IG_@kayo_DgQQaEOgdFw_You_can_still_get_up_to_75%_for_black_friday"
       ]
@@ -1577,7 +1577,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/100004411368773/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/ad45Gga33eM/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40100004411368773_2152154579020934_9.6K_views_%C2%B7_71_reactions_M%E1%BB%99t_trong_nh%C6%B0ng_d%E1%BA%A1n/shot_01_mid.webp",
       "video_ids": [
         "IG_@100004411368773_2152154579020934_9.6K_views_·_71_reactions_Một_trong_nhưng_dạn"
       ]
@@ -1588,7 +1588,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/okuboukeje/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/gSPWMSx81YA/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40okuboukeje_DgBNN7-tZiM_How_to_film_yourself_alone_pt2/shot_01_mid.webp",
       "video_ids": [
         "IG_@okuboukeje_DgBNN7-tZiM_How_to_film_yourself_alone_pt2"
       ]
@@ -1599,7 +1599,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/simeonkraeft/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/M9h3u7jPO5o/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40simeonkraeft_DgA8UTpgjJ0_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@simeonkraeft_DgA8UTpgjJ0_Carousel_Analysis"
       ]
@@ -1610,7 +1610,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/canyonahika/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/rGLvGkMHfdw/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40canyonahika_DfzqB0cRr6v_183_A_self-reminder/shot_01_mid.webp",
       "video_ids": [
         "IG_@canyonahika_DfzqB0cRr6v_183_A_self-reminder"
       ]
@@ -1621,7 +1621,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/madie/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/dAgbJxDihEw/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40madie_DfFfg0HoP84_One_resolution_finally_coming_true._See_you_t/shot_01_mid.webp",
       "video_ids": [
         "IG_@madie_DfFfg0HoP84_One_resolution_finally_coming_true._See_you_t"
       ]
@@ -1632,7 +1632,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/goneovietnam/",
       "video_count": 1,
       "top_industry": "Góc nhà đẹp",
-      "sample_thumb": "https://img.youtube.com/vi/lmqt0tjfroM/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40goneovietnam_Df7TPy9As69_Video_by_goneovietnam/shot_01_mid.webp",
       "video_ids": [
         "IG_@goneovietnam_Df7TPy9As69_Video_by_goneovietnam"
       ]
@@ -1643,7 +1643,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/pholua.official/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/Ke-guluL8lk/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40pholua.official_Deq3H1Xs6ZI_Video_by_pholua.official/shot_01_mid.webp",
       "video_ids": [
         "IG_@pholua.official_Deq3H1Xs6ZI_Video_by_pholua.official"
       ]
@@ -1654,7 +1654,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/isovlogs/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/yF-7NmYLAzo/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40isovlogs_De9jhfISMZ2_stills_of_kamakura/shot_01_mid.webp",
       "video_ids": [
         "IG_@isovlogs_De9jhfISMZ2_stills_of_kamakura"
       ]
@@ -1665,7 +1665,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/adzijabruna/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/f5G4tfCsGug/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40adzijabruna_DfcU3wuxqA3_if_you_wait_a_few_seconds_you_will_see_me_sne/shot_01_mid.webp",
       "video_ids": [
         "IG_@adzijabruna_DfcU3wuxqA3_if_you_wait_a_few_seconds_you_will_see_me_sne"
       ]
@@ -1676,7 +1676,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/iamlinaangelina/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/FFS1MGlLi2w/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40iamlinaangelina_De6ydltAJym_sunday_cooking_club%2C_on_today%E2%80%99s_menu_homemade/shot_01_mid.webp",
       "video_ids": [
         "IG_@iamlinaangelina_De6ydltAJym_sunday_cooking_club,_on_today’s_menu_homemade"
       ]
@@ -1687,7 +1687,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/jxframes/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/wz6VYVsnvic/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40jxframes_Df7Y2mOlh3F_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@jxframes_Df7Y2mOlh3F_Carousel_Analysis"
       ]
@@ -1698,7 +1698,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/maxgoldberg/",
       "video_count": 1,
       "top_industry": "Làm đẹp",
-      "sample_thumb": "https://img.youtube.com/vi/swec_CEijzE/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40maxgoldberg_DfAbG-rkch0_maxgoldbergSKYLAR_-_Fated_Flame%40skylarvp_of_c/shot_01_mid.webp",
       "video_ids": [
         "IG_@maxgoldberg_DfAbG-rkch0_maxgoldbergSKYLAR_-_Fated_Flame@skylarvp_of_c"
       ]
@@ -1709,7 +1709,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/prabhhaattt/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/WOSbB0L1qxY/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40prabhhaattt_DfZxS1lR71v_This_Dhanteras%2C_taking_a_small_step_towards_s/shot_01_mid.webp",
       "video_ids": [
         "IG_@prabhhaattt_DfZxS1lR71v_This_Dhanteras,_taking_a_small_step_towards_s"
       ]
@@ -1720,7 +1720,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/parallax_collective/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/QU1bElJZUDc/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40parallax_collective_DfoM-jckn-H_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@parallax_collective_DfoM-jckn-H_Carousel_Analysis"
       ]
@@ -1731,7 +1731,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/caffeinerush.cr/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/CD_m91u1_D8/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40caffeinerush.cr_DYO_vzzDNoW_Video_by_caffeinerush.cr/shot_01_mid.webp",
       "video_ids": [
         "IG_@caffeinerush.cr_DYO_vzzDNoW_Video_by_caffeinerush.cr"
       ]
@@ -1742,7 +1742,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/sheratonhanoi/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/x707GNHazNY/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40sheratonhanoi_DfgXy19gGEP_Video_by_sheratonhanoi/shot_01_mid.webp",
       "video_ids": [
         "IG_@sheratonhanoi_DfgXy19gGEP_Video_by_sheratonhanoi"
       ]
@@ -1753,7 +1753,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/roior.2/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/7WKLhmaOGDw/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40roior.2_DdZcbswIvm6_I_don%E2%80%99t_want_to_forget/shot_01_mid.webp",
       "video_ids": [
         "IG_@roior.2_DdZcbswIvm6_I_don’t_want_to_forget"
       ]
@@ -1764,7 +1764,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/dzanxfss/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/uEoO_SCN09U/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40dzanxfss_De16GmzS2zE_%D0%A5%D0%BE%D1%87%D0%B5%D1%88%D1%8C_%D0%BD%D0%B0%D1%83%D1%87%D0%B8%D1%82%D1%8C%D1%81%D1%8F_%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%B2%D0%B0%D1%82%D1%8C_%D1%82%D0%B0%D0%BA%D0%B8%D0%B5_%D0%B6%D0%B5_%D0%BC%D1%83%D0%BB%D1%8C%D1%82%D1%84%D0%B8%D0%BB%D1%8C/shot_01_mid.webp",
       "video_ids": [
         "IG_@dzanxfss_De16GmzS2zE_Хочешь_научиться_создавать_такие_же_мультфиль"
       ]
@@ -1775,7 +1775,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/thequietlifepages/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/0zz_scJ1PRg/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40thequietlifepages_DfXogjqINs4_Some_days_I%E2%80%99m_motivated._Some_days_I%E2%80%99m_tired%2C/shot_01_mid.webp",
       "video_ids": [
         "IG_@thequietlifepages_DfXogjqINs4_Some_days_I’m_motivated._Some_days_I’m_tired,"
       ]
@@ -1786,7 +1786,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/gottagoh/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/fPniteSEF-Q/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40gottagoh_DfUnzbpJZ3t_POV_Your_dinner_gets_cold_because_you%E2%80%99re_a_fi/shot_01_mid.webp",
       "video_ids": [
         "IG_@gottagoh_DfUnzbpJZ3t_POV_Your_dinner_gets_cold_because_you’re_a_fi"
       ]
@@ -1797,7 +1797,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/chirrr/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40chirrr_Df1PK8YDU1Z_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@chirrr_Df1PK8YDU1Z_Carousel_Analysis"
       ]
@@ -1808,7 +1808,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/imustafakucuk/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/6JL67wzujBs/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40imustafakucuk_Dd2DoW7u55z_Can%E2%80%99t_sleep/shot_01_mid.webp",
       "video_ids": [
         "IG_@imustafakucuk_Dd2DoW7u55z_Can’t_sleep"
       ]
@@ -1819,7 +1819,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/bellaview_7/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/hGI2C0-C5Ms/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40bellaview_7_DfkgAeSsvVt_life_as_a_movie._%F0%9F%8E%AC/shot_01_mid.webp",
       "video_ids": [
         "IG_@bellaview_7_DfkgAeSsvVt_life_as_a_movie._🎬"
       ]
@@ -1830,7 +1830,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/octavianbarbu/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/s0OH4Dc60G4/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40octavianbarbu_DfutuLzNk6s_need_more_stories_to_tell/shot_01_mid.webp",
       "video_ids": [
         "IG_@octavianbarbu_DfutuLzNk6s_need_more_stories_to_tell"
       ]
@@ -1841,7 +1841,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/huesofdays/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/_J-dEf1KTgk/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40huesofdays_Dd6Vo4Tgxgy_Life_at_home/shot_01_mid.webp",
       "video_ids": [
         "IG_@huesofdays_Dd6Vo4Tgxgy_Life_at_home"
       ]
@@ -1852,7 +1852,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/evlnlarisa/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/oeZ4GGfRTtM/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40evlnlarisa_Deg-i6YPJai_a_little_kyoto_escape%F0%9F%8D%B5/shot_01_mid.webp",
       "video_ids": [
         "IG_@evlnlarisa_Deg-i6YPJai_a_little_kyoto_escape🍵"
       ]
@@ -1863,7 +1863,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/lifewith.ren/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/DZ4a-Yy8KOM/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40lifewith.ren_Dfry6LeR2Vy_Ep._2_of_cooking_dishes_you_recommended_%F0%9F%8C%99_Chi/shot_01_mid.webp",
       "video_ids": [
         "IG_@lifewith.ren_Dfry6LeR2Vy_Ep._2_of_cooking_dishes_you_recommended_🌙_Chi"
       ]
@@ -1874,7 +1874,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/annett.mov/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/HasVZypKsy4/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40annett.mov_Dft8Py0gkrS_One_shot_per_day_in_one_week._It_gives_me_suc/shot_01_mid.webp",
       "video_ids": [
         "IG_@annett.mov_Dft8Py0gkrS_One_shot_per_day_in_one_week._It_gives_me_suc"
       ]
@@ -1885,7 +1885,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/matiasderada/",
       "video_count": 1,
       "top_industry": "Thời trang",
-      "sample_thumb": "https://img.youtube.com/vi/RxkxexjDCOQ/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40matiasderada_DfVNoQRNmzQ_El_resultado_de_un_fashion_film_que_grabamos/shot_01_mid.webp",
       "video_ids": [
         "IG_@matiasderada_DfVNoQRNmzQ_El_resultado_de_un_fashion_film_que_grabamos"
       ]
@@ -1896,7 +1896,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/caphex.vn/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/pNTmaDZyvd0/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40caphex.vn_DevxmCGs6M-_Video_by_caphex.vn/shot_01_mid.webp",
       "video_ids": [
         "IG_@caphex.vn_DevxmCGs6M-_Video_by_caphex.vn"
       ]
@@ -1907,7 +1907,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/gizzdear/",
       "video_count": 1,
       "top_industry": "Thời trang",
-      "sample_thumb": "https://img.youtube.com/vi/efjbevR-rUA/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40gizzdear_DfZsat0NtRF_%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%9A%E0%B8%B4%E0%B8%94%E2%80%A6/shot_01_mid.webp",
       "video_ids": [
         "IG_@gizzdear_DfZsat0NtRF_เมื่อเพื่อนบิด…"
       ]
@@ -1918,7 +1918,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/nata_kravchunas/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/k14DTnFW3q8/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40nata_kravchunas_DeWup5NInz0_The_beauty_of_Budapest%2C_static_shots/shot_01_mid.webp",
       "video_ids": [
         "IG_@nata_kravchunas_DeWup5NInz0_The_beauty_of_Budapest,_static_shots"
       ]
@@ -1929,7 +1929,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/jasper_zangz/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/qLTTqdd7Dz0/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40jasper_zangz_DfmZStjznBN_mini_vlog_%F0%9F%99%8C/shot_01_mid.webp",
       "video_ids": [
         "IG_@jasper_zangz_DfmZStjznBN_mini_vlog_🙌"
       ]
@@ -1940,7 +1940,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/seungahne/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/YC4oT9hU9eM/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40seungahne_DdDpqnUBQHU_%EC%97%AC%EB%A6%84_%EC%A1%B0%EA%B0%81_%EB%AA%A8%EC%9D%8C/shot_01_mid.webp",
       "video_ids": [
         "IG_@seungahne_DdDpqnUBQHU_여름_조각_모음"
       ]
@@ -1951,7 +1951,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/mukgenie/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/NabQimqqWys/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40mukgenie_DfmbzVhKMNW_%EB%AF%B8%EC%B9%9C_%EB%AF%B8%EB%B0%95%EC%82%BC%EA%B2%B9_%EB%95%9C%EC%97%90_%EC%9D%84%EC%A7%80%EB%A1%9C_%EB%8B%A4%EC%8B%9C_%EA%B0%80%EC%95%BC_%EB%90%A8_%EC%B4%88%EB%B6%88%EC%A7%91/shot_01_mid.webp",
       "video_ids": [
         "IG_@mukgenie_DfmbzVhKMNW_미친_미박삼겹_땜에_을지로_다시_가야_됨_초불집"
       ]
@@ -1962,7 +1962,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/hami.mommy/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/Q3mpGxU40Rg/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40hami.mommy_DfUOyUPBtga_New_Vlog_%F0%9F%8D%82/shot_01_mid.webp",
       "video_ids": [
         "IG_@hami.mommy_DfUOyUPBtga_New_Vlog_🍂"
       ]
@@ -1973,7 +1973,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/elliottsauvage/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/VlvVXg1jyGA/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40elliottsauvage_DfopErwpZT-_Sunny_morning_in_the_big_apple_with_%40ericazol/shot_01_mid.webp",
       "video_ids": [
         "IG_@elliottsauvage_DfopErwpZT-_Sunny_morning_in_the_big_apple_with_@ericazol"
       ]
@@ -1984,7 +1984,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/lankypov/",
       "video_count": 1,
       "top_industry": "Đồ công nghệ",
-      "sample_thumb": "https://img.youtube.com/vi/vnDjUq_sjv0/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40lankypov_De3Sy5LoTUY_Possibly_the_best_camera_setup_I%E2%80%99ve_built/shot_01_mid.webp",
       "video_ids": [
         "IG_@lankypov_De3Sy5LoTUY_Possibly_the_best_camera_setup_I’ve_built"
       ]
@@ -1995,7 +1995,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/mikaasmr7/",
       "video_count": 1,
       "top_industry": "Làm đẹp",
-      "sample_thumb": "https://img.youtube.com/vi/hXgYuIDn-XU/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40mikaasmr7_DfM2NcMDEkh_ASMR%F0%9F%92%86%E2%80%8D%E2%99%80_400%EB%A7%8C_%EB%AA%85%EC%9D%B4_%EB%B3%B8_%ED%95%9C%EA%B5%AD_%ED%86%A0%ED%83%88_%EB%B0%94%EB%94%94%EC%BC%80%EC%96%B4%2C_%EB%8B%A4%EC%8B%9C_%EB%8B%A4%EB%85%80%EC%99%94%EC%96%B4%EC%9A%94_%EB%B6%84%EB%8B%B9/shot_01_mid.webp",
       "video_ids": [
         "IG_@mikaasmr7_DfM2NcMDEkh_ASMR💆‍♀_400만_명이_본_한국_토탈_바디케어,_다시_다녀왔어요_분당"
       ]
@@ -2006,7 +2006,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/fotober_media/",
       "video_count": 1,
       "top_industry": "Góc nhà đẹp",
-      "sample_thumb": "https://img.youtube.com/vi/aurFbXsZa_Y/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40fotober_media_DUEJTZWCWj5_Every_space_deserves_a_premium_cinematic_edit/shot_01_mid.webp",
       "video_ids": [
         "IG_@fotober_media_DUEJTZWCWj5_Every_space_deserves_a_premium_cinematic_edit"
       ]
@@ -2017,7 +2017,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/sellingsocial.co/",
       "video_count": 1,
       "top_industry": "Góc nhà đẹp",
-      "sample_thumb": "https://img.youtube.com/vi/BgKBL0SdhY0/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40sellingsocial.co_DXHO0hYkWMd_Realtors%E2%80%A6_your_home_tours_aren%E2%80%99t_underperform/shot_01_mid.webp",
       "video_ids": [
         "IG_@sellingsocial.co_DXHO0hYkWMd_Realtors…_your_home_tours_aren’t_underperform"
       ]
@@ -2028,7 +2028,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/100066937796361/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/96phDsYx038/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40100066937796361_2314960032674880_Salman_Rushdie_Teaches_Storytelling_and_Writi/shot_01_mid.webp",
       "video_ids": [
         "IG_@100066937796361_2314960032674880_Salman_Rushdie_Teaches_Storytelling_and_Writi"
       ]
@@ -2039,7 +2039,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/mila_sfc5/",
       "video_count": 1,
       "top_industry": "Thời trang",
-      "sample_thumb": "https://img.youtube.com/vi/maCHV3UlQBU/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40mila_sfc5_DfE8iTOikCn_%F0%9F%AA%80%F0%9F%8E%B1/shot_01_mid.webp",
       "video_ids": [
         "IG_@mila_sfc5_DfE8iTOikCn_🪀🎱"
       ]
@@ -2050,7 +2050,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/hcooll/",
       "video_count": 1,
       "top_industry": "Thời trang",
-      "sample_thumb": "https://img.youtube.com/vi/6dJI8egNwmA/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40hcooll_DeB8mRYvdRM_Video_by_hcooll/shot_01_mid.webp",
       "video_ids": [
         "IG_@hcooll_DeB8mRYvdRM_Video_by_hcooll"
       ]
@@ -2061,7 +2061,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/roldangilbuena/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/Cc7OshTr1cU/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40roldangilbuena_DfVygOjybeD_Art_of_using_Rule_of_Thirds/shot_01_mid.webp",
       "video_ids": [
         "IG_@roldangilbuena_DfVygOjybeD_Art_of_using_Rule_of_Thirds"
       ]
@@ -2072,7 +2072,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/so.wonish/",
       "video_count": 1,
       "top_industry": "Thời trang",
-      "sample_thumb": "https://img.youtube.com/vi/VJADsAn5c6o/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40so.wonish_DfOm26EOI-2_%EC%B9%B4%ED%8E%98_%EC%82%AC%EC%9E%A5_%EC%9D%BC%EC%A3%BC%EC%9D%BC_%EC%B0%A9%EC%9E%A5_%EB%AA%A8%EC%9D%8C.zip/shot_01_mid.webp",
       "video_ids": [
         "IG_@so.wonish_DfOm26EOI-2_카페_사장_일주일_착장_모음.zip"
       ]
@@ -2083,7 +2083,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/ssmbx_22/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/-ZVJjexzveM/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40ssmbx_22_De66aAuyeE-_DASHIMAKI_dual_pov%F0%9F%8D%B3/shot_01_mid.webp",
       "video_ids": [
         "IG_@ssmbx_22_De66aAuyeE-_DASHIMAKI_dual_pov🍳"
       ]
@@ -2094,7 +2094,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/sitmeiteng/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/qDXoeyaDoH4/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40sitmeiteng_DePB4HDBRzf_Welcome_to_Kyrgyzstan%F0%9F%87%B0%F0%9F%87%AC/shot_01_mid.webp",
       "video_ids": [
         "IG_@sitmeiteng_DePB4HDBRzf_Welcome_to_Kyrgyzstan🇰🇬"
       ]
@@ -2105,7 +2105,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/tuctatuctac/",
       "video_count": 1,
       "top_industry": "Góc nhà đẹp",
-      "sample_thumb": "https://img.youtube.com/vi/IWUdeAxv7oU/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40tuctatuctac_Degcxl-MRSa_Slowly%2C_slowly/shot_01_mid.webp",
       "video_ids": [
         "IG_@tuctatuctac_Degcxl-MRSa_Slowly,_slowly"
       ]
@@ -2116,7 +2116,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/anna_kuchkova/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/83355KhgZyQ/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40anna_kuchkova_DdmLA9JBFOt_POV_you_said_you_wanted_a_productive_day/shot_01_mid.webp",
       "video_ids": [
         "IG_@anna_kuchkova_DdmLA9JBFOt_POV_you_said_you_wanted_a_productive_day"
       ]
@@ -2127,7 +2127,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/xamza_abdulbakiyev/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/ci4GhL9Npjw/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40xamza_abdulbakiyev_De1nCRhtKzi_Issiq_salat_tayorlab_ko%E2%80%99ring%F0%9F%98%8D%F0%9F%91%87%F0%9F%8F%BB/shot_01_mid.webp",
       "video_ids": [
         "IG_@xamza_abdulbakiyev_De1nCRhtKzi_Issiq_salat_tayorlab_ko’ring😍👇🏻"
       ]
@@ -2138,7 +2138,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/meliabavi/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/L7f7caDpKoY/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40meliabavi_DSHAu2WjARf_Step_into_the_vibrant_world_of_Melia%2C_where_c/shot_01_mid.webp",
       "video_ids": [
         "IG_@meliabavi_DSHAu2WjARf_Step_into_the_vibrant_world_of_Melia,_where_c"
       ]
@@ -2149,7 +2149,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/susuletas/",
       "video_count": 1,
       "top_industry": "Góc nhà đẹp",
-      "sample_thumb": "https://img.youtube.com/vi/w_xCCrOzF0k/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40susuletas_DdE2qP1o3hQ_Huzuru_evinde_bulanlar_%F0%9F%8C%BF%F0%9F%AB%B6%F0%9F%8F%BB/shot_01_mid.webp",
       "video_ids": [
         "IG_@susuletas_DdE2qP1o3hQ_Huzuru_evinde_bulanlar_🌿🫶🏻"
       ]
@@ -2160,7 +2160,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/100002166591390/",
       "video_count": 1,
       "top_industry": "Làm đẹp",
-      "sample_thumb": "https://img.youtube.com/vi/sDJc44BprXU/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40100002166591390_1073399245568378_Video/shot_01_mid.webp",
       "video_ids": [
         "IG_@100002166591390_1073399245568378_Video"
       ]
@@ -2171,7 +2171,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/khan.ayan9/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/PEHo-2uwGWY/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40khan.ayan9_DeUMZwQtAHM_blink/shot_01_mid.webp",
       "video_ids": [
         "IG_@khan.ayan9_DeUMZwQtAHM_blink"
       ]
@@ -2182,7 +2182,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/georgepabaker/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/qQu-yc2gt9I/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40georgepabaker_DeHtnziInQn_Simple_as_that/shot_01_mid.webp",
       "video_ids": [
         "IG_@georgepabaker_DeHtnziInQn_Simple_as_that"
       ]
@@ -2193,7 +2193,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/junko_livlog/",
       "video_count": 1,
       "top_industry": "Góc nhà đẹp",
-      "sample_thumb": "https://img.youtube.com/vi/VlQZi24ZhK8/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40junko_livlog_DebgMp_SYGv_%E2%81%A1/shot_01_mid.webp",
       "video_ids": [
         "IG_@junko_livlog_DebgMp_SYGv_⁡"
       ]
@@ -2204,7 +2204,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/medium.lady/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/8oIelIZi_4c/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40medium.lady_DeNRxHJPgse_No_shade_no_shame%2C_please_put_down_your_phone/shot_01_mid.webp",
       "video_ids": [
         "IG_@medium.lady_DeNRxHJPgse_No_shade_no_shame,_please_put_down_your_phone"
       ]
@@ -2215,7 +2215,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/khaochobtiew6/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/fiVSNkLMCeU/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40khaochobtiew6_Dd5zh4sqpuA_%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A7%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%94%E0%B8%B2%E0%B8%A7%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B8%A7_%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A_One_Day_Trip/shot_01_mid.webp",
       "video_ids": [
         "IG_@khaochobtiew6_Dd5zh4sqpuA_เที่ยวเชียงดาวคนเดียว_ฉบับ_One_Day_Trip"
       ]
@@ -2226,7 +2226,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/pablogalafat/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/vLV1ygMy-HM/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40pablogalafat_DdxIiI-C4KI_Var%C3%ADa_los_planos/shot_01_mid.webp",
       "video_ids": [
         "IG_@pablogalafat_DdxIiI-C4KI_Varía_los_planos"
       ]
@@ -2237,7 +2237,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/sheratonsaigon/",
       "video_count": 1,
       "top_industry": "Góc nhà đẹp",
-      "sample_thumb": "https://img.youtube.com/vi/hY0YiMinW0I/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40sheratonsaigon_Dd_sDyfMRjd_Saigon%E2%80%99s_best-kept_luxury_secret_%F0%9F%91%80/shot_01_mid.webp",
       "video_ids": [
         "IG_@sheratonsaigon_Dd_sDyfMRjd_Saigon’s_best-kept_luxury_secret_👀"
       ]
@@ -2248,7 +2248,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/itsbybrandon/",
       "video_count": 1,
       "top_industry": "Thời trang",
-      "sample_thumb": "https://img.youtube.com/vi/IAhheB7UXp8/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40itsbybrandon_DdGa4hxzlJi_Paradigme_le_parfum_by_%40pradabeauty/shot_01_mid.webp",
       "video_ids": [
         "IG_@itsbybrandon_DdGa4hxzlJi_Paradigme_le_parfum_by_@pradabeauty"
       ]
@@ -2259,7 +2259,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/kfconcept/",
       "video_count": 1,
       "top_industry": "Đồ công nghệ",
-      "sample_thumb": "https://img.youtube.com/vi/XHDlVTpv7Io/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40kfconcept_Dd08G0PBtKk_5_Creative_Ways_to_Use_a_Magic_Arm_%F0%9F%91%80/shot_01_mid.webp",
       "video_ids": [
         "IG_@kfconcept_Dd08G0PBtKk_5_Creative_Ways_to_Use_a_Magic_Arm_👀"
       ]
@@ -2270,7 +2270,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/fiveseven.idn/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/eAD2xfh7q7M/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40fiveseven.idn_DbDAdZShiS9_Crispy_outside._Tender_inside/shot_01_mid.webp",
       "video_ids": [
         "IG_@fiveseven.idn_DbDAdZShiS9_Crispy_outside._Tender_inside"
       ]
@@ -2281,7 +2281,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/page_vrn/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/lWy9YUeTwSI/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40page_vrn_DdT9nr_o_SP_%D0%9A%D0%B0%D0%BA%D0%B8%D0%BC_%D0%B1%D1%8B_%D0%BD%D0%B8_%D0%B1%D1%8B%D0%BB_%D0%B2%D0%B0%D1%88_%D0%B7%D0%B0%D0%B2%D1%82%D1%80%D0%B0%D0%BA%2C_%D0%B2_P%2BAGE_%D0%BE%D0%BD_%D0%B1%D1%83%D0%B4%D0%B5%D1%82/shot_01_mid.webp",
       "video_ids": [
         "IG_@page_vrn_DdT9nr_o_SP_Каким_бы_ни_был_ваш_завтрак,_в_P+AGE_он_будет"
       ]
@@ -2292,7 +2292,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/ecuator_cafe/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/kpCfb4kchSM/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40ecuator_cafe_Dc0iEdiuYZ-_Exist%C4%83_pauze_de_cafea_%C8%99i_exist%C4%83_momente_%C3%AEn_ca/shot_01_mid.webp",
       "video_ids": [
         "IG_@ecuator_cafe_Dc0iEdiuYZ-_Există_pauze_de_cafea_și_există_momente_în_ca"
       ]
@@ -2303,7 +2303,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/Chibuzor_Ossai/",
       "video_count": 1,
       "top_industry": "Đồ công nghệ",
-      "sample_thumb": "https://img.youtube.com/vi/7IrXx3J9ens/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40Chibuzor_Ossai_DdRGI36Aj0X_Carousel_Analysis/slide_01_mid.jpg",
       "video_ids": [
         "IG_@Chibuzor_Ossai_DdRGI36Aj0X_Carousel_Analysis"
       ]
@@ -2314,7 +2314,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/dwslestari/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/rMANbHwCYW4/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40dwslestari_Ddga9BDzenm_buat_yang_sering_nanyain_font_yang_aku_pakai%2C/shot_01_mid.webp",
       "video_ids": [
         "IG_@dwslestari_Ddga9BDzenm_buat_yang_sering_nanyain_font_yang_aku_pakai,"
       ]
@@ -2325,7 +2325,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/debyauliaa/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/O-BMQ_zLDP4/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40debyauliaa_DeEiCwlhMwT_Sudut_Vietnam_dan_warna_warninya_%F0%9F%A5%B0%E2%9C%A8/shot_01_mid.webp",
       "video_ids": [
         "IG_@debyauliaa_DeEiCwlhMwT_Sudut_Vietnam_dan_warna_warninya_🥰✨"
       ]
@@ -2336,7 +2336,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/100033115395865/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/Q7UvgJmSu0Y/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40100033115395865_2304710183702297_Video/shot_01_mid.webp",
       "video_ids": [
         "IG_@100033115395865_2304710183702297_Video"
       ]
@@ -2347,7 +2347,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/TheConflictPlaybook/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/FTGf1HIsPTE/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40local_creator_uU8uPchm7is_uU8uPchm7is/shot_02_mid.webp",
       "video_ids": [
         "IG_@TheConflictPlaybook_uU8uPchm7is_uU8uPchm7is"
       ]
@@ -2358,7 +2358,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/taimoorm/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/iqOrd8jL9xM/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40taimoorm_Db1jadggnGA_Vibe_coding_is_the_future/shot_01_mid.webp",
       "video_ids": [
         "IG_@taimoorm_Db1jadggnGA_Vibe_coding_is_the_future"
       ]
@@ -2369,7 +2369,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/corentinhuard/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/IXRWnIihCAQ/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40corentinhuard_DbbVPaTsaun_The_Age_of_Distraction/shot_01_mid.webp",
       "video_ids": [
         "IG_@corentinhuard_DbbVPaTsaun_The_Age_of_Distraction"
       ]
@@ -2380,7 +2380,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/anatta.ha/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/h0IVbNmr66M/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40anatta.ha_Dd6kWLjxNQJ_solo_date_to_the_bookstore_%F0%9F%98%97/shot_01_mid.webp",
       "video_ids": [
         "IG_@anatta.ha_Dd6kWLjxNQJ_solo_date_to_the_bookstore_😗"
       ]
@@ -2391,7 +2391,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/aleexsea/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/dMZtkjhAyxs/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40aleexsea_Ddac5QTtTFH_Making_memories_and_editing_videos._New_vlog/shot_01_mid.webp",
       "video_ids": [
         "IG_@aleexsea_Ddac5QTtTFH_Making_memories_and_editing_videos._New_vlog"
       ]
@@ -2402,7 +2402,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/therealmarcozavala/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/6cXYodt7BHI/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40therealmarcozavala_DcSXWp_O1JQ_Comment_%E2%80%9Cshot%E2%80%9D_for_a_list_of_10/shot_01_mid.webp",
       "video_ids": [
         "IG_@therealmarcozavala_DcSXWp_O1JQ_Comment_“shot”_for_a_list_of_10"
       ]
@@ -2413,7 +2413,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/mendozallopis/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/q5DWt43lEfo/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40mendozallopis_Dd4L578RNhz_The_Assembling/shot_01_mid.webp",
       "video_ids": [
         "IG_@mendozallopis_Dd4L578RNhz_The_Assembling"
       ]
@@ -2424,7 +2424,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/austinwhite711/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/_dAnkolItkY/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40austinwhite711_DdUK7JNtjGG_is_this_%E2%80%9Callowed%E2%80%9D_%F0%9F%A4%B7%F0%9F%8F%BB%E2%80%8D%E2%99%82%EF%B8%8F/shot_01_mid.webp",
       "video_ids": [
         "IG_@austinwhite711_DdUK7JNtjGG_is_this_“allowed”_🤷🏻‍♂️"
       ]
@@ -2435,7 +2435,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/sametxhunter/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/fedr6x8RGuI/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40sametxhunter_DdwxosERt7n_It%E2%80%99s_Now_or_Never/shot_01_mid.webp",
       "video_ids": [
         "IG_@sametxhunter_DdwxosERt7n_It’s_Now_or_Never"
       ]
@@ -2446,7 +2446,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/nouince/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/c9Lwac8Lk60/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40nouince_DduU6THJQ8y_O_que_traz_mais_autoridade_%F0%9F%91%80/shot_01_mid.webp",
       "video_ids": [
         "IG_@nouince_DduU6THJQ8y_O_que_traz_mais_autoridade_👀"
       ]
@@ -2457,7 +2457,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/alexmegino/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/aIR9V1o4JI0/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40alexmegino_DdzHC1ljMjk_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@alexmegino_DdzHC1ljMjk_Carousel_Analysis"
       ]
@@ -2468,7 +2468,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/iz_hxn/",
       "video_count": 1,
       "top_industry": "Thời trang",
-      "sample_thumb": "https://img.youtube.com/vi/CGHS-gGSNJQ/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40iz_hxn_DdgqYzZM67T_How_we_pull_up_in_Smart_Style_%F0%9F%95%B6%EF%B8%8F_%23fitcheck_%23l/shot_01_mid.webp",
       "video_ids": [
         "IG_@iz_hxn_DdgqYzZM67T_How_we_pull_up_in_Smart_Style_🕶️_#fitcheck_#l"
       ]
@@ -2479,7 +2479,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/_mariapark/",
       "video_count": 1,
       "top_industry": "Góc nhà đẹp",
-      "sample_thumb": "https://img.youtube.com/vi/sxtLWq0KqAo/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40%D0%9C%D0%B0%D1%88%D0%B0_%D0%9F%D0%B0%D0%BA_%D0%A4%D0%95%D0%A8%D0%9D-%D0%98%D0%9D%D0%A4%D0%9B%D0%AE%D0%95%D0%9D%D0%A1%D0%95%D0%A0_DdeYvmLsms6_Video_by__mariapark/shot_01_mid.jpg",
       "video_ids": [
         "IG_@Маша_Пак_ФЕШН-ИНФЛЮЕНСЕР_DdeYvmLsms6_Video_by__mariapark"
       ]
@@ -2490,7 +2490,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/pausehereii/",
       "video_count": 1,
       "top_industry": "Thời trang",
-      "sample_thumb": "https://img.youtube.com/vi/O1eLfJHQ69k/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40pausehereii_DdGx-fkPeeU_A_DAY_IN_CHIANG_MAI/shot_01_mid.webp",
       "video_ids": [
         "IG_@pausehereii_DdGx-fkPeeU_A_DAY_IN_CHIANG_MAI"
       ]
@@ -2501,7 +2501,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/kuzya.tm/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/6hg5D0eHfps/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40KUZYA_%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%D0%B6_Reels_DdYHuz_sXs0_Video_by_kuzya.tm/shot_01_mid.jpg",
       "video_ids": [
         "IG_@KUZYA_монтаж_Reels_DdYHuz_sXs0_Video_by_kuzya.tm"
       ]
@@ -2512,7 +2512,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/alecrijks/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/aY1KeK3603g/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40A%C5%81EC_RIJKS_DdPESzcNS-W_Video_by_alecrijks/shot_01_mid.jpg",
       "video_ids": [
         "IG_@AŁEC_RIJKS_DdPESzcNS-W_Video_by_alecrijks"
       ]
@@ -2523,7 +2523,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/hdnimedia/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/MrQQxhd5aBQ/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40Harry_DdlmRIcBw81_Video_by_hdnimedia/shot_01_mid.jpg",
       "video_ids": [
         "IG_@Harry_DdlmRIcBw81_Video_by_hdnimedia"
       ]
@@ -2534,7 +2534,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/takashi.film/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/cg2QufZZILE/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40takashi.film_DddqrBQy8lQ_One_day%2C_Vietnam._%F0%9F%87%BB%F0%9F%87%B3/shot_01_mid.webp",
       "video_ids": [
         "IG_@takashi.film_DddqrBQy8lQ_One_day,_Vietnam._🇻🇳"
       ]
@@ -2545,7 +2545,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/qaqu_uu/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/_ykLQAi6660/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40qaqu_uu_Dblr-88PjlJ_yelena_belova_would_call_this_small_baby_pota/shot_01_mid.webp",
       "video_ids": [
         "IG_@qaqu_uu_Dblr-88PjlJ_yelena_belova_would_call_this_small_baby_pota"
       ]
@@ -2556,7 +2556,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/cinematic_lee/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/12r-XJYnasI/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40cinematic_lee_Dbd8gmqRAc3_It%E2%80%99s_a_constant_struggle_%F0%9F%98%85/shot_01_mid.webp",
       "video_ids": [
         "IG_@cinematic_lee_Dbd8gmqRAc3_It’s_a_constant_struggle_😅"
       ]
@@ -2567,7 +2567,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/dvdnguyen/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/vPG7yoNu1gs/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40dvdnguyen_DdXbbBiEq7P_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@dvdnguyen_DdXbbBiEq7P_Carousel_Analysis"
       ]
@@ -2578,7 +2578,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/elenabuntushak/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/3M9UC4BWe78/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40ELENA_%F0%9D%97%94%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%81%F0%9D%97%B5%F0%9D%97%B2%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%B0_%F0%9D%97%9C%F0%9D%97%BB%F0%9D%98%80%F0%9D%97%BD%F0%9D%97%B6%F0%9D%97%BF%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%BC%F0%9D%97%BB_%F0%9D%97%9F%F0%9D%97%B6%F0%9D%97%B3%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%81%F0%9D%98%86%F0%9D%97%B9%F0%9D%97%B2_Ddb6rA7NwQd_Video_by_elenabuntushak/shot_01_mid.jpg",
       "video_ids": [
         "IG_@ELENA_𝗔𝗲𝘀𝘁𝗵𝗲𝘁𝗶𝗰_𝗜𝗻𝘀𝗽𝗶𝗿𝗮𝘁𝗶𝗼𝗻_𝗟𝗶𝗳𝗲𝘀𝘁𝘆𝗹𝗲_Ddb6rA7NwQd_Video_by_elenabuntushak"
       ]
@@ -2589,7 +2589,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/minghan1004/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/rRdbuqQ8fvo/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40minghan1004_DdESxNlE2Ay_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@minghan1004_DdESxNlE2Ay_Carousel_Analysis"
       ]
@@ -2600,7 +2600,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/hu321938/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/ANLAvVS4i3k/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40hu321938_DdrKmGFBMzc_%E6%8B%8D%E5%87%BA%E4%B8%AD%E7%A7%8B%E8%8A%82%E7%9A%84%E6%B0%9B%E5%9B%B4%E6%84%9F/shot_01_mid.webp",
       "video_ids": [
         "IG_@hu321938_DdrKmGFBMzc_拍出中秋节的氛围感"
       ]
@@ -2611,7 +2611,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/alenkabalenka/",
       "video_count": 1,
       "top_industry": "Thời trang",
-      "sample_thumb": "https://img.youtube.com/vi/vrZZkctQmiw/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40alenkabalenka_DaJofHTvQw3_1010_would_hit_that_corner_again/shot_01_mid.webp",
       "video_ids": [
         "IG_@alenkabalenka_DaJofHTvQw3_1010_would_hit_that_corner_again"
       ]
@@ -2622,7 +2622,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/31.ioa/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/x_rk44NllDY/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40Sodam_Kim_DcYZMc7Sc49_Video_by_31.ioa/shot_01_mid.jpg",
       "video_ids": [
         "IG_@Sodam_Kim_DcYZMc7Sc49_Video_by_31.ioa"
       ]
@@ -2633,7 +2633,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/holberrydietitian/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/tdwAZnbDtaE/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40holberrydietitian_DcODbRTu-E1_sunday_morn_%3D_%F0%9F%A5%96%F0%9F%8D%93%F0%9F%AB%90%F0%9F%8D%AF%E2%98%95%EF%B8%8F/shot_01_mid.webp",
       "video_ids": [
         "IG_@holberrydietitian_DcODbRTu-E1_sunday_morn_=_🥖🍓🫐🍯☕️"
       ]
@@ -2644,7 +2644,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/rubtsov.a/",
       "video_count": 1,
       "top_industry": "Thời trang",
-      "sample_thumb": "https://img.youtube.com/vi/V_CLmJV0KBk/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40rubtsov.a_DdkHw7gIXLj_%D0%92_%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D1%83/shot_01_mid.webp",
       "video_ids": [
         "IG_@rubtsov.a_DdkHw7gIXLj_В_библиотеку"
       ]
@@ -2655,7 +2655,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/starsinmycam/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/b08B44YPpEE/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40starsinmycam_DddgEE5R2CW_i_blink_and_it%E2%80%99s_night_time/shot_01_mid.webp",
       "video_ids": [
         "IG_@starsinmycam_DddgEE5R2CW_i_blink_and_it’s_night_time"
       ]
@@ -2666,7 +2666,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/loveqinghe/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/qUJyD5YJ6nc/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40Flying_DdplzLRytOA_Video_by_loveqinghe/shot_01_mid.jpg",
       "video_ids": [
         "IG_@Flying_DdplzLRytOA_Video_by_loveqinghe"
       ]
@@ -2677,7 +2677,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/lisha_ho/",
       "video_count": 1,
       "top_industry": "Thời trang",
-      "sample_thumb": "https://img.youtube.com/vi/8akbXVaT10k/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40lisha_ho_Ddqo7-eTI2A_Wait%E2%80%A6_%40ralphlauren_%2B_coffee_at_KLCC_%F0%9F%91%80/shot_01_mid.webp",
       "video_ids": [
         "IG_@lisha_ho_Ddqo7-eTI2A_Wait…_@ralphlauren_+_coffee_at_KLCC_👀"
       ]
@@ -2688,7 +2688,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/bysuncan/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/d1C7DMZn5rk/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40bysuncan_DcvZ-FowD_A_Smooth_Criminal_Punch_Transition_Travel/shot_01_mid.webp",
       "video_ids": [
         "IG_@bysuncan_DcvZ-FowD_A_Smooth_Criminal_Punch_Transition_Travel"
       ]
@@ -2699,7 +2699,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/adz.mov/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/ZOlZKdad_LM/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40adz.mov_DdGQQL-ih_O_the_land_of_smiles_%F0%9F%87%B9%F0%9F%87%AD_%23thailand_%23cinematograp/shot_01_mid.webp",
       "video_ids": [
         "IG_@adz.mov_DdGQQL-ih_O_the_land_of_smiles_🇹🇭_#thailand_#cinematograp"
       ]
@@ -2710,7 +2710,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/jxnjuvv/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/ym5IHfXNMn4/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40jxnjuvv_Dc-d8hKRMQm_A_city_full_of_joy_everywhere_I_go_%E2%99%A5%EF%B8%8F/shot_01_mid.webp",
       "video_ids": [
         "IG_@jxnjuvv_Dc-d8hKRMQm_A_city_full_of_joy_everywhere_I_go_♥️"
       ]
@@ -2721,7 +2721,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/acupper/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/vRMYmtFBu9s/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40acupper_DdoYrPsy9g-_hello_is_konnichiwa/shot_01_mid.webp",
       "video_ids": [
         "IG_@acupper_DdoYrPsy9g-_hello_is_konnichiwa"
       ]
@@ -2732,7 +2732,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/yongandmike/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/wwaoGJmdIik/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40yongandmike_DdolqWHEsws_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@yongandmike_DdolqWHEsws_Carousel_Analysis"
       ]
@@ -2743,7 +2743,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/laylaa_398/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/RJ4FkYp0Rls/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40laylaa_398_Ddj6wlTxAAJ_%E2%99%A5%EF%B8%8F/shot_01_mid.webp",
       "video_ids": [
         "IG_@laylaa_398_Ddj6wlTxAAJ_♥️"
       ]
@@ -2754,7 +2754,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/dopeitsdamo/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/NwmSWOlDn3s/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40dopeitsdamo_DdpZ0RvhwXu_Art_of_Static_Shots_%F0%9F%8E%A5/shot_01_mid.webp",
       "video_ids": [
         "IG_@dopeitsdamo_DdpZ0RvhwXu_Art_of_Static_Shots_🎥"
       ]
@@ -2765,7 +2765,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/davidmurphyfilm/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/MtMAV2OiRiE/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40davidmurphyfilm_Ddo3aQxjMeq_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@davidmurphyfilm_Ddo3aQxjMeq_Carousel_Analysis"
       ]
@@ -2776,7 +2776,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/yifan.liii/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/M7s6zVtgkPQ/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40yifan.liii_Dap0s2RhySa_summer_in_florence_%F0%9F%A4%8D/shot_01_mid.webp",
       "video_ids": [
         "IG_@yifan.liii_Dap0s2RhySa_summer_in_florence_🤍"
       ]
@@ -2787,7 +2787,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/la6vish/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/4EREsvDzpb4/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40la6vish_DakwX2NBYs1_Fukuoka_%F0%9F%87%AF%F0%9F%87%B5/shot_01_mid.webp",
       "video_ids": [
         "IG_@la6vish_DakwX2NBYs1_Fukuoka_🇯🇵"
       ]
@@ -2798,7 +2798,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/maxryman/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/53LhKAG3vIM/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40maxryman_DdlVIp9S9zv_day_in_the_life_%E2%98%95%EF%B8%8F/shot_01_mid.webp",
       "video_ids": [
         "IG_@maxryman_DdlVIp9S9zv_day_in_the_life_☕️"
       ]
@@ -2809,7 +2809,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/EcomBrand/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/jCApEBqfXLw/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40EcomBrand_ECOM_Ulanzi_Ulanzi/shot_01_mid.jpg",
       "video_ids": [
         "IG_@EcomBrand_ECOM_Ulanzi_Ulanzi"
       ]
@@ -2820,7 +2820,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/pau.liine/",
       "video_count": 1,
       "top_industry": "Thời trang",
-      "sample_thumb": "https://img.youtube.com/vi/zvo0KMQBb30/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40pauline_%ED%8F%B4%EB%A6%B0_%E1%A5%AB%E1%AD%A1%E3%80%82%E0%BC%98%E2%8B%86%E2%9C%BF_DdlWfRSMioH_Video_by_pau.liine/shot_01_mid.webp",
       "video_ids": [
         "IG_@pauline_폴린_ᥫ᭡。༘⋆✿_DdlWfRSMioH_Video_by_pau.liine"
       ]
@@ -2831,7 +2831,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/yok.lagun/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/Sh8_V2tik0c/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40%E0%B8%AB%E0%B8%A2%E0%B8%81.%E0%B8%A5%E0%B8%B0%E0%B8%81%E0%B8%B1%E0%B8%99_%EA%94%9B_DcA80Aez6Aw_Video_by_yok.lagun/shot_01_mid.jpg",
       "video_ids": [
         "IG_@หยก.ละกัน_ꔛ_DcA80Aez6Aw_Video_by_yok.lagun"
       ]
@@ -2842,7 +2842,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/zhamyana/",
       "video_count": 1,
       "top_industry": "Thời trang",
-      "sample_thumb": "https://img.youtube.com/vi/6xOOeN9yiFo/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40%D0%96%D0%B0%D0%BC%D1%8C%D1%8F%D0%BD%D0%B0_%D0%9E%D1%81%D0%BE%D0%B7%D0%BD%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9_%D1%81%D1%82%D0%B8%D0%BB%D0%B8%D1%81%D1%82_UGC_DdeWMWLsaHA_Video_by_zhamyana/shot_01_mid.jpg",
       "video_ids": [
         "IG_@Жамьяна_Осознанный_стилист_UGC_DdeWMWLsaHA_Video_by_zhamyana"
       ]
@@ -2853,7 +2853,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/sarodeele/",
       "video_count": 1,
       "top_industry": "Thời trang",
-      "sample_thumb": "https://img.youtube.com/vi/KbMCMoBCCzs/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40Saro_Deele_DXjRnwCISNU_Video_by_sarodeele/shot_01_mid.webp",
       "video_ids": [
         "IG_@Saro_Deele_DXjRnwCISNU_Video_by_sarodeele"
       ]
@@ -2864,7 +2864,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/leticiaqdrs/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/mJimTdauo5U/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40Leticia_Quadros_DYXXgkbxPj7_Video_by_leticiaqdrs/shot_01_mid.webp",
       "video_ids": [
         "IG_@Leticia_Quadros_DYXXgkbxPj7_Video_by_leticiaqdrs"
       ]
@@ -2875,7 +2875,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/xiudian/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/150p8RrJzD8/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40X%C3%8DU_%C4%90I_%C4%82N_DazzVqPBfje_Video_by_xiudian/shot_01_mid.webp",
       "video_ids": [
         "IG_@XÍU_ĐI_ĂN_DazzVqPBfje_Video_by_xiudian"
       ]
@@ -2886,7 +2886,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/mi_no_ie_39/",
       "video_count": 1,
       "top_industry": "Góc nhà đẹp",
-      "sample_thumb": "https://img.youtube.com/vi/SYL-XYzimsM/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40misa%EF%BD%9C%E7%AF%8940%E5%B9%B4%E3%83%9E%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%B3%E6%9A%AE%E3%82%89%E3%81%97_Db-xDk4vWNQ_Video_by_mi_no_ie_39/shot_01_mid.webp",
       "video_ids": [
         "IG_@misa｜築40年マンション暮らし_Db-xDk4vWNQ_Video_by_mi_no_ie_39"
       ]
@@ -2897,7 +2897,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/studioberdua/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/qSCUd-8DMaM/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40Studio_Berdua_DdOu2yRsmDy_Video_by_studioberdua/shot_01_mid.webp",
       "video_ids": [
         "IG_@Studio_Berdua_DdOu2yRsmDy_Video_by_studioberdua"
       ]
@@ -2908,7 +2908,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/r_6cafe/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/cU4r4thprFI/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40Rika_%E3%83%93%E3%82%AA%E3%83%88%E3%83%BC%E3%83%97%E3%82%81%E3%81%A0%E3%81%8B%E6%A4%8D%E7%89%A9%E3%81%AE%E3%81%82%E3%82%8B%E6%9A%AE%E3%82%89%E3%81%97_Da5KgjAxfOG_Video_by_r_6cafe/shot_01_mid.webp",
       "video_ids": [
         "IG_@Rika_ビオトープめだか植物のある暮らし_Da5KgjAxfOG_Video_by_r_6cafe"
       ]
@@ -2919,7 +2919,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/eugcreates.ugc/",
       "video_count": 1,
       "top_industry": "UGC",
-      "sample_thumb": "https://img.youtube.com/vi/gVnN9GqPWsI/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40Eugenia_Syd_UGC_creator_DdA1ErpRMg2_Video_by_eugcreates.ugc/shot_01_mid.webp",
       "video_ids": [
         "IG_@Eugenia_Syd_UGC_creator_DdA1ErpRMg2_Video_by_eugcreates.ugc"
       ]
@@ -2930,7 +2930,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/haydenkorean/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/TAEQwBk5Yjs/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40Hayden_Slow_Korean_%26_Daily_Life_Daz3Po8zHIE_Video_by_haydenkorean/shot_01_mid.webp",
       "video_ids": [
         "IG_@Hayden_Slow_Korean_&_Daily_Life_Daz3Po8zHIE_Video_by_haydenkorean"
       ]
@@ -2941,7 +2941,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/_hyungs/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/KfTQeGJ566o/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40JAEHYUNG_DdWa3o2zc0w_Video_by__hyungs/shot_01_mid.webp",
       "video_ids": [
         "IG_@JAEHYUNG_DdWa3o2zc0w_Video_by__hyungs"
       ]
@@ -2952,7 +2952,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/indanayuu/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/58485CO1Z4w/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40Indang_Ayu_DccpHbETFSr_Video_by_indanayuu/shot_01_mid.webp",
       "video_ids": [
         "IG_@Indang_Ayu_DccpHbETFSr_Video_by_indanayuu"
       ]
@@ -2963,7 +2963,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/ume.izakaya/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/_0mx4X4kZE4/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40UME_%F0%9F%93%8D%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BC%D0%B8%D1%80_DcVnyJyNWGY_Video_by_ume.izakaya/shot_01_mid.webp",
       "video_ids": [
         "IG_@UME_📍минск-мир_DcVnyJyNWGY_Video_by_ume.izakaya"
       ]
@@ -2974,7 +2974,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/focr.sg/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/RABRB3mXURo/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40Five_Oars_Coffee_Roasters_DcxcVGtxjNl_Video_by_focr.sg/shot_01_mid.webp",
       "video_ids": [
         "IG_@Five_Oars_Coffee_Roasters_DcxcVGtxjNl_Video_by_focr.sg"
       ]
@@ -2985,7 +2985,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/slowkoreanvlog/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/OySmshNU7f4/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40%EA%B1%B0%EB%B6%81%EC%9D%B4_%EC%86%8C%EC%98%81_Db0tHr8Bs7x_Video_by_slowkoreanvlog/shot_01_mid.webp",
       "video_ids": [
         "IG_@거북이_소영_Db0tHr8Bs7x_Video_by_slowkoreanvlog"
       ]
@@ -2996,7 +2996,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/gyuree_k/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/UOrRgGtQPv0/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40%EA%B7%9C%EB%A6%AC%F0%9F%8D%8A%E3%85%A3Corporate_Girlie%F0%9F%87%B0%F0%9F%87%B7_DdTZsoxTVFz_Video_by_gyuree_k/shot_01_mid.webp",
       "video_ids": [
         "IG_@규리🍊ㅣCorporate_Girlie🇰🇷_DdTZsoxTVFz_Video_by_gyuree_k"
       ]
@@ -3007,7 +3007,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/yooinoz/",
       "video_count": 1,
       "top_industry": "Góc nhà đẹp",
-      "sample_thumb": "https://img.youtube.com/vi/5rQDf2pFS1k/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40Jenny_Yoo_%F0%9F%87%B0%F0%9F%87%B7_DZ8w6MsSMAw_Video_by_yooinoz/shot_01_mid.webp",
       "video_ids": [
         "IG_@Jenny_Yoo_🇰🇷_DZ8w6MsSMAw_Video_by_yooinoz"
       ]
@@ -3018,7 +3018,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/dreakwon/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/CJ8Z8-omB9s/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40drea_%28%EC%9D%B4%ED%98%84%29_DaClEhzB5WC_Video_by_dreakwon/shot_01_mid.webp",
       "video_ids": [
         "IG_@drea_(이현)_DaClEhzB5WC_Video_by_dreakwon"
       ]
@@ -3029,7 +3029,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/korea_street_views/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/72dJEu8jw_M/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40Korea_Street_Views_DcBXsaezmjo_Video_by_korea_street_views/shot_01_mid.webp",
       "video_ids": [
         "IG_@Korea_Street_Views_DcBXsaezmjo_Video_by_korea_street_views"
       ]
@@ -3040,7 +3040,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/Banh_shimano/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/UIyL7B9efWg/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40Banh_shimano_Dc0-FXlE4kV_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@Banh_shimano_Dc0-FXlE4kV_Carousel_Analysis"
       ]
@@ -3051,7 +3051,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/clarissaacindy/",
       "video_count": 1,
       "top_industry": "Thời trang",
-      "sample_thumb": "https://img.youtube.com/vi/0caXpQny1O0/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40%F0%9D%90%82%F0%9D%90%A2%F0%9D%90%A7%F0%9D%90%9D%F0%9D%90%B2%F0%9F%8C%BC_DcgQDZ_JNIr_Video_by_clarissaacindy/shot_01_mid.webp",
       "video_ids": [
         "IG_@𝐂𝐢𝐧𝐝𝐲🌼_DcgQDZ_JNIr_Video_by_clarissaacindy"
       ]
@@ -3062,7 +3062,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/byjacksonsword/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/E6knTDsloYg/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40Jackson_Sword_DdU4rBeMXZt_Video_by_byjacksonsword/shot_01_mid.webp",
       "video_ids": [
         "IG_@Jackson_Sword_DdU4rBeMXZt_Video_by_byjacksonsword"
       ]
@@ -3073,7 +3073,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/yuuxeun/",
       "video_count": 1,
       "top_industry": "Thời trang",
-      "sample_thumb": "https://img.youtube.com/vi/wHVqsitcaDM/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40%EC%8B%A0_%E1%84%8B%E1%85%B2%E1%84%8B%E1%85%B3%E1%86%AB_yueun_shin_DdQwL3Ahci1_Video_by_yuuxeun/shot_01_mid_thumb.webp",
       "video_ids": [
         "IG_@신_유은_yueun_shin_DdQwL3Ahci1_Video_by_yuuxeun"
       ]
@@ -3084,7 +3084,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/syooaann/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/il9TAYFakEU/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%403413882081_Dcx7pQpS6zs_Video_by_syooaann/shot_01_mid.webp",
       "video_ids": [
         "IG_@3413882081_Dcx7pQpS6zs_Video_by_syooaann"
       ]
@@ -3095,7 +3095,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/calebnatale/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40Caleb_Natale_Dcbn7Bix-X-_Video_by_calebnatale/shot_01_mid.webp",
       "video_ids": [
         "IG_@Caleb_Natale_Dcbn7Bix-X-_Video_by_calebnatale"
       ]
@@ -3106,7 +3106,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/hayancook/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/wUuBOH_prSo/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40hayancook_DdSUI9BvhqR/shot_01_mid.webp",
       "video_ids": [
         "IG_@hayancook_DdSUI9BvhqR"
       ]
@@ -3117,7 +3117,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/cushygarden/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/f1ka5ZCskLo/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40cushygarden_DdL6pHDSKRc/shot_01_mid.webp",
       "video_ids": [
         "IG_@cushygarden_DdL6pHDSKRc"
       ]
@@ -3128,7 +3128,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/dev_zero/",
       "video_count": 1,
       "top_industry": "Đồ công nghệ",
-      "sample_thumb": "https://img.youtube.com/vi/XgZMr2yihMA/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40dev_zero_Db-S8i1hXwF/shot_01_mid.webp",
       "video_ids": [
         "IG_@dev_zero_Db-S8i1hXwF"
       ]
@@ -3139,7 +3139,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/nagisa.decor/",
       "video_count": 1,
       "top_industry": "Góc nhà đẹp",
-      "sample_thumb": "https://img.youtube.com/vi/935pOKl7ffw/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40nagisa.decor_Dco_DevvUla/shot_01_mid.webp",
       "video_ids": [
         "IG_@nagisa.decor_Dco_DevvUla"
       ]
@@ -3150,7 +3150,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/yuto_creator/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/0ZBKBTYlBHQ/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40yuto_creator_DdBlAWRO1Hl/shot_01_mid.webp",
       "video_ids": [
         "IG_@yuto_creator_DdBlAWRO1Hl"
       ]
@@ -3161,7 +3161,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/aki_japan/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/pBSgxzAJK7o/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40aki_japan_DaDFH_TSii8/shot_01_mid.webp",
       "video_ids": [
         "IG_@aki_japan_DaDFH_TSii8"
       ]
@@ -3172,7 +3172,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/nathanael.lct/",
       "video_count": 1,
       "top_industry": "Thời trang",
-      "sample_thumb": "https://img.youtube.com/vi/f6X7OYQ3jUU/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40nathanael.lct_DdRg_ybtlKI/shot_01_mid.webp",
       "video_ids": [
         "IG_@nathanael.lct_DdRg_ybtlKI"
       ]
@@ -3183,7 +3183,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/charlotte.arsenault/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/qqmWBhwhgHo/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40charlotte.arsenault_DdHGBpZOzIm/shot_01_mid.webp",
       "video_ids": [
         "IG_@charlotte.arsenault_DdHGBpZOzIm"
       ]
@@ -3194,7 +3194,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/jusorok_korea/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/Q7SAWRAZJa0/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40jusorok_korea_DdBr6LZqkFd/shot_01_mid.webp",
       "video_ids": [
         "IG_@jusorok_korea_DdBr6LZqkFd"
       ]
@@ -3205,7 +3205,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/arianballate/",
       "video_count": 1,
       "top_industry": "Thời trang",
-      "sample_thumb": "https://img.youtube.com/vi/Hm3Z1X8yPIg/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40arianballate_DdRe4-xpHs2/shot_01_mid.webp",
       "video_ids": [
         "IG_@arianballate_DdRe4-xpHs2"
       ]
@@ -3216,7 +3216,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/kawoon.lee/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/-CqBPlOPgwo/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40kawoon.lee_DatbbgJviTV_Teaching_Nervous_System_Not_Emergency/extracted_shots/shot_01_mid.webp",
       "video_ids": [
         "IG_@kawoon.lee_DatbbgJviTV_Teaching_Nervous_System_Not_Emergency"
       ]
@@ -3227,7 +3227,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/mercantegi/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/3u5TMr-M5Tg/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40mercantegi_DbQtoVPRMWk_5_Cenas_Criativas_Trabalho/extracted_shots/shot_01_mid.webp",
       "video_ids": [
         "IG_@mercantegi_DbQtoVPRMWk_5_Cenas_Criativas_Trabalho"
       ]
@@ -3238,7 +3238,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/turapinaanastasiia/",
       "video_count": 1,
       "top_industry": "UGC",
-      "sample_thumb": "https://img.youtube.com/vi/uCzuelnT4BU/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40turapinaanastasiia_DdBorQ2KEli_How_I_Film_Alone_Cafe_UGC_Suction_Mount/shot_01_mid.webp",
       "video_ids": [
         "IG_@turapinaanastasiia_DdBorQ2KEli_How_I_Film_Alone_Cafe_UGC_Suction_Mount"
       ]
@@ -3249,7 +3249,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/vicgaibar/",
       "video_count": 1,
       "top_industry": "Thời trang",
-      "sample_thumb": "https://img.youtube.com/vi/yK60tI_48NQ/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40vicgaibar_DaGGMTdtawm_Cannes_Street_Fit_Check_Tripod_OOTD/shot_01_mid.webp",
       "video_ids": [
         "IG_@vicgaibar_DaGGMTdtawm_Cannes_Street_Fit_Check_Tripod_OOTD"
       ]
@@ -3260,7 +3260,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/hannya.tattoos/",
       "video_count": 1,
       "top_industry": "Làm đẹp",
-      "sample_thumb": "https://img.youtube.com/vi/TMNPTUYlV_w/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40hannya.tattoos_DdLedJjsbNW_Asian_Dragon_Tattoo_Journey/shot_01_mid.webp",
       "video_ids": [
         "IG_@hannya.tattoos_DdLedJjsbNW_Asian_Dragon_Tattoo_Journey"
       ]
@@ -3271,7 +3271,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/hanoi.liebe/",
       "video_count": 1,
       "top_industry": "Làm đẹp",
-      "sample_thumb": "https://img.youtube.com/vi/XsUS14pcWi8/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40hanoi.liebe_DdHf_1yA4WQ_Massage_and_Matcha/shot_01_mid.webp",
       "video_ids": [
         "IG_@hanoi.liebe_DdHf_1yA4WQ_Massage_and_Matcha"
       ]
@@ -3282,7 +3282,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/vnexpress_hanoi/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/HpmvDBxTswo/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40vnexpress_hanoi_DdAyywnSxU8_Autumn_In_Hanoi/shot_01_mid.webp",
       "video_ids": [
         "IG_@vnexpress_hanoi_DdAyywnSxU8_Autumn_In_Hanoi"
       ]
@@ -3293,7 +3293,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/utsint/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/2A0zbQqLhL0/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40utsint_DdAYPcwgfv1_UTS_Vietnam_Open_Day_Campus_Tour/extracted_shots/shot_01_mid.webp",
       "video_ids": [
         "IG_@utsint_DdAYPcwgfv1_UTS_Vietnam_Open_Day_Campus_Tour"
       ]
@@ -3304,7 +3304,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/the.isaacelguera/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/GlVZM5wuJ8U/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40the.isaacelguera_DdNKlIqPagO_Kien_Truc_Chuoi_Canh_Sequence/extracted_shots/shot_01_mid.webp",
       "video_ids": [
         "IG_@the.isaacelguera_DdNKlIqPagO_Kien_Truc_Chuoi_Canh_Sequence"
       ]
@@ -3315,7 +3315,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/hairpositiveofficial/",
       "video_count": 1,
       "top_industry": "Làm đẹp",
-      "sample_thumb": "https://img.youtube.com/vi/CmejhZh84Ls/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40hairpositiveofficial_DbOMM0Pu1HA_House_of_Hair_One_Take_Curly_Runway/shot_01_mid.webp",
       "video_ids": [
         "IG_@hairpositiveofficial_DbOMM0Pu1HA_House_of_Hair_One_Take_Curly_Runway"
       ]
@@ -3326,7 +3326,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/moodme.sg/",
       "video_count": 1,
       "top_industry": "Thời trang",
-      "sample_thumb": "https://img.youtube.com/vi/DPSyW544iJw/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40moodme.sg_DdL904CMnq3_Slow_Living_Scent_Giftspace/shot_01_mid.webp",
       "video_ids": [
         "IG_@moodme.sg_DdL904CMnq3_Slow_Living_Scent_Giftspace"
       ]
@@ -3337,7 +3337,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/jassminechi/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/9eSvPFwnFmo/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40jassminechi_DdFBLQMOTwM_Shanghai_Coffee_Guide/shot_01_mid.webp",
       "video_ids": [
         "IG_@jassminechi_DdFBLQMOTwM_Shanghai_Coffee_Guide"
       ]
@@ -3348,7 +3348,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/lee.rabo/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/S_gJ2XU2U7U/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40lee.rabo_Dc3ifsHTIhL_Introverted_Homebody_Freelancer_Daily_Vlog/shot_01_mid.webp",
       "video_ids": [
         "IG_@lee.rabo_Dc3ifsHTIhL_Introverted_Homebody_Freelancer_Daily_Vlog"
       ]
@@ -3359,7 +3359,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/naohasa/",
       "video_count": 1,
       "top_industry": "Thời trang",
-      "sample_thumb": "https://img.youtube.com/vi/DIf9xxCY8uw/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40naohasa_DdGp4XftvIn_5_Outfits_Match_Cut_Walk/extracted_shots/shot_01_mid.webp",
       "video_ids": [
         "IG_@naohasa_DdGp4XftvIn_5_Outfits_Match_Cut_Walk"
       ]
@@ -3370,7 +3370,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/sanjogchopra/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/f38MZg8fi3c/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40sanjogchopra_Dcxi128sxO9_Dancing_To_The_Beat_Gym_Motivation/shot_01_mid.webp",
       "video_ids": [
         "IG_@sanjogchopra_Dcxi128sxO9_Dancing_To_The_Beat_Gym_Motivation"
       ]
@@ -3381,7 +3381,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/lizzypalios/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/CAc3x1or4G0/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40lizzypalios_DdHMOB0xfd1_Content_Creation_Process/shot_01_mid.webp",
       "video_ids": [
         "IG_@lizzypalios_DdHMOB0xfd1_Content_Creation_Process"
       ]
@@ -3392,7 +3392,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/treechurchlogan/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/Ipg_eELzDzI/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40treechurchlogan_DcoGfdghNwd_Bring_A_Friend_To_Church/shot_01_mid.webp",
       "video_ids": [
         "IG_@treechurchlogan_DcoGfdghNwd_Bring_A_Friend_To_Church"
       ]
@@ -3403,7 +3403,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/tattebakery/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/-St6SoxJsGE/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40tattebakery_DcJM7AWOa___Soundtrack_Of_Newest_Cafe_NYC/shot_01_mid.webp",
       "video_ids": [
         "IG_@tattebakery_DcJM7AWOa___Soundtrack_Of_Newest_Cafe_NYC"
       ]
@@ -3414,7 +3414,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/kristinagoose/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/L-UJlBb0fqk/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40kristinagoose_Dcmav1VBv4H_Casual_Make_It_Bomb_Outfit_Transition/shot_01_mid.webp",
       "video_ids": [
         "Casual But Make It Bomb Outfit Transition - @kristinagoose"
       ]
@@ -3425,7 +3425,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/saebomoh/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/3Oz60JvZw_0/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40saebomoh_DbH76S5yg5W_Summer_Hong_Kong_Travel_Vlog/shot_01_mid.webp",
       "video_ids": [
         "IG_@saebomoh_DbH76S5yg5W_Summer_Hong_Kong_Travel_Vlog"
       ]
@@ -3436,7 +3436,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/kisho_men/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/lURot6amD3k/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40kisho_men_DcxgmP1zZPk_Allblack_Is_My_Dominion/shot_01_mid.webp",
       "video_ids": [
         "IG_@kisho_men_DcxgmP1zZPk_Allblack_Is_My_Dominion"
       ]
@@ -3447,7 +3447,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/korea_bigmama/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/cgsrFOmW3FY/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40korea_bigmama_DdBnto_O0He_Banana_Snickers_Twist/shot_01_mid.webp",
       "video_ids": [
         "IG_@korea_bigmama_DdBnto_O0He_Banana_Snickers_Twist"
       ]
@@ -3458,7 +3458,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/quinematic/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/3gKpH1_-6_Y/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40quinematic_DdH6HGNxEYT_Time_To_Go_For_A_Run/shot_01_mid.webp",
       "video_ids": [
         "IG_@quinematic_DdH6HGNxEYT_Time_To_Go_For_A_Run"
       ]
@@ -3469,7 +3469,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/dimasyudhystira/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/_BMNrbhe5OA/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40dimasyudhystira_Dc3DUsvpkrP_Gunung_Sumbing_Trekking_Match_Cut/shot_01_mid.webp",
       "video_ids": [
         "IG_@dimasyudhystira_Dc3DUsvpkrP_Gunung_Sumbing_Trekking_Match_Cut"
       ]
@@ -3480,7 +3480,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/ju_seobang/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/XVBMFcjNqlM/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40ju_seobang_DbA22ywhMSI_Steal_Father_In_Law_Snacks/shot_08_mid.webp",
       "video_ids": [
         "IG_@ju_seobang_DbA22ywhMSI_Steal_Father_In_Law_Snacks"
       ]
@@ -3491,7 +3491,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/allure.cafebar/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/7eSbqf-WZoA/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40allure.cafebar_DdF81brAiIj_The_Place_You_Wanna_Be/shot_01_mid.webp",
       "video_ids": [
         "IG_@allure.cafebar_DdF81brAiIj_The_Place_You_Wanna_Be"
       ]
@@ -3502,7 +3502,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/kulniyasally/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/fHViIAg_MCM/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40kulniyasally_DdGRCKwsaaI_Kamera_05x_Behind_The_Scene_Food_POV/extracted_shots/shot_01_mid.webp",
       "video_ids": [
         "IG_@kulniyasally_DdGRCKwsaaI_Kamera_05x_Behind_The_Scene_Food_POV"
       ]
@@ -3513,7 +3513,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/hsuan_yunn/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/KBkmSbkFWuM/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40hsuan_yunn_DdLsL-cSekL_Outdoor_Fashion_Match_Cut_Gear_Showcase/shot_01_mid.webp",
       "video_ids": [
         "IG_@hsuan_yunn_DdLsL-cSekL_Outdoor_Fashion_Match_Cut_Gear_Showcase"
       ]
@@ -3524,7 +3524,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/breth.co/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/QJXngmhW0fE/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40breth.co_DdK6GtHJPrH_Viral_Skateboard_Booth_Tour_Central_Market/shot_01_mid.webp",
       "video_ids": [
         "IG_@breth.co_DdK6GtHJPrH_Viral_Skateboard_Booth_Tour_Central_Market"
       ]
@@ -3535,7 +3535,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/tsangtastic/",
       "video_count": 1,
       "top_industry": "Thời trang",
-      "sample_thumb": "https://img.youtube.com/vi/MOk3zCj3y1w/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40tsangtastic_DaB-gO6hvPX_Tory_Burch_Summer_Unboxing/shot_01_mid.webp",
       "video_ids": [
         "IG_@tsangtastic_DaB-gO6hvPX_Tory_Burch_Summer_Unboxing"
       ]
@@ -3546,7 +3546,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/aidana_adilkassym/",
       "video_count": 1,
       "top_industry": "Thể thao",
-      "sample_thumb": "https://img.youtube.com/vi/ZwfjHjE4E5c/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40aidana_adilkassym_DcQy-eEOIHc_Tornado_Kick_Martial_Arts_Kinetic_Hook/shot_01_mid.webp",
       "video_ids": [
         "IG_@aidana_adilkassym_DcQy-eEOIHc_Tornado_Kick_Martial_Arts_Kinetic_Hook"
       ]
@@ -3557,7 +3557,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/critos_pro/",
       "video_count": 1,
       "top_industry": "Đồ công nghệ",
-      "sample_thumb": "https://img.youtube.com/vi/dOAClsRWJdA/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40critos_pro_DcxwKHYoBFv_The_Art_of_Consistency/shot_01_mid.webp",
       "video_ids": [
         "IG_@critos_pro_DcxwKHYoBFv_The_Art_of_Consistency"
       ]
@@ -3568,7 +3568,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/jamison.lange/",
       "video_count": 1,
       "top_industry": "Thời trang",
-      "sample_thumb": "https://img.youtube.com/vi/l7MBARAlhZI/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40jamison.lange_DawDiT2M1p8_Coffee_Outfit_Match_Cut_Fashion/shot_01_mid.webp",
       "video_ids": [
         "IG_@jamison.lange_DawDiT2M1p8_Coffee_Outfit_Match_Cut_Fashion"
       ]
@@ -3579,7 +3579,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/mako__go/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/PlLJL_WCLGE/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40mako__go_DaH7X34NTNX_Palermo_Sicily/shot_01_mid.webp",
       "video_ids": [
         "IG_@mako__go_DaH7X34NTNX_Palermo_Sicily"
       ]
@@ -3590,7 +3590,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/allinbcoffee/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40allinbcoffee_Dc-LDGRsCDN_allinB_Coffee_Khong_Gian_Quan_Vibe_Thu_Thai_Sai_Gon/shot_01_mid.webp",
       "video_ids": [
         "IG_@allinbcoffee_Dc-LDGRsCDN_allinB_Coffee_Khong_Gian_Quan_Vibe_Thu_Thai_Sai_Gon"
       ]
@@ -3601,7 +3601,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/Gabe_Harris/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/MSKF05NeqLc/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40Gabe_Harris_Dc3ih_5jlqz_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@Gabe_Harris_Dc3ih_5jlqz_Carousel_Analysis"
       ]
@@ -3612,7 +3612,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/hey.lirules/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/a8CBnpPL__c/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40hey.lirules_DdBDvZph1od_Hoi_An_Natural_Mask_Transitions/shot_01_mid.webp",
       "video_ids": [
         "IG_@hey.lirules_DdBDvZph1od_Hoi_An_Natural_Mask_Transitions"
       ]
@@ -3623,7 +3623,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/alena.feda/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/4PPt0Cg-6q8/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40alena.feda_Dc1w07upyNF_Food_Filming_Mastery_From_Scratch/shot_01_mid.webp",
       "video_ids": [
         "IG_@alena.feda_Dc1w07upyNF_Food_Filming_Mastery_From_Scratch"
       ]
@@ -3634,7 +3634,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/ulanzi.global/",
       "video_count": 1,
       "top_industry": "Đồ công nghệ",
-      "sample_thumb": "https://img.youtube.com/vi/Xmdi89QepFs/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40ulanzi.global_DcyS2KEm7-v_Ulanzi_LA30_RGB_Air_Tube_Light/shot_01_mid.webp",
       "video_ids": [
         "IG_@ulanzi.global_DcyS2KEm7-v_Ulanzi_LA30_RGB_Air_Tube_Light"
       ]
@@ -3645,7 +3645,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/inbex.id/",
       "video_count": 1,
       "top_industry": "Đồ công nghệ",
-      "sample_thumb": "https://img.youtube.com/vi/XNih0j_1mRE/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40inbex.id_DcoPBXdDPro_Lighting_Tripod_Setup_Guide/shot_01_mid.webp",
       "video_ids": [
         "IG_@inbex.id_DcoPBXdDPro_Lighting_Tripod_Setup_Guide"
       ]
@@ -3656,7 +3656,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/_mubeenart/",
       "video_count": 1,
       "top_industry": "Đồ công nghệ",
-      "sample_thumb": "https://img.youtube.com/vi/6m_o80edzoY/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40_mubeenart_Dca9-aWotLM_Unboxing_Ulanzi_LM01/shot_01_mid.webp",
       "video_ids": [
         "IG_@_mubeenart_Dca9-aWotLM_Unboxing_Ulanzi_LM01"
       ]
@@ -3667,7 +3667,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/alexboissetgrowth/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/tEX8LMcMSPc/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40alexboissetgrowth_DZXpNj_IveV_Masterclass_Crecer_En_Redes/shot_01_mid.webp",
       "video_ids": [
         "IG_@alexboissetgrowth_DZXpNj_IveV_Masterclass_Crecer_En_Redes"
       ]
@@ -3678,7 +3678,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/cafe.pilgrim/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/JwbaPAVbByY/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40cafe.pilgrim_DbVhTUiznEp_Cafe_Saan_Euljiro/shot_01_mid.webp",
       "video_ids": [
         "IG_@cafe.pilgrim_DbVhTUiznEp_Cafe_Saan_Euljiro"
       ]
@@ -3689,7 +3689,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/nicorauchenwald/",
       "video_count": 1,
       "top_industry": "Thể thao",
-      "sample_thumb": "https://img.youtube.com/vi/J8zmwkClpbo/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40nicorauchenwald_DbJcoLdssK6_99_Laps_Prep_Day_In_The_Life/shot_01_mid.webp",
       "video_ids": [
         "IG_@nicorauchenwald_DbJcoLdssK6_99_Laps_Prep_Day_In_The_Life"
       ]
@@ -3700,7 +3700,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/jesussropero/",
       "video_count": 1,
       "top_industry": "Thời trang",
-      "sample_thumb": "https://img.youtube.com/vi/DiQtHMces9M/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40jesussropero_Dc9LUXLAHkc_Getting_Ready_Faster_Than_Ever/shot_01_mid.webp",
       "video_ids": [
         "IG_@jesussropero_Dc9LUXLAHkc_Getting_Ready_Faster_Than_Ever"
       ]
@@ -3711,7 +3711,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/wowshoebwow/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/VEu1k7Ck4dI/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40wowshoebwow_Db_EEZtjJBI_Moving_Postcards_London_Trafalgar/shot_01_mid.webp",
       "video_ids": [
         "IG_@wowshoebwow_Db_EEZtjJBI_Moving_Postcards_London_Trafalgar"
       ]
@@ -3722,7 +3722,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/gogosapu/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/aqyMeAzl2ZU/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40gogosapu_Db5TrGYlKbD_Still_vs_Moving_Frame_Story/shot_01_mid.webp",
       "video_ids": [
         "IG_@gogosapu_Db5TrGYlKbD_Still_vs_Moving_Frame_Story"
       ]
@@ -3733,7 +3733,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/srdtrv/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/y0SEnI0K67k/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40srdtrv_DcbJDDNi7h8_Behind_The_Scenes_Directing_Mastery/shot_01_mid.webp",
       "video_ids": [
         "IG_@srdtrv_DcbJDDNi7h8_Behind_The_Scenes_Directing_Mastery"
       ]
@@ -3744,7 +3744,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/withgeorgy/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/4FvRvKZFlSk/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40withgeorgy_Db7_3rpgK5c_Cinematic_Travel_iPhone_Mastery/shot_01_mid.webp",
       "video_ids": [
         "IG_@withgeorgy_Db7_3rpgK5c_Cinematic_Travel_iPhone_Mastery"
       ]
@@ -3755,7 +3755,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/bewoom_/",
       "video_count": 1,
       "top_industry": "Góc nhà đẹp",
-      "sample_thumb": "https://img.youtube.com/vi/rkkBFSt5hG8/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40bewoom__DcYxC8wvt1z_Sasohan_Daejeon_Hanok_Serenity/shot_01_mid.webp",
       "video_ids": [
         "IG_@bewoom__DcYxC8wvt1z_Sasohan_Daejeon_Hanok_Serenity"
       ]
@@ -3766,7 +3766,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/onethebaha/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/JOB1EYy6Utc/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40onethebaha_DcWEp8-swbB_Seamless_Spin_Whip_Pan_Tutorial/shot_01_mid.webp",
       "video_ids": [
         "IG_@onethebaha_DcWEp8-swbB_Seamless_Spin_Whip_Pan_Tutorial"
       ]
@@ -3777,7 +3777,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/brandon.dtd/",
       "video_count": 1,
       "top_industry": "Thể thao",
-      "sample_thumb": "https://img.youtube.com/vi/-eGvjfDfbC8/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40brandon.dtd_DcTbD0MR-V__Discipline_Motivation_Obsession/shot_01_mid.webp",
       "video_ids": [
         "IG_@brandon.dtd_DcTbD0MR-V__Discipline_Motivation_Obsession"
       ]
@@ -3788,7 +3788,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/photoknack.in/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/arqXV8NhXuQ/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40photoknack.in_DcD30ThT7Zm_Small_Balcony_Big_Frame_Perspective/shot_01_mid.webp",
       "video_ids": [
         "IG_@photoknack.in_DcD30ThT7Zm_Small_Balcony_Big_Frame_Perspective"
       ]
@@ -3799,7 +3799,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/firewood_klcc/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/FQlYe-gUxsw/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40firewood_klcc_DZFzj9YAAmG_Artisanal_Woodfire_Dining/shot_01_mid.webp",
       "video_ids": [
         "IG_@firewood_klcc_DZFzj9YAAmG_Artisanal_Woodfire_Dining"
       ]
@@ -3810,7 +3810,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/the.vantage.point/",
       "video_count": 1,
       "top_industry": "Góc nhà đẹp",
-      "sample_thumb": "https://img.youtube.com/vi/VdvzkJXSK-0/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40the.vantage.point_Dct9JzWKVFo_NYC_Morning_Light/shot_01_mid.webp",
       "video_ids": [
         "IG_@the.vantage.point_Dct9JzWKVFo_NYC_Morning_Light"
       ]
@@ -3821,7 +3821,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/AnhSacAnh/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "",
+      "sample_thumb": "https://media.fedu.vn/images/FB_%40AnhSacAnh_1964049564715249_Thuong_Hieu_Ca_Nhan_Sinh_Loi/shot_01_mid.webp",
       "video_ids": [
         "FB_@AnhSacAnh_1964049564715249_Thuong_Hieu_Ca_Nhan_Sinh_Loi"
       ]
@@ -3832,7 +3832,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/sajad_machu/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/iDr2bO73qDc/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40sajad_machu_DcBjIwPMMfa_Creative_Block_Loop/shot_01_mid.webp",
       "video_ids": [
         "IG_@sajad_machu_DcBjIwPMMfa_Creative_Block_Loop"
       ]
@@ -3843,7 +3843,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/kyung6film/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/t9dMk9RH2nc/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40kyung6film_DakY2EST-Tm_Split_City_Shanghai/shot_01_mid.webp",
       "video_ids": [
         "IG_@kyung6film_DakY2EST-Tm_Split_City_Shanghai"
       ]
@@ -3854,7 +3854,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/岳/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/zpBnl38ze1A/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40%E5%B2%B3_%F0%9F%8D%9C_GAKU_Dc0MHhTE9z0_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@岳_🍜_GAKU_Dc0MHhTE9z0_Carousel_Analysis"
       ]
@@ -3865,7 +3865,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/Andrei_Kostromskikh/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/3uk2CNvQ9jU/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40Andrei_Kostromskikh_DctRlh0jZlj_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@Andrei_Kostromskikh_DctRlh0jZlj_Carousel_Analysis"
       ]
@@ -3876,7 +3876,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/thomasmathewt2/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/iMlYR8v-g8Y/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40thomasmathewt2_DcgTj56Atlc_7_Kitchen_Film_Shots/shot_01_mid.webp",
       "video_ids": [
         "IG_@thomasmathewt2_DcgTj56Atlc_7_Kitchen_Film_Shots"
       ]
@@ -3898,7 +3898,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/rubyscafe/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "https://img.youtube.com/vi/fu-3nmcqCCM/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40rubyscafe_Db-ylimPqMu_Summer_in_the_Village/shot_01_mid.webp",
       "video_ids": [
         "IG_@rubyscafe_Db-ylimPqMu_Summer_in_the_Village"
       ]
@@ -3909,7 +3909,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/ethanbarber.co/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/sqkdRrIpQBU/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40ethanbarber.co_DW_iQNYDjX7_Summer_in_NYC/shot_01_mid.webp",
       "video_ids": [
         "IG_@ethanbarber.co_DW_iQNYDjX7_Summer_in_NYC"
       ]
@@ -3920,7 +3920,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/Startup_TM/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40Startup_TM_xnAU8Pazc6A_Joe_Rogan_Elon_Musk_Podcast/shot_01_mid.webp",
       "video_ids": [
         "IG_@Startup_TM_xnAU8Pazc6A_Joe_Rogan_Elon_Musk_Podcast"
       ]
@@ -3931,7 +3931,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/chowyhh/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/tPwIV3znYe8/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40chowyhh_DcTjYUftCcv_Art_of_Composition_London/shot_01_mid.webp",
       "video_ids": [
         "IG_@chowyhh_DcTjYUftCcv_Art_of_Composition_London"
       ]
@@ -3942,7 +3942,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/valenti_k41/",
       "video_count": 1,
       "top_industry": "Đồ công nghệ",
-      "sample_thumb": "https://img.youtube.com/vi/GgD96cr8P5k/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40valenti_k41_DcL1W34I6lz_DJI_Mic_3_ASMR/shot_01_mid.webp",
       "video_ids": [
         "IG_@valenti_k41_DcL1W34I6lz_DJI_Mic_3_ASMR"
       ]
@@ -3953,7 +3953,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/thodiahaiduongne/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "",
+      "sample_thumb": "https://media.fedu.vn/images/TikTok_%40thodiahaiduongne_7350657143906913544_Mua_Sua_Do_Hai_Duong/shot_01_start.webp",
       "video_ids": [
         "TikTok_@thodiahaiduongne_7350657143906913544_Mua_Sua_Do_Hai_Duong"
       ]
@@ -3964,7 +3964,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/tinanguyen2004/",
       "video_count": 1,
       "top_industry": "Làm đẹp",
-      "sample_thumb": "https://img.youtube.com/vi/pMB-E7b-Rbg/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40tinanguyen2004_7673468312290037012_Double_Day_lu%C3%B4n_l%C3%A0_d%E1%BB%8Bp_%C4%91%E1%BB%83_kh%C3%A1ch_h%C3%A0ng_l%E1%BB%B1a_%C4%91%C6%B0%E1%BB%A3c/shot_01_mid.webp",
       "video_ids": [
         "IG_@tinanguyen2004_7673468312290037012_Double_Day_luon_la_dip_de_khach_hang_lua_duoc"
       ]
@@ -3975,7 +3975,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/colecoppolino/",
       "video_count": 1,
       "top_industry": "Đồ công nghệ",
-      "sample_thumb": "https://img.youtube.com/vi/GzJFV_M0C8c/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40colecoppolino_DcJiRCrTlG1/shot_01_mid.webp",
       "video_ids": [
         "IG_@colecoppolino_DcJiRCrTlG1"
       ]
@@ -3986,7 +3986,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/willwfit/",
       "video_count": 1,
       "top_industry": "Thể thao",
-      "sample_thumb": "https://img.youtube.com/vi/dIBS545lSe4/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40willwfit_DbRak0lsesY_The_Goal_Is_Simple/shot_01_mid.webp",
       "video_ids": [
         "IG_@willwfit_DbRak0lsesY_The_Goal_Is_Simple"
       ]
@@ -3997,7 +3997,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/iamlukeluquire/",
       "video_count": 1,
       "top_industry": "Thời trang",
-      "sample_thumb": "https://img.youtube.com/vi/rv6lktq4cC0/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40iamlukeluquire_DbjCyKgxp8S_Aesthetic_Routine/shot_01_mid.webp",
       "video_ids": [
         "IG_@iamlukeluquire_DbjCyKgxp8S_Aesthetic_Routine"
       ]
@@ -4008,7 +4008,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/madisonkjan/",
       "video_count": 1,
       "top_industry": "F&B",
-      "sample_thumb": "",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40madisonkjan_Da7V4egSQxv_Vietnam_Travel_Cinematic/shot_01_mid.webp",
       "video_ids": [
         "IG_@madisonkjan_Da7V4egSQxv_Vietnam_Travel_Cinematic"
       ]
@@ -4019,7 +4019,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/kopdinh/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "",
+      "sample_thumb": "https://media.fedu.vn/images/Lat_Cat_Cam_Xuc_-_%40KopDinh/img_001_63c5522e.webp",
       "video_ids": [
         "FB_@KopDinh_1398467868829887_Lat_Cat_Cam_Xuc_Kop_Dinh"
       ]
@@ -4030,7 +4030,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/samuelaitken_/",
       "video_count": 1,
       "top_industry": "Xây kênh",
-      "sample_thumb": "https://img.youtube.com/vi/0TVKVx3287Q/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/Aesthetic_Routine_Fitness_-_%40samuelaitken/img_001_b0c92ce2.webp",
       "video_ids": [
         "IG_@samuelaitken__Da0eP_msVrm_Aesthetic_Routine"
       ]
@@ -4041,7 +4041,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/intothethailand/",
       "video_count": 1,
       "top_industry": "Du lịch",
-      "sample_thumb": "https://img.youtube.com/vi/jNHXOvW2FXc/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40intothethailand_Dad0d3xtv9E_The_Beauty_of_Bangkok_in_Everyday_Life/shot_01_mid.webp",
       "video_ids": [
         "IG_@intothethailand_Dad0d3xtv9E_The_Beauty_of_Bangkok_in_Everyday_Life"
       ]
@@ -4052,7 +4052,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/kosnio/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/4sUAWlghCZ4/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40Andrei_Kostromskikh_DcI-darjckz_Carousel_Analysis/slide_01_mid.webp",
       "video_ids": [
         "IG_@Andrei_Kostromskikh_DcI-darjckz_Carousel_Analysis"
       ]
@@ -4063,7 +4063,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/kenshoji.visuals/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "https://img.youtube.com/vi/6xw3QG-Y7Pc/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/The_Art_of_Static_Shot_-_%40kenshoji.visuals/img_002_66f52422.webp",
       "video_ids": [
         "IG_@kenshoji.visuals_DZOzwweTc5a_The_Art_of_Static_Shot"
       ]
@@ -4074,7 +4074,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/minhmigoi/",
       "video_count": 1,
       "top_industry": "Bố cục",
-      "sample_thumb": "",
+      "sample_thumb": "https://media.fedu.vn/images/The_Power_of_Composition_-_%40minhmigoi/img_002_4ee0b6c4.webp",
       "video_ids": [
         "IG_@minhmigoi_Db0Sn3zvuHP_The_Power_of_Composition"
       ]
@@ -4085,7 +4085,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/saigonink_studio/",
       "video_count": 1,
       "top_industry": "Làm đẹp",
-      "sample_thumb": "https://img.youtube.com/vi/nnkQyPOEmxw/hqdefault.jpg",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40saigonink_studio_DdNq5CxszVl_Bun_Bo_Hue_Tattoo/shot_01_mid.webp",
       "video_ids": [
         "IG_@saigonink_studio_DdNq5CxszVl_Bun_Bo_Hue_Tattoo"
       ]
@@ -4155,8 +4155,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/theparttimecreators/",
       "gdrive_folder": "https://drive.google.com/open?id=1ndCMQIABCEL7rp2qT-SRMGYZMbsJq49u",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/ARS8q834zsg/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/ARS8q834zsg/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40theparttimecreators_DgodZoNE8Ti_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40theparttimecreators_DgodZoNE8Ti_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@theparttimecreators_DgodZoNE8Ti_Carousel_Analysis.html",
@@ -4228,8 +4228,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DgxEhIrSGLM/",
       "gdrive_folder": "https://drive.google.com/open?id=1i-OWxYWei-E31f5cvIZZ4VCUCtGSncHS",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/PFDx5DRI6Cc/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/PFDx5DRI6Cc/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40jazziesillona_DgxEhIrSGLM_as_someone_who%E2%80%99s_always_documenting_life_thro/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40jazziesillona_DgxEhIrSGLM_as_someone_who%E2%80%99s_always_documenting_life_thro/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/PFDx5DRI6Cc",
         "video_url_original": "https://media.fedu.vn/videos/PFDx5DRI6Cc",
         "report_url": "reports/IG_@jazziesillona_DgxEhIrSGLM_as_someone_who’s_always_documenting_life_thro.html",
@@ -4311,8 +4311,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dgpt4AAyGIH/",
       "gdrive_folder": "https://drive.google.com/open?id=1AWgq4tHn6gMxsyIQ5iKN-0yRH8Lx47B6",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Gn2H76rVVhI/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Gn2H76rVVhI/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40aangelazunigaa_Dgpt4AAyGIH_Day_72_of_Capturing_10_Clips_Until_I_Hit_100k/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40aangelazunigaa_Dgpt4AAyGIH_Day_72_of_Capturing_10_Clips_Until_I_Hit_100k/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Gn2H76rVVhI",
         "video_url_original": "https://media.fedu.vn/videos/Gn2H76rVVhI",
         "report_url": "reports/IG_@aangelazunigaa_Dgpt4AAyGIH_Day_72_of_Capturing_10_Clips_Until_I_Hit_100k.html",
@@ -4394,8 +4394,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DgpwnuGgYFW/",
       "gdrive_folder": "https://drive.google.com/open?id=1lpmEhuOQznUVh7jGD-7JjYtF2FFr596y",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/TGwra-nO7ws/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/TGwra-nO7ws/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40byjxson_DgpwnuGgYFW_Romanticizing_Monday%E2%80%99s_pt._1%2C356%E2%9B%85%EF%B8%8F_vlog_cinem/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40byjxson_DgpwnuGgYFW_Romanticizing_Monday%E2%80%99s_pt._1%2C356%E2%9B%85%EF%B8%8F_vlog_cinem/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/TGwra-nO7ws",
         "video_url_original": "https://media.fedu.vn/videos/TGwra-nO7ws",
         "report_url": "reports/IG_@byjxson_DgpwnuGgYFW_Romanticizing_Monday’s_pt._1,356⛅️_vlog_cinem.html",
@@ -4477,8 +4477,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dgsonqchzfa/",
       "gdrive_folder": "https://drive.google.com/open?id=1E0TAIjSbyDbJheqcrdd9cgjDI8bBTWm5",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/ZbyH09_U3As/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/ZbyH09_U3As/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40joshdiazfilms_Dgsonqchzfa_AD_Between_being_a_new_dad_and_juggling_a_pac/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40joshdiazfilms_Dgsonqchzfa_AD_Between_being_a_new_dad_and_juggling_a_pac/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/ZbyH09_U3As",
         "video_url_original": "https://media.fedu.vn/videos/ZbyH09_U3As",
         "report_url": "reports/IG_@joshdiazfilms_Dgsonqchzfa_AD_Between_being_a_new_dad_and_juggling_a_pac.html",
@@ -4560,8 +4560,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/plant.p.house/",
       "gdrive_folder": "https://drive.google.com/open?id=13fhBgECTYBl9gfLyWuXwE97guea1ACyP",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Dav5nbRFkKc/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Dav5nbRFkKc/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40plant.p.house_Df_XFQIE2iE_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40plant.p.house_Df_XFQIE2iE_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@plant.p.house_Df_XFQIE2iE_Carousel_Analysis.html",
@@ -4643,8 +4643,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DgrmfnyORNs/",
       "gdrive_folder": "https://drive.google.com/open?id=1HFhBixsxTeRpf_8pG8OaUSCZ5b_Coghf",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/yMafky1w7FA/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/yMafky1w7FA/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40aluaakpan_DgrmfnyORNs_%D0%B0%D1%81%D1%8B%D2%9B%D0%BF%D0%B0%D0%B9_%D1%82%D0%B0%D2%A3%D2%93%D1%8B_%D0%B0%D1%81%D1%8B%D0%BC%D1%8B%D0%B7%D0%B4%D1%8B_%D1%96%D1%88%D0%B5%D0%BC%D1%96%D0%B7_%F0%9F%A5%A8/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40aluaakpan_DgrmfnyORNs_%D0%B0%D1%81%D1%8B%D2%9B%D0%BF%D0%B0%D0%B9_%D1%82%D0%B0%D2%A3%D2%93%D1%8B_%D0%B0%D1%81%D1%8B%D0%BC%D1%8B%D0%B7%D0%B4%D1%8B_%D1%96%D1%88%D0%B5%D0%BC%D1%96%D0%B7_%F0%9F%A5%A8/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/yMafky1w7FA",
         "video_url_original": "https://media.fedu.vn/videos/yMafky1w7FA",
         "report_url": "reports/IG_@aluaakpan_DgrmfnyORNs_асықпай_таңғы_асымызды_ішеміз_🥨.html",
@@ -4728,8 +4728,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/willieshaw/",
       "gdrive_folder": "https://drive.google.com/open?id=10HDcPViNwmij6vxvVwzDzJNT_Hw-Xp1k",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/zG6yuhiCgqE/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/zG6yuhiCgqE/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40willieshaw_Dfzs8RSmyZd_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40willieshaw_Dfzs8RSmyZd_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@willieshaw_Dfzs8RSmyZd_Carousel_Analysis.html",
@@ -4813,8 +4813,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DgfSNMSo7D7/",
       "gdrive_folder": "https://drive.google.com/open?id=1t66auSpve4Ghxd8cDSN79oMYzqvrY-3H",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/FpZjZ42wpGA/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/FpZjZ42wpGA/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40aangelazunigaa_DgfSNMSo7D7_Day_70_of_Capturing_10_Clips_Until_I_Hit_100k/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40aangelazunigaa_DgfSNMSo7D7_Day_70_of_Capturing_10_Clips_Until_I_Hit_100k/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/FpZjZ42wpGA",
         "video_url_original": "https://media.fedu.vn/videos/FpZjZ42wpGA",
         "report_url": "reports/IG_@aangelazunigaa_DgfSNMSo7D7_Day_70_of_Capturing_10_Clips_Until_I_Hit_100k.html",
@@ -4896,8 +4896,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdY0DhCs_SE/",
       "gdrive_folder": "https://drive.google.com/open?id=1zUx5C-EAMRJ98P3A27WwcU1rJP5gre3o",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/BLvgyjQu9vI/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/BLvgyjQu9vI/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40doobiedoobar_DdY0DhCs_SE_Video_by_doobiedoobar/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40doobiedoobar_DdY0DhCs_SE_Video_by_doobiedoobar/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/BLvgyjQu9vI",
         "video_url_original": "https://media.fedu.vn/videos/BLvgyjQu9vI",
         "report_url": "reports/IG_@doobiedoobar_DdY0DhCs_SE_Video_by_doobiedoobar.html",
@@ -4981,8 +4981,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DXN_tmOgIfV/",
       "gdrive_folder": "https://drive.google.com/open?id=1j8yke4UGNUhP4nIpxkdsE33agWA8cs_U",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/J2hyorYA_j0/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/J2hyorYA_j0/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40craftsman.bkk_DXN_tmOgIfV_Video_by_craftsman.bkk/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40craftsman.bkk_DXN_tmOgIfV_Video_by_craftsman.bkk/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/J2hyorYA_j0",
         "video_url_original": "https://media.fedu.vn/videos/J2hyorYA_j0",
         "report_url": "reports/IG_@craftsman.bkk_DXN_tmOgIfV_Video_by_craftsman.bkk.html",
@@ -5062,8 +5062,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DgkBZB2AoOV/",
       "gdrive_folder": "https://drive.google.com/open?id=19rvCZ_CEMlzvI-1pN6md6F2cc2cmHmxy",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/eITFRBYROVI/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/eITFRBYROVI/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40arturbr_DgkBZB2AoOV_Groundhog_Day/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40arturbr_DgkBZB2AoOV_Groundhog_Day/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/eITFRBYROVI",
         "video_url_original": "https://media.fedu.vn/videos/eITFRBYROVI",
         "report_url": "reports/IG_@arturbr_DgkBZB2AoOV_Groundhog_Day.html",
@@ -5147,8 +5147,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/by_gyujin/",
       "gdrive_folder": "https://drive.google.com/open?id=1au5EnN9NGNrVhT3ayvzhckNGEbI7cwDe",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/HLCSYGU258A/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/HLCSYGU258A/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40by_gyujin_DgPxlpaEw2g_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40by_gyujin_DgPxlpaEw2g_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@by_gyujin_DgPxlpaEw2g_Carousel_Analysis.html",
@@ -5232,8 +5232,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/shotsbyzaid/",
       "gdrive_folder": "https://drive.google.com/open?id=1X9O7i9P5CTajjZpkhxV0Fjr35AR2PY8-",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/-f9u08-9_bI/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/-f9u08-9_bI/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40shotsbyzaid_Dggp9AOkXWj_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40shotsbyzaid_Dggp9AOkXWj_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@shotsbyzaid_Dggp9AOkXWj_Carousel_Analysis.html",
@@ -5317,8 +5317,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/kienhoang254/",
       "gdrive_folder": "https://drive.google.com/open?id=1yV72TjpYWEJXqMn9leUBoYq0_2Nb9N0-",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/RIkYxXWexx0/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/RIkYxXWexx0/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40kienhoang254_Df35mafAT8w_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40kienhoang254_Df35mafAT8w_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@kienhoang254_Df35mafAT8w_Carousel_Analysis.html",
@@ -5400,8 +5400,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/tootripsy/",
       "gdrive_folder": "https://drive.google.com/open?id=1Mx8sD043zrD-lieyagnH_xlOv389-cCM",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/2J7I_vJCE4E/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/2J7I_vJCE4E/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40tootripsy_DgmBAWYoGsz_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40tootripsy_DgmBAWYoGsz_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@tootripsy_DgmBAWYoGsz_Carousel_Analysis.html",
@@ -5481,8 +5481,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dgm1m-MNedd/",
       "gdrive_folder": "https://drive.google.com/open?id=1NwS0GXz08TB8EIvWyPIAOBi6LRXa-N1u",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/KFb7oFHoVVs/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/KFb7oFHoVVs/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40markdanisik_Dgm1m-MNedd_Slow_morning_on_Sunday_%F0%9F%A4%8C%F0%9F%8F%BC_who_is_here_for_slo/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40markdanisik_Dgm1m-MNedd_Slow_morning_on_Sunday_%F0%9F%A4%8C%F0%9F%8F%BC_who_is_here_for_slo/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/KFb7oFHoVVs",
         "video_url_original": "https://media.fedu.vn/videos/KFb7oFHoVVs",
         "report_url": "reports/IG_@markdanisik_Dgm1m-MNedd_Slow_morning_on_Sunday_🤌🏼_who_is_here_for_slo.html",
@@ -5566,8 +5566,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/100085400665469/",
       "gdrive_folder": "https://drive.google.com/open?id=1I20W7noypc9xXF5j-EljIgg7oDSaazL_",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/ZoAc6zX3Bz8/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/ZoAc6zX3Bz8/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40100085400665469_3881847855300699_439K_views_%C2%B7_402_reactions_POV_you_edit_an_en/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40100085400665469_3881847855300699_439K_views_%C2%B7_402_reactions_POV_you_edit_an_en/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/ZoAc6zX3Bz8",
         "video_url_original": "https://media.fedu.vn/videos/ZoAc6zX3Bz8",
         "report_url": "reports/IG_@100085400665469_3881847855300699_439K_views_·_402_reactions_POV_you_edit_an_en.html",
@@ -5639,8 +5639,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfOu9GUsLGS/",
       "gdrive_folder": "https://drive.google.com/open?id=1wCcGDOTkIBn1uzhnFDLRyIIac94zlwVg",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/ueF8yQZ1zFU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/ueF8yQZ1zFU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40banyantree.langco_DfOu9GUsLGS_Video_by_banyantree.langco/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40banyantree.langco_DfOu9GUsLGS_Video_by_banyantree.langco/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DfOu9GUsLGS.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DfOu9GUsLGS.mp4",
         "report_url": "reports/IG_@banyantree.langco_DfOu9GUsLGS_Video_by_banyantree.langco.html",
@@ -5716,8 +5716,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/chupchoetsaigon/",
       "gdrive_folder": "https://drive.google.com/open?id=1_XSJ4nKKD5NX98ZcYzGl-Ls8bpfpN1uh",
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40chupchoetsaigon_Df3iySegS3C_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40chupchoetsaigon_Df3iySegS3C_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@chupchoetsaigon_Df3iySegS3C_Carousel_Analysis.html",
@@ -5797,8 +5797,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/shotsbyzaid/",
       "gdrive_folder": "https://drive.google.com/open?id=1UqCjrT16IfnS5zYyd0iD5_WiXI0WSNFX",
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40shotsbyzaid_DgRnY6WkdGF_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40shotsbyzaid_DgRnY6WkdGF_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@shotsbyzaid_DgRnY6WkdGF_Carousel_Analysis.html",
@@ -5872,8 +5872,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dea8RxQMHVv/",
       "gdrive_folder": "https://drive.google.com/open?id=19_4lMLvyP1T84DQXqxGOnQnUROq_pRaq",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/gwLc5hRmb5Q/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/gwLc5hRmb5Q/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40olioandterra.pastalab_Dea8RxQMHVv_Video_by_olioandterra.pastalab/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40olioandterra.pastalab_Dea8RxQMHVv_Video_by_olioandterra.pastalab/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Dea8RxQMHVv.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Dea8RxQMHVv.mp4",
         "report_url": "reports/IG_@olioandterra.pastalab_Dea8RxQMHVv_Video_by_olioandterra.pastalab.html",
@@ -5945,8 +5945,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfZoMP3sPhw/",
       "gdrive_folder": "https://drive.google.com/open?id=1HDOEMkstE0u1R1FFLhXYfPFjlHfRuROE",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/HFguT0yNRGU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/HFguT0yNRGU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40meliaserenity.camranh_DfZoMP3sPhw_Video_by_meliaserenity.camranh/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40meliaserenity.camranh_DfZoMP3sPhw_Video_by_meliaserenity.camranh/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DfZoMP3sPhw.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DfZoMP3sPhw.mp4",
         "report_url": "reports/IG_@meliaserenity.camranh_DfZoMP3sPhw_Video_by_meliaserenity.camranh.html",
@@ -6022,8 +6022,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/sagaluu/",
       "gdrive_folder": "https://drive.google.com/open?id=1sqXkzokWuYSPD1PXKLr71fa0BMpyOQhB",
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40sagaluu_DgfJo5amBUk_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40sagaluu_DgfJo5amBUk_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@sagaluu_DgfJo5amBUk_Carousel_Analysis.html",
@@ -6095,8 +6095,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/by_gyujin/",
       "gdrive_folder": "https://drive.google.com/open?id=1RNLDhiyF9oUQFfiwGzhmlB_VJvBw7XE7",
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40by_gyujin_DgFbKuyk7Od_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40by_gyujin_DgFbKuyk7Od_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@by_gyujin_DgFbKuyk7Od_Carousel_Analysis.html",
@@ -6170,8 +6170,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DgfvRcZtL9F/",
       "gdrive_folder": "https://drive.google.com/open?id=12kDM7iCdY6ZDD-XTJ9xO6iJLQq2B_VbZ",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/O_RXgcTPY1k/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/O_RXgcTPY1k/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40joshdiazfilms_DgfvRcZtL9F_Feels_like_my_everyday_hoodie._Looks_like_I_h/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40joshdiazfilms_DgfvRcZtL9F_Feels_like_my_everyday_hoodie._Looks_like_I_h/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DgfvRcZtL9F.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DgfvRcZtL9F.mp4",
         "report_url": "reports/IG_@joshdiazfilms_DgfvRcZtL9F_Feels_like_my_everyday_hoodie._Looks_like_I_h.html",
@@ -6247,8 +6247,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DVQD2wZjBKX/",
       "gdrive_folder": "https://drive.google.com/open?id=1BHG4FgYBT1z0cAausYOr6J2jKukjJmVa",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/ah-sQcl36lk/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/ah-sQcl36lk/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40ion_orchard_DVQD2wZjBKX_Video_by_ion_orchard/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40ion_orchard_DVQD2wZjBKX_Video_by_ion_orchard/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DVQD2wZjBKX.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DVQD2wZjBKX.mp4",
         "report_url": "reports/IG_@ion_orchard_DVQD2wZjBKX_Video_by_ion_orchard.html",
@@ -6322,8 +6322,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dgf9TcOtRd9/",
       "gdrive_folder": "https://drive.google.com/open?id=1EfE9GTIyW1bGNcQBSZDk2IiAGY46AwDw",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/2R8RGHLW0AM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/2R8RGHLW0AM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40lifeofriza_Dgf9TcOtRd9_New_perspectives%2C_endless_possibilities._%E2%9C%A8/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40lifeofriza_Dgf9TcOtRd9_New_perspectives%2C_endless_possibilities._%E2%9C%A8/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Dgf9TcOtRd9.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Dgf9TcOtRd9.mp4",
         "report_url": "reports/IG_@lifeofriza_Dgf9TcOtRd9_New_perspectives,_endless_possibilities._✨.html",
@@ -6407,8 +6407,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/61585681904772/",
       "gdrive_folder": "https://drive.google.com/open?id=1RNEEhMpkeiiYdnQ3rZX4LmvaK7mP2sVy",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/gKdqeDWGNtg/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/gKdqeDWGNtg/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%4061585681904772_2231828057379144_Filmmakers_your_competitive_edge_isn%E2%80%99t_someth/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%4061585681904772_2231828057379144_Filmmakers_your_competitive_edge_isn%E2%80%99t_someth/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/2231828057379144.mp4",
         "video_url_original": "https://media.fedu.vn/videos/2231828057379144.mp4",
         "report_url": "reports/IG_@61585681904772_2231828057379144_Filmmakers_your_competitive_edge_isn’t_someth.html",
@@ -6480,8 +6480,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DgeLySfxHo8/",
       "gdrive_folder": "https://drive.google.com/open?id=1MVgdM38aX_c4rDMM1da9AKFVuovvSZYe",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/PYzs-m2w0F8/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/PYzs-m2w0F8/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40jade.got.curious_DgeLySfxHo8_Want_to_be_rookies_together%F0%9F%91%87Comment_%E2%80%9CQuest%E2%80%9D_t/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40jade.got.curious_DgeLySfxHo8_Want_to_be_rookies_together%F0%9F%91%87Comment_%E2%80%9CQuest%E2%80%9D_t/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DgeLySfxHo8.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DgeLySfxHo8.mp4",
         "report_url": "reports/IG_@jade.got.curious_DgeLySfxHo8_Want_to_be_rookies_together👇Comment_“Quest”_t.html",
@@ -6563,8 +6563,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DgFMrI9T5KO/",
       "gdrive_folder": "https://drive.google.com/open?id=1JFDYh7Hcv2RvWotPcFi5_LOMAyFhJ0eK",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Hf_KF6d48jc/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Hf_KF6d48jc/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40nana_icroom_DgFMrI9T5KO_a_calm_life_%F0%9F%8D%83%F0%9F%AB%96/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40nana_icroom_DgFMrI9T5KO_a_calm_life_%F0%9F%8D%83%F0%9F%AB%96/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Hf_KF6d48jc",
         "video_url_original": "https://media.fedu.vn/videos/Hf_KF6d48jc",
         "report_url": "reports/IG_@nana_icroom_DgFMrI9T5KO_a_calm_life_🍃🫖.html",
@@ -6644,8 +6644,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DgYkD21iUgl/",
       "gdrive_folder": "https://drive.google.com/open?id=1tbbBCSmeQgmTXI3gxRGunETm4noT3xle",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/eGyD13FpTPw/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/eGyD13FpTPw/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40filmwithred_DgYkD21iUgl_Moments_from_old_Istanbul%2C_a_small_town_calle/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40filmwithred_DgYkD21iUgl_Moments_from_old_Istanbul%2C_a_small_town_calle/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/eGyD13FpTPw",
         "video_url_original": "https://media.fedu.vn/videos/eGyD13FpTPw",
         "report_url": "reports/IG_@filmwithred_DgYkD21iUgl_Moments_from_old_Istanbul,_a_small_town_calle.html",
@@ -6729,8 +6729,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Df7H74vxXDf/",
       "gdrive_folder": "https://drive.google.com/open?id=1nUgrSK6X38CObcSNIMwepxv3WYZlVvbt",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/_7QOh1eO34g/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/_7QOh1eO34g/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40lulu.lawrance_Df7H74vxXDf_Stranger_transition_hack_unlocked_%F0%9F%8E%AC/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40lulu.lawrance_Df7H74vxXDf_Stranger_transition_hack_unlocked_%F0%9F%8E%AC/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/_7QOh1eO34g",
         "video_url_original": "https://media.fedu.vn/videos/_7QOh1eO34g",
         "report_url": "reports/IG_@lulu.lawrance_Df7H74vxXDf_Stranger_transition_hack_unlocked_🎬.html",
@@ -6812,8 +6812,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DgdPjSfzNRp/",
       "gdrive_folder": "https://drive.google.com/open?id=1E2Y0maqT2suHwjy8zLD0aVLtfYeBgnUy",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/MY2Mt3Pco_0/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/MY2Mt3Pco_0/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40lacapturevisuals_DgdPjSfzNRp_the_art_of_learning_something_new_%F0%9F%8C%B1_whether_y/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40lacapturevisuals_DgdPjSfzNRp_the_art_of_learning_something_new_%F0%9F%8C%B1_whether_y/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/MY2Mt3Pco_0",
         "video_url_original": "https://media.fedu.vn/videos/MY2Mt3Pco_0",
         "report_url": "reports/IG_@lacapturevisuals_DgdPjSfzNRp_the_art_of_learning_something_new_🌱_whether_y.html",
@@ -6893,8 +6893,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DgAzxSFuL-O/",
       "gdrive_folder": "https://drive.google.com/open?id=1wk9t-_6WVzF-ASr_P4b8A7jzOSKDEjuW",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/f6wrXClUOlM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/f6wrXClUOlM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40framebygeorge_DgAzxSFuL-O_Day_46_learning_cinematography/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40framebygeorge_DgAzxSFuL-O_Day_46_learning_cinematography/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/f6wrXClUOlM",
         "video_url_original": "https://media.fedu.vn/videos/f6wrXClUOlM",
         "report_url": "reports/IG_@framebygeorge_DgAzxSFuL-O_Day_46_learning_cinematography.html",
@@ -6968,8 +6968,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DgbaO5BuJso/",
       "gdrive_folder": "https://drive.google.com/open?id=1vBqjtzZK1s2XwkI0_JgTxUjoV2TSc3_S",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/3Y9MMedCjUQ/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/3Y9MMedCjUQ/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40briansmp4_DgbaO5BuJso_Lost_in_Hong_Kong_with_%40barbour_hongkong/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40briansmp4_DgbaO5BuJso_Lost_in_Hong_Kong_with_%40barbour_hongkong/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/3Y9MMedCjUQ",
         "video_url_original": "https://media.fedu.vn/videos/3Y9MMedCjUQ",
         "report_url": "reports/IG_@briansmp4_DgbaO5BuJso_Lost_in_Hong_Kong_with_@barbour_hongkong.html",
@@ -7047,8 +7047,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/by_gyujin/",
       "gdrive_folder": "https://drive.google.com/open?id=1jVIDWayYO1JHPyW7MaF0_sfZOVI_wt1I",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/E2HtIPIX_BE/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/E2HtIPIX_BE/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40by_gyujin_DgaExlJEx-l_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40by_gyujin_DgaExlJEx-l_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@by_gyujin_DgaExlJEx-l_Carousel_Analysis.html",
@@ -7136,8 +7136,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/j.frames/",
       "gdrive_folder": "https://drive.google.com/open?id=1B8y3HO4ZGH8sJhUXupEGk3DJshVvUv-k",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Z7TZp8TKNd8/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Z7TZp8TKNd8/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40j.frames_DgciDhgkYio_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40j.frames_DgciDhgkYio_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@j.frames_DgciDhgkYio_Carousel_Analysis.html",
@@ -7219,8 +7219,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DgdP1WvheHF/",
       "gdrive_folder": "https://drive.google.com/open?id=1xlsOTXWxsh3Rb9fDkWSsmVACOBXHvgnb",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/DxG0mdwxqw8/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/DxG0mdwxqw8/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40joshdiazfilms_DgdP1WvheHF_The_pacifier_buys_me_like_10_minutes%2C_but_hey/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40joshdiazfilms_DgdP1WvheHF_The_pacifier_buys_me_like_10_minutes%2C_but_hey/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DxG0mdwxqw8",
         "video_url_original": "https://media.fedu.vn/videos/DxG0mdwxqw8",
         "report_url": "reports/IG_@joshdiazfilms_DgdP1WvheHF_The_pacifier_buys_me_like_10_minutes,_but_hey.html",
@@ -7304,8 +7304,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DgbRSVIN1DV/",
       "gdrive_folder": "https://drive.google.com/open?id=1IPnyGUHWY48_KdSZ8b6k4gNZoTvOd0LO",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Wjqx4vBjvSM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Wjqx4vBjvSM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40wilbyyyy_DgbRSVIN1DV_Year_Five_%E2%9D%A4%EF%B8%8F/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40wilbyyyy_DgbRSVIN1DV_Year_Five_%E2%9D%A4%EF%B8%8F/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Wjqx4vBjvSM",
         "video_url_original": "https://media.fedu.vn/videos/Wjqx4vBjvSM",
         "report_url": "reports/IG_@wilbyyyy_DgbRSVIN1DV_Year_Five_❤️.html",
@@ -7389,8 +7389,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/gakuyen/",
       "gdrive_folder": "https://drive.google.com/open?id=1OPPqHVxtTOXSd99HGkb1qVPdqAbSRfsS",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/njIAynNdsfE/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/njIAynNdsfE/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40gakuyen_DgRuLkOE8C3_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40gakuyen_DgRuLkOE8C3_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@gakuyen_DgRuLkOE8C3_Carousel_Analysis.html",
@@ -7473,8 +7473,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DchBUgVMvrp/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/2LgV2NLSLg0/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/2LgV2NLSLg0/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40Turkish_Airlines_DchBUgVMvrp_Video_by_turkishairlines/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Turkish_Airlines_DchBUgVMvrp_Video_by_turkishairlines/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/2LgV2NLSLg0",
         "video_url_original": "https://media.fedu.vn/videos/2LgV2NLSLg0",
         "report_url": "reports/IG_@Turkish_Airlines_DchBUgVMvrp_Video_by_turkishairlines.html",
@@ -7556,8 +7556,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/jade.got.curious/",
       "gdrive_folder": "https://drive.google.com/open?id=1pB5lM0687MYdl73qGLdnAEkeov67gl2W",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Jwuk8znQ4to/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Jwuk8znQ4to/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40jade.got.curious_DgXrf_fEVd3_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40jade.got.curious_DgXrf_fEVd3_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@jade.got.curious_DgXrf_fEVd3_Carousel_Analysis.html",
@@ -7637,8 +7637,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DgZxi_fisNl/",
       "gdrive_folder": "https://drive.google.com/open?id=1DMIZcrJ_nNHvB2IGeGcWqY--IagG9VZ9",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/kJYPi-xq6wI/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/kJYPi-xq6wI/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40yegor.sky_DgZxi_fisNl_Boring_vs_Creative_shots/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40yegor.sky_DgZxi_fisNl_Boring_vs_Creative_shots/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/kJYPi-xq6wI",
         "video_url_original": "https://media.fedu.vn/videos/kJYPi-xq6wI",
         "report_url": "reports/IG_@yegor.sky_DgZxi_fisNl_Boring_vs_Creative_shots.html",
@@ -7720,8 +7720,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DgRL3pHSsn0/",
       "gdrive_folder": "https://drive.google.com/open?id=1Cz2EITkcDLoMgTfdHbn2C7BeG3_vdFaA",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/D7glC-Qpw-Y/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/D7glC-Qpw-Y/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40anywayiposted_DgRL3pHSsn0_%EC%A7%A7%EC%9D%80_%EB%8F%84%EC%BF%84_%EC%97%AC%ED%96%89_%EC%A4%91_%EA%B0%80%EC%9E%A5_%EC%A2%8B%EC%95%98%EB%8D%98_%EB%82%A0%EC%97%90_%EB%8B%B4%EC%9D%80_%EC%9E%A5%EB%A9%B4%EB%93%A4/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40anywayiposted_DgRL3pHSsn0_%EC%A7%A7%EC%9D%80_%EB%8F%84%EC%BF%84_%EC%97%AC%ED%96%89_%EC%A4%91_%EA%B0%80%EC%9E%A5_%EC%A2%8B%EC%95%98%EB%8D%98_%EB%82%A0%EC%97%90_%EB%8B%B4%EC%9D%80_%EC%9E%A5%EB%A9%B4%EB%93%A4/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/D7glC-Qpw-Y",
         "video_url_original": "https://media.fedu.vn/videos/D7glC-Qpw-Y",
         "report_url": "reports/IG_@anywayiposted_DgRL3pHSsn0_짧은_도쿄_여행_중_가장_좋았던_날에_담은_장면들.html",
@@ -7803,8 +7803,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DgSF-hzT-3L/",
       "gdrive_folder": "https://drive.google.com/open?id=1mJrW96qPkpCfcQKQ8YNxCHDvTu-Nm3rl",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/hUm9nrzgZfA/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/hUm9nrzgZfA/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40hana.konichiwa_DgSF-hzT-3L_A_little_taste_of_the_Mediterranean_at_our_ta/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40hana.konichiwa_DgSF-hzT-3L_A_little_taste_of_the_Mediterranean_at_our_ta/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/hUm9nrzgZfA",
         "video_url_original": "https://media.fedu.vn/videos/hUm9nrzgZfA",
         "report_url": "reports/IG_@hana.konichiwa_DgSF-hzT-3L_A_little_taste_of_the_Mediterranean_at_our_ta.html",
@@ -7892,8 +7892,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/wegofilm/",
       "gdrive_folder": "https://drive.google.com/open?id=1sgLGDGR8OKjUaHYG3M1d_W9Mq-ymCOs0",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/xwpOlBtUuq4/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/xwpOlBtUuq4/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40wegofilm_Dfs4HDSGVbV_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40wegofilm_Dfs4HDSGVbV_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@wegofilm_Dfs4HDSGVbV_Carousel_Analysis.html",
@@ -7977,8 +7977,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DgJ-BFEz4DC/",
       "gdrive_folder": "https://drive.google.com/open?id=15fTogcb58YCDaILsiZc5_P5W_6oR0mIl",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/yLbg8SneN3o/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/yLbg8SneN3o/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40jackwebstter_DgJ-BFEz4DC_Copy_these_for_your_next_run_%F0%9F%A4%9D/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40jackwebstter_DgJ-BFEz4DC_Copy_these_for_your_next_run_%F0%9F%A4%9D/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/yLbg8SneN3o",
         "video_url_original": "https://media.fedu.vn/videos/yLbg8SneN3o",
         "report_url": "reports/IG_@jackwebstter_DgJ-BFEz4DC_Copy_these_for_your_next_run_🤝.html",
@@ -8060,8 +8060,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/tootripsy/",
       "gdrive_folder": "https://drive.google.com/open?id=1V0fS-ZqAg7PuvKRdqatgi_R9moIIWaud",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/acp1GL7-6O0/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/acp1GL7-6O0/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40tootripsy_DfxORqLGpZs_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40tootripsy_DfxORqLGpZs_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@tootripsy_DfxORqLGpZs_Carousel_Analysis.html",
@@ -8145,8 +8145,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/filmwithred/",
       "gdrive_folder": "https://drive.google.com/open?id=1HHl7qmMO_f8MNS6Usrnu7LZNyuMQpyNW",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/d4W-4j4cRJY/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/d4W-4j4cRJY/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40filmwithred_DgV5AzlF-xr_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40filmwithred_DgV5AzlF-xr_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@filmwithred_DgV5AzlF-xr_Carousel_Analysis.html",
@@ -8228,8 +8228,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DgCQ9fuRRJs/",
       "gdrive_folder": "https://drive.google.com/open?id=1DVNRPHzrKM9Z7S8Z06lZliZFlwVsQL0G",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/bsW-Is902LI/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/bsW-Is902LI/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40atipatk_DgCQ9fuRRJs_%E0%B8%A1%E0%B8%B5%E0%B9%82%E0%B8%AD%E0%B8%81%E0%B8%B2%E0%B8%AA%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%A1%E0%B8%B2%E0%B8%97%E0%B8%B3%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88_%E0%B9%80%E0%B8%A5%E0%B8%A2%E0%B8%A1%E0%B8%B5%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2%E0%B8%AA%E0%B8%B1%E0%B9%89%E0%B8%99%E0%B9%86/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40atipatk_DgCQ9fuRRJs_%E0%B8%A1%E0%B8%B5%E0%B9%82%E0%B8%AD%E0%B8%81%E0%B8%B2%E0%B8%AA%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%A1%E0%B8%B2%E0%B8%97%E0%B8%B3%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88_%E0%B9%80%E0%B8%A5%E0%B8%A2%E0%B8%A1%E0%B8%B5%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2%E0%B8%AA%E0%B8%B1%E0%B9%89%E0%B8%99%E0%B9%86/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/bsW-Is902LI",
         "video_url_original": "https://media.fedu.vn/videos/bsW-Is902LI",
         "report_url": "reports/IG_@atipatk_DgCQ9fuRRJs_มีโอกาสได้มาทำงานที่เชียงใหม่_เลยมีเวลาสั้นๆ.html",
@@ -8313,8 +8313,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/nana_icroom/",
       "gdrive_folder": "https://drive.google.com/open?id=1fn7IQljgJCgVAxzuhPQq9SkXDaYNPcRY",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/s-g8AALInZY/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/s-g8AALInZY/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40nana_icroom_DgXLlxUzrm_%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%81%8C%E3%80%81%E3%81%BE%E3%81%99%E3%81%BE%E3%81%99%E8%BA%AB%E8%BF%91%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E6%9C%80%E8%BF%91%E3%81%AE%E6%9A%AE%E3%82%89%E3%81%97%E2%98%95%EF%B8%8F/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40nana_icroom_DgXLlxUzrm_%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%81%8C%E3%80%81%E3%81%BE%E3%81%99%E3%81%BE%E3%81%99%E8%BA%AB%E8%BF%91%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E6%9C%80%E8%BF%91%E3%81%AE%E6%9A%AE%E3%82%89%E3%81%97%E2%98%95%EF%B8%8F/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/s-g8AALInZY",
         "video_url_original": "https://media.fedu.vn/videos/s-g8AALInZY",
         "report_url": "reports/IG_@nana_icroom_DgXLlxUzrm_コーヒーが、ますます身近になった最近の暮らし☕️.html",
@@ -8396,8 +8396,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DgXQJ-9x3HF/",
       "gdrive_folder": "https://drive.google.com/open?id=1ARUdRHmQoKNMKFlebF4BOzt3rQWaWvdl",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/sXJrJivTqd0/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/sXJrJivTqd0/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40juliocesarliraa_DgXQJ-9x3HF_mais_uma_vez_romantizando_minha_vida_filmando/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40juliocesarliraa_DgXQJ-9x3HF_mais_uma_vez_romantizando_minha_vida_filmando/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/sXJrJivTqd0",
         "video_url_original": "https://media.fedu.vn/videos/sXJrJivTqd0",
         "report_url": "reports/IG_@juliocesarliraa_DgXQJ-9x3HF_mais_uma_vez_romantizando_minha_vida_filmando.html",
@@ -8479,8 +8479,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/tootripsy/",
       "gdrive_folder": "https://drive.google.com/open?id=1vZhMfMxg2b8_DuBe8JY8A3SL5Cky7hVd",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/ZTBkPz4OP-Q/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/ZTBkPz4OP-Q/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40tootripsy_Df3MlBWIGGu_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@tootripsy_Df3MlBWIGGu_Carousel_Analysis.html",
@@ -8564,8 +8564,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DgFeeh6TazA/",
       "gdrive_folder": "https://drive.google.com/open?id=1ykqzP5z-HIKy1OYojBqrDH72xw-Bso4A",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/jYXNIzAMw5c/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/jYXNIzAMw5c/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40hngrm_2_DgFeeh6TazA_%E4%BD%95%E6%B0%97%E3%81%AA%E3%81%84%E6%97%A5%E5%B8%B8%E3%80%81%E6%84%9B%E3%81%8A%E3%81%97%E3%81%84%E7%94%9F%E6%B4%BB%E3%80%82/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40hngrm_2_DgFeeh6TazA_%E4%BD%95%E6%B0%97%E3%81%AA%E3%81%84%E6%97%A5%E5%B8%B8%E3%80%81%E6%84%9B%E3%81%8A%E3%81%97%E3%81%84%E7%94%9F%E6%B4%BB%E3%80%82/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/jYXNIzAMw5c",
         "video_url_original": "https://media.fedu.vn/videos/jYXNIzAMw5c",
         "report_url": "reports/IG_@hngrm_2_DgFeeh6TazA_何気ない日常、愛おしい生活。.html",
@@ -8645,8 +8645,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/kortafilms/",
       "gdrive_folder": "https://drive.google.com/open?id=1XF8j8sItMjLZlvKbZSWWV5E37aj4P6Rh",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/nfEW3Bfy--g/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/nfEW3Bfy--g/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40kortafilms_DgH2yG_E_5N_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40kortafilms_DgH2yG_E_5N_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@kortafilms_DgH2yG_E_5N_Carousel_Analysis.html",
@@ -8726,8 +8726,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DgToTLnABiB/",
       "gdrive_folder": "https://drive.google.com/open?id=1PnlErHKfOPlEV6pyGaZZtum5UGQTvYWi",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Fpe4S39xHvg/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Fpe4S39xHvg/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40briansmp4_DgToTLnABiB_Waiting_in_Hong_Kong_%F0%9F%87%AD%F0%9F%87%B0%E2%9D%A4%EF%B8%8F/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40briansmp4_DgToTLnABiB_Waiting_in_Hong_Kong_%F0%9F%87%AD%F0%9F%87%B0%E2%9D%A4%EF%B8%8F/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Fpe4S39xHvg",
         "video_url_original": "https://media.fedu.vn/videos/Fpe4S39xHvg",
         "report_url": "reports/IG_@briansmp4_DgToTLnABiB_Waiting_in_Hong_Kong_🇭🇰❤️.html",
@@ -8811,8 +8811,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DgPk41ypi3r/",
       "gdrive_folder": "https://drive.google.com/open?id=1mJY7b8oHmjasOlZceFAnZOeOovI1jfdy",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/oJnULM3xeKE/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/oJnULM3xeKE/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40tokyodiary365_DgPk41ypi3r_Nothing_special._Just_an_ordinary_afternoon/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40tokyodiary365_DgPk41ypi3r_Nothing_special._Just_an_ordinary_afternoon/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/oJnULM3xeKE",
         "video_url_original": "https://media.fedu.vn/videos/oJnULM3xeKE",
         "report_url": "reports/IG_@tokyodiary365_DgPk41ypi3r_Nothing_special._Just_an_ordinary_afternoon.html",
@@ -8894,8 +8894,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DgQNIESioy6/",
       "gdrive_folder": "https://drive.google.com/open?id=1-kFQ8_0WHve1BTcHQ_oTRQpGB6uBweVM",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/oQGDp775XDw/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/oQGDp775XDw/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40bzhvng_DgQNIESioy6_A_weekend_away_%40fstoronto_Slow_mornings%2C_good/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40bzhvng_DgQNIESioy6_A_weekend_away_%40fstoronto_Slow_mornings%2C_good/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/oQGDp775XDw",
         "video_url_original": "https://media.fedu.vn/videos/oQGDp775XDw",
         "report_url": "reports/IG_@bzhvng_DgQNIESioy6_A_weekend_away_@fstoronto_Slow_mornings,_good.html",
@@ -8979,8 +8979,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/irynas_family_vlog/",
       "gdrive_folder": "https://drive.google.com/open?id=1tptdESLzun8eSFyXOokQFGx9_k9ZuRQn",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/IaBRjV6RzuI/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/IaBRjV6RzuI/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40irynas_family_vlog_DekvodaiVH_My_new_video_is_coming_out_this_Saturday_at_8/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40irynas_family_vlog_DekvodaiVH_My_new_video_is_coming_out_this_Saturday_at_8/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/IaBRjV6RzuI",
         "video_url_original": "https://media.fedu.vn/videos/IaBRjV6RzuI",
         "report_url": "reports/IG_@irynas_family_vlog_DekvodaiVH_My_new_video_is_coming_out_this_Saturday_at_8.html",
@@ -9062,8 +9062,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Df9DjbQJDBC/",
       "gdrive_folder": "https://drive.google.com/open?id=1AB0oPL3BbD_GLNA8zLx4hGMauCH8X9wr",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/jSwmbzRnDZs/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/jSwmbzRnDZs/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40luismangubat_Df9DjbQJDBC_Episode_1_of_my_new_series_how_to_become_a_be/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40luismangubat_Df9DjbQJDBC_Episode_1_of_my_new_series_how_to_become_a_be/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/jSwmbzRnDZs",
         "video_url_original": "https://media.fedu.vn/videos/jSwmbzRnDZs",
         "report_url": "reports/IG_@luismangubat_Df9DjbQJDBC_Episode_1_of_my_new_series_how_to_become_a_be.html",
@@ -9147,8 +9147,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfoUV-GMBlg/",
       "gdrive_folder": "https://drive.google.com/open?id=1qS01jUMAa_cs3AEDoItQKJ7Sjpu_GLI3",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/rWvZxlvgQ8Q/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/rWvZxlvgQ8Q/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40uyen.garden_DfoUV-GMBlg_Video_by_uyen.garden/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40uyen.garden_DfoUV-GMBlg_Video_by_uyen.garden/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/rWvZxlvgQ8Q",
         "video_url_original": "https://media.fedu.vn/videos/rWvZxlvgQ8Q",
         "report_url": "reports/IG_@uyen.garden_DfoUV-GMBlg_Video_by_uyen.garden.html",
@@ -9229,8 +9229,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DgQQaEOgdFw/",
       "gdrive_folder": "https://drive.google.com/open?id=15A5LENn3f074Y_6_pIbASK5gPUdDBkVL",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/9g8JhO3DdsI/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/9g8JhO3DdsI/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40kayo_DgQQaEOgdFw_You_can_still_get_up_to_75%25_for_black_friday/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40kayo_DgQQaEOgdFw_You_can_still_get_up_to_75%25_for_black_friday/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/9g8JhO3DdsI",
         "video_url_original": "https://media.fedu.vn/videos/9g8JhO3DdsI",
         "report_url": "reports/IG_@kayo_DgQQaEOgdFw_You_can_still_get_up_to_75%_for_black_friday.html",
@@ -9313,8 +9313,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/100004411368773/",
       "gdrive_folder": "https://drive.google.com/open?id=1hcFIAwJvZzJsVWjbWWCGdTbCuBhO7UTC",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/ad45Gga33eM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/ad45Gga33eM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40100004411368773_2152154579020934_9.6K_views_%C2%B7_71_reactions_M%E1%BB%99t_trong_nh%C6%B0ng_d%E1%BA%A1n/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40100004411368773_2152154579020934_9.6K_views_%C2%B7_71_reactions_M%E1%BB%99t_trong_nh%C6%B0ng_d%E1%BA%A1n/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/ad45Gga33eM",
         "video_url_original": "https://media.fedu.vn/videos/ad45Gga33eM",
         "report_url": "reports/IG_@100004411368773_2152154579020934_9.6K_views_·_71_reactions_Một_trong_nhưng_dạn.html",
@@ -9401,8 +9401,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfEvZa6uibR/",
       "gdrive_folder": "https://drive.google.com/open?id=1i4UWe81_fdUU3QcIq7DiMClZ6R0DLF2f",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/6GrqbNGZtIk/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/6GrqbNGZtIk/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40qfroost_DfEvZa6uibR_indeed%2C_a_scary_outfit_%F0%9F%8E%83%F0%9F%91%BB/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40qfroost_DfEvZa6uibR_indeed%2C_a_scary_outfit_%F0%9F%8E%83%F0%9F%91%BB/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/6GrqbNGZtIk",
         "video_url_original": "https://media.fedu.vn/videos/6GrqbNGZtIk",
         "report_url": "reports/IG_@qfroost_DfEvZa6uibR_indeed,_a_scary_outfit_🎃👻.html",
@@ -9486,8 +9486,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DgBNN7-tZiM/",
       "gdrive_folder": "https://drive.google.com/open?id=1v-2Sc-zVRMsrzeE5ayR8OLlhi49A_I1v",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/gSPWMSx81YA/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/gSPWMSx81YA/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40okuboukeje_DgBNN7-tZiM_How_to_film_yourself_alone_pt2/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40okuboukeje_DgBNN7-tZiM_How_to_film_yourself_alone_pt2/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/gSPWMSx81YA",
         "video_url_original": "https://media.fedu.vn/videos/gSPWMSx81YA",
         "report_url": "reports/IG_@okuboukeje_DgBNN7-tZiM_How_to_film_yourself_alone_pt2.html",
@@ -9575,8 +9575,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DgPaLEhNuIE/",
       "gdrive_folder": "https://drive.google.com/open?id=1d8a3CzSMRuHt5goP64_rrNzB63N7Qdjk",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/whJOcdL46yw/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/whJOcdL46yw/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40qfroost_DgPaLEhNuIE_Seoul%2C_South_Korea_with_the_Galaxy_S26_Ultra/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40qfroost_DgPaLEhNuIE_Seoul%2C_South_Korea_with_the_Galaxy_S26_Ultra/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/whJOcdL46yw",
         "video_url_original": "https://media.fedu.vn/videos/whJOcdL46yw",
         "report_url": "reports/IG_@qfroost_DgPaLEhNuIE_Seoul,_South_Korea_with_the_Galaxy_S26_Ultra.html",
@@ -9656,8 +9656,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/simeonkraeft/",
       "gdrive_folder": "https://drive.google.com/open?id=1PF4I9UGcaLJdnBQEXOFgM3Oj5JVcKJG6",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/M9h3u7jPO5o/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/M9h3u7jPO5o/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40simeonkraeft_DgA8UTpgjJ0_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40simeonkraeft_DgA8UTpgjJ0_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@simeonkraeft_DgA8UTpgjJ0_Carousel_Analysis.html",
@@ -9737,8 +9737,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DgHoOfvxkgp/",
       "gdrive_folder": "https://drive.google.com/open?id=1GXC47iSPoAigikHmqZNfIKxDXOauGUgx",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/xSQJBVj38Qw/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/xSQJBVj38Qw/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40yula_andrieieva_DgHoOfvxkgp_day_29_of_learning_cinematography%E2%80%A6/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40yula_andrieieva_DgHoOfvxkgp_day_29_of_learning_cinematography%E2%80%A6/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/xSQJBVj38Qw",
         "video_url_original": "https://media.fedu.vn/videos/xSQJBVj38Qw",
         "report_url": "reports/IG_@yula_andrieieva_DgHoOfvxkgp_day_29_of_learning_cinematography….html",
@@ -9822,8 +9822,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Df6BDmwhz57/",
       "gdrive_folder": "https://drive.google.com/open?id=13KsVlqmga_C2bGpHKDma0wY2sFo-Fzxf",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/qmY8DswhoYE/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/qmY8DswhoYE/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40joshdiazfilms_Df6BDmwhz57_Nothing_like_a_calm_day%E2%80%94walking_the_dog%2C_wash/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40joshdiazfilms_Df6BDmwhz57_Nothing_like_a_calm_day%E2%80%94walking_the_dog%2C_wash/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/qmY8DswhoYE",
         "video_url_original": "https://media.fedu.vn/videos/qmY8DswhoYE",
         "report_url": "reports/IG_@joshdiazfilms_Df6BDmwhz57_Nothing_like_a_calm_day—walking_the_dog,_wash.html",
@@ -9907,8 +9907,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Df2Ae0hgqOP/",
       "gdrive_folder": "https://drive.google.com/open?id=1QQOQ4r1a9FNYI8M4iPGqcbYLqiQPRkqO",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/xkQ1JJ6j6R8/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/xkQ1JJ6j6R8/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40jessbrrd_Df2Ae0hgqOP_My_favorite_feeling_is_being_home/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40jessbrrd_Df2Ae0hgqOP_My_favorite_feeling_is_being_home/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/xkQ1JJ6j6R8",
         "video_url_original": "https://media.fedu.vn/videos/xkQ1JJ6j6R8",
         "report_url": "reports/IG_@jessbrrd_Df2Ae0hgqOP_My_favorite_feeling_is_being_home.html",
@@ -9990,8 +9990,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfzqB0cRr6v/",
       "gdrive_folder": "https://drive.google.com/open?id=1T-j5RY1h-_Eu4CBQEg3ZUN12vFGi_SXp",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/rGLvGkMHfdw/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/rGLvGkMHfdw/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40canyonahika_DfzqB0cRr6v_183_A_self-reminder/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40canyonahika_DfzqB0cRr6v_183_A_self-reminder/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/rGLvGkMHfdw",
         "video_url_original": "https://media.fedu.vn/videos/rGLvGkMHfdw",
         "report_url": "reports/IG_@canyonahika_DfzqB0cRr6v_183_A_self-reminder.html",
@@ -10073,8 +10073,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfzbNNoSywy/",
       "gdrive_folder": "https://drive.google.com/open?id=1pZbBAjvIp4Ibjru_cL5VbjuQxYpucv4V",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/RJCkT_CeuUY/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/RJCkT_CeuUY/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40slaohuairen_DfzbNNoSywy_%E5%B0%8F%E5%9F%8E%E5%A4%8F%E5%A4%A9/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40slaohuairen_DfzbNNoSywy_%E5%B0%8F%E5%9F%8E%E5%A4%8F%E5%A4%A9/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/RJCkT_CeuUY",
         "video_url_original": "https://media.fedu.vn/videos/RJCkT_CeuUY",
         "report_url": "reports/IG_@slaohuairen_DfzbNNoSywy_小城夏天.html",
@@ -10154,8 +10154,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Df7QOGHoLpa/",
       "gdrive_folder": "https://drive.google.com/open?id=1K7udtY8zICCj_H3Zm22op5lVfwSGMZKC",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/38wNI_fBSJU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/38wNI_fBSJU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40iman.lizi_Df7QOGHoLpa_the_little_comforts_I_never_get_tired_of_%E2%98%95%EF%B8%8F/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40iman.lizi_Df7QOGHoLpa_the_little_comforts_I_never_get_tired_of_%E2%98%95%EF%B8%8F/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/38wNI_fBSJU",
         "video_url_original": "https://media.fedu.vn/videos/38wNI_fBSJU",
         "report_url": "reports/IG_@iman.lizi_Df7QOGHoLpa_the_little_comforts_I_never_get_tired_of_☕️.html",
@@ -10237,8 +10237,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfFfg0HoP84/",
       "gdrive_folder": "https://drive.google.com/open?id=1pvoFtunc4Pc0djdmXXhj1X2A9oDcilgc",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/dAgbJxDihEw/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/dAgbJxDihEw/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40madie_DfFfg0HoP84_One_resolution_finally_coming_true._See_you_t/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40madie_DfFfg0HoP84_One_resolution_finally_coming_true._See_you_t/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/dAgbJxDihEw",
         "video_url_original": "https://media.fedu.vn/videos/dAgbJxDihEw",
         "report_url": "reports/IG_@madie_DfFfg0HoP84_One_resolution_finally_coming_true._See_you_t.html",
@@ -10320,8 +10320,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Df7TPy9As69/",
       "gdrive_folder": "https://drive.google.com/open?id=1esRdi048RuHpZaWk-7JAJ-kwbjbx8Wg3",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/lmqt0tjfroM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/lmqt0tjfroM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40goneovietnam_Df7TPy9As69_Video_by_goneovietnam/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40goneovietnam_Df7TPy9As69_Video_by_goneovietnam/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/lmqt0tjfroM",
         "video_url_original": "https://media.fedu.vn/videos/lmqt0tjfroM",
         "report_url": "reports/IG_@goneovietnam_Df7TPy9As69_Video_by_goneovietnam.html",
@@ -10405,8 +10405,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Deq3H1Xs6ZI/",
       "gdrive_folder": "https://drive.google.com/open?id=1cPHxv6-aB3Zemb-QgNs6vU5gp4bMijjp",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Ke-guluL8lk/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Ke-guluL8lk/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40pholua.official_Deq3H1Xs6ZI_Video_by_pholua.official/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40pholua.official_Deq3H1Xs6ZI_Video_by_pholua.official/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Ke-guluL8lk",
         "video_url_original": "https://media.fedu.vn/videos/Ke-guluL8lk",
         "report_url": "reports/IG_@pholua.official_Deq3H1Xs6ZI_Video_by_pholua.official.html",
@@ -10490,8 +10490,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/De9jhfISMZ2/",
       "gdrive_folder": "https://drive.google.com/open?id=15sc2vniKGSiTtkWqBXHQ4ueANSDhYzJi",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/yF-7NmYLAzo/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/yF-7NmYLAzo/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40isovlogs_De9jhfISMZ2_stills_of_kamakura/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40isovlogs_De9jhfISMZ2_stills_of_kamakura/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/yF-7NmYLAzo",
         "video_url_original": "https://media.fedu.vn/videos/yF-7NmYLAzo",
         "report_url": "reports/IG_@isovlogs_De9jhfISMZ2_stills_of_kamakura.html",
@@ -10573,8 +10573,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfcU3wuxqA3/",
       "gdrive_folder": "https://drive.google.com/open?id=1RNJefdgA4TlPi0iFTqUdB_eTcIYBuJB5",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/f5G4tfCsGug/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/f5G4tfCsGug/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40adzijabruna_DfcU3wuxqA3_if_you_wait_a_few_seconds_you_will_see_me_sne/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40adzijabruna_DfcU3wuxqA3_if_you_wait_a_few_seconds_you_will_see_me_sne/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/f5G4tfCsGug",
         "video_url_original": "https://media.fedu.vn/videos/f5G4tfCsGug",
         "report_url": "reports/IG_@adzijabruna_DfcU3wuxqA3_if_you_wait_a_few_seconds_you_will_see_me_sne.html",
@@ -10658,8 +10658,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcuYF9mS_4L/",
       "gdrive_folder": "https://drive.google.com/open?id=1mixHOzZ3sIzsI236QmmZBZWQNduvlj43",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/cEfIY_690i0/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/cEfIY_690i0/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40itsannalay_DcuYF9mS_4L_I%E2%80%99ve_been_struggling_with_this_feeling_that_I/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40itsannalay_DcuYF9mS_4L_I%E2%80%99ve_been_struggling_with_this_feeling_that_I/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/cEfIY_690i0",
         "video_url_original": "https://media.fedu.vn/videos/cEfIY_690i0",
         "report_url": "reports/IG_@itsannalay_DcuYF9mS_4L_I’ve_been_struggling_with_this_feeling_that_I.html",
@@ -10743,8 +10743,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/De6ydltAJym/",
       "gdrive_folder": "https://drive.google.com/open?id=1N-dkYMUJQQlXcFC9nUBQjSTfiS18VKDr",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/FFS1MGlLi2w/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/FFS1MGlLi2w/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40iamlinaangelina_De6ydltAJym_sunday_cooking_club%2C_on_today%E2%80%99s_menu_homemade/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40iamlinaangelina_De6ydltAJym_sunday_cooking_club%2C_on_today%E2%80%99s_menu_homemade/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/FFS1MGlLi2w",
         "video_url_original": "https://media.fedu.vn/videos/FFS1MGlLi2w",
         "report_url": "reports/IG_@iamlinaangelina_De6ydltAJym_sunday_cooking_club,_on_today’s_menu_homemade.html",
@@ -10826,8 +10826,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/doddsfilms/",
       "gdrive_folder": "https://drive.google.com/open?id=1n8XzOLkig0mNpYxf-HuS7IiTfn1kYJYZ",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/-snLywdLaEQ/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/-snLywdLaEQ/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40doddsfilms_Df3d1Exlt_V_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40doddsfilms_Df3d1Exlt_V_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@doddsfilms_Df3d1Exlt_V_Carousel_Analysis.html",
@@ -10911,8 +10911,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/ioana_iftode/",
       "gdrive_folder": "https://drive.google.com/open?id=15UFOvs13WuTkhgLMfTpvhD4Oas1X1rIJ",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/-s-VO__BKE4/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/-s-VO__BKE4/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40ioana_iftode_DfRmZK3DBGf_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40ioana_iftode_DfRmZK3DBGf_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@ioana_iftode_DfRmZK3DBGf_Carousel_Analysis.html",
@@ -10996,8 +10996,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/jxframes/",
       "gdrive_folder": "https://drive.google.com/open?id=1sSpfBwKnJ97bP8lNoswQL3-cg2HXMlaY",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/wz6VYVsnvic/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/wz6VYVsnvic/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40jxframes_Df7Y2mOlh3F_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40jxframes_Df7Y2mOlh3F_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@jxframes_Df7Y2mOlh3F_Carousel_Analysis.html",
@@ -11077,8 +11077,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfAbG-rkch0/",
       "gdrive_folder": "https://drive.google.com/open?id=11vu3OpH9_OhpFSQw7pG30sKqsN_mjXTA",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/swec_CEijzE/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/swec_CEijzE/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40maxgoldberg_DfAbG-rkch0_maxgoldbergSKYLAR_-_Fated_Flame%40skylarvp_of_c/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40maxgoldberg_DfAbG-rkch0_maxgoldbergSKYLAR_-_Fated_Flame%40skylarvp_of_c/shot_02_mid.webp",
         "video_url": "https://media.fedu.vn/videos/swec_CEijzE",
         "video_url_original": "https://media.fedu.vn/videos/swec_CEijzE",
         "report_url": "reports/IG_@maxgoldberg_DfAbG-rkch0_maxgoldbergSKYLAR_-_Fated_Flame@skylarvp_of_c.html",
@@ -11160,8 +11160,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/gakuyen/",
       "gdrive_folder": "https://drive.google.com/open?id=110am07MLlJz5cPG2FA6qGwIY4lT7nKdL",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/viCnwTG6auk/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/viCnwTG6auk/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40gakuyen_DfgvESoEwlh_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40gakuyen_DfgvESoEwlh_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@gakuyen_DfgvESoEwlh_Carousel_Analysis.html",
@@ -11241,8 +11241,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DffO5hGRnAd/",
       "gdrive_folder": "https://drive.google.com/open?id=1mukqIPdyq9ci5MvI2IZ_obh7lGYYKeib",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/-n7C3ufyTHE/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/-n7C3ufyTHE/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40kienobifilms_DffO5hGRnAd_Turn_on_your_camera_grid._Put_your_eyes_on_th/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40kienobifilms_DffO5hGRnAd_Turn_on_your_camera_grid._Put_your_eyes_on_th/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/-n7C3ufyTHE",
         "video_url_original": "https://media.fedu.vn/videos/-n7C3ufyTHE",
         "report_url": "reports/IG_@kienobifilms_DffO5hGRnAd_Turn_on_your_camera_grid._Put_your_eyes_on_th.html",
@@ -11322,8 +11322,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfZxS1lR71v/",
       "gdrive_folder": "https://drive.google.com/open?id=19161dg0VIqqO8YklluRTEVQrhc6RIOfV",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/WOSbB0L1qxY/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/WOSbB0L1qxY/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40prabhhaattt_DfZxS1lR71v_This_Dhanteras%2C_taking_a_small_step_towards_s/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40prabhhaattt_DfZxS1lR71v_This_Dhanteras%2C_taking_a_small_step_towards_s/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/WOSbB0L1qxY",
         "video_url_original": "https://media.fedu.vn/videos/WOSbB0L1qxY",
         "report_url": "reports/IG_@prabhhaattt_DfZxS1lR71v_This_Dhanteras,_taking_a_small_step_towards_s.html",
@@ -11403,8 +11403,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/parallax_collective/",
       "gdrive_folder": "https://drive.google.com/open?id=1oVpaN71D35j4TGVersX8qDZt7JGSM34O",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/QU1bElJZUDc/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/QU1bElJZUDc/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40parallax_collective_DfoM-jckn-H_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40parallax_collective_DfoM-jckn-H_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@parallax_collective_DfoM-jckn-H_Carousel_Analysis.html",
@@ -11484,8 +11484,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/maydaymedia_au/",
       "gdrive_folder": "https://drive.google.com/open?id=1o316HDZL_jUK1iMLxgLs0DzgkUiiYkvu",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/K4KoLwkS70Q/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/K4KoLwkS70Q/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40maydaymedia_au_Df9JpCGpYxJ_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40maydaymedia_au_Df9JpCGpYxJ_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@maydaymedia_au_Df9JpCGpYxJ_Carousel_Analysis.html",
@@ -11569,8 +11569,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfmF7R1qLEO/",
       "gdrive_folder": "https://drive.google.com/open?id=1AkHQuc_xvbRWWt4oWZ0YrqUxMXue9QvI",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/qqUoynj06Os/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/qqUoynj06Os/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40arturbr_DfmF7R1qLEO_If_I_have_time_between_shoots_in_Barcelona%2C_I/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40arturbr_DfmF7R1qLEO_If_I_have_time_between_shoots_in_Barcelona%2C_I/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/qqUoynj06Os",
         "video_url_original": "https://media.fedu.vn/videos/qqUoynj06Os",
         "report_url": "reports/IG_@arturbr_DfmF7R1qLEO_If_I_have_time_between_shoots_in_Barcelona,_I.html",
@@ -11652,8 +11652,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfkDMLeS3OX/",
       "gdrive_folder": "https://drive.google.com/open?id=1LVd03M_01MnzWV8x08JA49VsskOlvryu",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/M5-YnSBWQUs/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/M5-YnSBWQUs/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40jazziesillona_DfkDMLeS3OX_here%E2%80%99s_a_guide_to_help_you_film_and_edit_with/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40jazziesillona_DfkDMLeS3OX_here%E2%80%99s_a_guide_to_help_you_film_and_edit_with/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/M5-YnSBWQUs",
         "video_url_original": "https://media.fedu.vn/videos/M5-YnSBWQUs",
         "report_url": "reports/IG_@jazziesillona_DfkDMLeS3OX_here’s_a_guide_to_help_you_film_and_edit_with.html",
@@ -11737,8 +11737,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfdQmweJaZd/",
       "gdrive_folder": "https://drive.google.com/open?id=1FyJoKGjh64c9D1vGN2cYxXElOxTIKzPq",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/qVoU5Nq2K3w/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/qVoU5Nq2K3w/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40tokyodiary365_DfdQmweJaZd_The_beauty_of_an_ordinary_day_in_Tokyo.%E2%81%A1/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40tokyodiary365_DfdQmweJaZd_The_beauty_of_an_ordinary_day_in_Tokyo.%E2%81%A1/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/qVoU5Nq2K3w",
         "video_url_original": "https://media.fedu.vn/videos/qVoU5Nq2K3w",
         "report_url": "reports/IG_@tokyodiary365_DfdQmweJaZd_The_beauty_of_an_ordinary_day_in_Tokyo.⁡.html",
@@ -11820,8 +11820,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DYO_vzzDNoW/",
       "gdrive_folder": "https://drive.google.com/open?id=1mIf5Pm1B-DBefB0TTmUkGHxV24N_vjL9",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/CD_m91u1_D8/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/CD_m91u1_D8/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40caffeinerush.cr_DYO_vzzDNoW_Video_by_caffeinerush.cr/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40caffeinerush.cr_DYO_vzzDNoW_Video_by_caffeinerush.cr/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/CD_m91u1_D8",
         "video_url_original": "https://media.fedu.vn/videos/CD_m91u1_D8",
         "report_url": "reports/IG_@caffeinerush.cr_DYO_vzzDNoW_Video_by_caffeinerush.cr.html",
@@ -11905,8 +11905,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfgXy19gGEP/",
       "gdrive_folder": "https://drive.google.com/open?id=18fw7DU76ZCnwM721to5xthNa2ayIxvMo",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/x707GNHazNY/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/x707GNHazNY/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40sheratonhanoi_DfgXy19gGEP_Video_by_sheratonhanoi/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40sheratonhanoi_DfgXy19gGEP_Video_by_sheratonhanoi/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/x707GNHazNY",
         "video_url_original": "https://media.fedu.vn/videos/x707GNHazNY",
         "report_url": "reports/IG_@sheratonhanoi_DfgXy19gGEP_Video_by_sheratonhanoi.html",
@@ -11988,8 +11988,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Df117cvIze3/",
       "gdrive_folder": "https://drive.google.com/open?id=1xT5AMhtK3FgVSgtjarba8BJc4PVjJ90R",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/hE6nErY3XkQ/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/hE6nErY3XkQ/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40iman.lizi_Df117cvIze3_the_light_this_time_of_year_3/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40iman.lizi_Df117cvIze3_the_light_this_time_of_year_3/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/hE6nErY3XkQ",
         "video_url_original": "https://media.fedu.vn/videos/hE6nErY3XkQ",
         "report_url": "reports/IG_@iman.lizi_Df117cvIze3_the_light_this_time_of_year_3.html",
@@ -12071,8 +12071,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dfe6H2cgPHd/",
       "gdrive_folder": "https://drive.google.com/open?id=1KMo43ZSqFQ6B4pqApAscW6H6HOFa2aDn",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/b330aQg6SR4/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/b330aQg6SR4/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40jessbrrd_Dfe6H2cgPHd_Home_is_where_I_feel_most_at_peace/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40jessbrrd_Dfe6H2cgPHd_Home_is_where_I_feel_most_at_peace/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/b330aQg6SR4",
         "video_url_original": "https://media.fedu.vn/videos/b330aQg6SR4",
         "report_url": "reports/IG_@jessbrrd_Dfe6H2cgPHd_Home_is_where_I_feel_most_at_peace.html",
@@ -12152,8 +12152,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdZcbswIvm6/",
       "gdrive_folder": "https://drive.google.com/open?id=1DZEiBhUaFGO5RJXBnKMMNWUAwtb0Pin8",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/7WKLhmaOGDw/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/7WKLhmaOGDw/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40roior.2_DdZcbswIvm6_I_don%E2%80%99t_want_to_forget/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40roior.2_DdZcbswIvm6_I_don%E2%80%99t_want_to_forget/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/7WKLhmaOGDw",
         "video_url_original": "https://media.fedu.vn/videos/7WKLhmaOGDw",
         "report_url": "reports/IG_@roior.2_DdZcbswIvm6_I_don’t_want_to_forget.html",
@@ -12231,8 +12231,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/De16GmzS2zE/",
       "gdrive_folder": "https://drive.google.com/open?id=1-OzgsnFyrmyLeUKEn8Hlj25YxU9IwWXp",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/uEoO_SCN09U/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/uEoO_SCN09U/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40dzanxfss_De16GmzS2zE_%D0%A5%D0%BE%D1%87%D0%B5%D1%88%D1%8C_%D0%BD%D0%B0%D1%83%D1%87%D0%B8%D1%82%D1%8C%D1%81%D1%8F_%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%B2%D0%B0%D1%82%D1%8C_%D1%82%D0%B0%D0%BA%D0%B8%D0%B5_%D0%B6%D0%B5_%D0%BC%D1%83%D0%BB%D1%8C%D1%82%D1%84%D0%B8%D0%BB%D1%8C/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40dzanxfss_De16GmzS2zE_%D0%A5%D0%BE%D1%87%D0%B5%D1%88%D1%8C_%D0%BD%D0%B0%D1%83%D1%87%D0%B8%D1%82%D1%8C%D1%81%D1%8F_%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%B2%D0%B0%D1%82%D1%8C_%D1%82%D0%B0%D0%BA%D0%B8%D0%B5_%D0%B6%D0%B5_%D0%BC%D1%83%D0%BB%D1%8C%D1%82%D1%84%D0%B8%D0%BB%D1%8C/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/uEoO_SCN09U",
         "video_url_original": "https://media.fedu.vn/videos/uEoO_SCN09U",
         "report_url": "reports/IG_@dzanxfss_De16GmzS2zE_Хочешь_научиться_создавать_такие_же_мультфиль.html",
@@ -12314,8 +12314,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfXogjqINs4/",
       "gdrive_folder": "https://drive.google.com/open?id=1QpimTO384iMsSNC1iRaGWka1NDQuQKrW",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/0zz_scJ1PRg/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/0zz_scJ1PRg/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40thequietlifepages_DfXogjqINs4_Some_days_I%E2%80%99m_motivated._Some_days_I%E2%80%99m_tired%2C/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40thequietlifepages_DfXogjqINs4_Some_days_I%E2%80%99m_motivated._Some_days_I%E2%80%99m_tired%2C/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/0zz_scJ1PRg",
         "video_url_original": "https://media.fedu.vn/videos/0zz_scJ1PRg",
         "report_url": "reports/IG_@thequietlifepages_DfXogjqINs4_Some_days_I’m_motivated._Some_days_I’m_tired,.html",
@@ -12397,8 +12397,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfUnzbpJZ3t/",
       "gdrive_folder": "https://drive.google.com/open?id=1-zy_qdjVj1Que5KWZ4yIA1-wytDnqs5u",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/fPniteSEF-Q/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/fPniteSEF-Q/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40gottagoh_DfUnzbpJZ3t_POV_Your_dinner_gets_cold_because_you%E2%80%99re_a_fi/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40gottagoh_DfUnzbpJZ3t_POV_Your_dinner_gets_cold_because_you%E2%80%99re_a_fi/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/fPniteSEF-Q",
         "video_url_original": "https://media.fedu.vn/videos/fPniteSEF-Q",
         "report_url": "reports/IG_@gottagoh_DfUnzbpJZ3t_POV_Your_dinner_gets_cold_because_you’re_a_fi.html",
@@ -12478,8 +12478,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/chirrr/",
       "gdrive_folder": "https://drive.google.com/open?id=1SZ9oBx19_5u8iGdAgARrsr1Yq0E4XDBS",
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40chirrr_Df1PK8YDU1Z_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40chirrr_Df1PK8YDU1Z_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@chirrr_Df1PK8YDU1Z_Carousel_Analysis.html",
@@ -12584,8 +12584,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Df0GeOJiA0W/",
       "gdrive_folder": "https://drive.google.com/open?id=1mQA8-EGS_VICjrnac2540zgOb0tD_8OE",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/gIFofjlk2B4/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/gIFofjlk2B4/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40worldwithreece_Df0GeOJiA0W_Use_this_shot_for_your_next_video_02/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40worldwithreece_Df0GeOJiA0W_Use_this_shot_for_your_next_video_02/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/gIFofjlk2B4",
         "video_url_original": "https://media.fedu.vn/videos/gIFofjlk2B4",
         "report_url": "reports/IG_@worldwithreece_Df0GeOJiA0W_Use_this_shot_for_your_next_video_02.html",
@@ -12685,8 +12685,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dd2DoW7u55z/",
       "gdrive_folder": "https://drive.google.com/open?id=1f87_fi2cSBym9YyXe_9M6QcFQj4aMzL0",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/6JL67wzujBs/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/6JL67wzujBs/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40imustafakucuk_Dd2DoW7u55z_Can%E2%80%99t_sleep/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40imustafakucuk_Dd2DoW7u55z_Can%E2%80%99t_sleep/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/6JL67wzujBs",
         "video_url_original": "https://media.fedu.vn/videos/6JL67wzujBs",
         "report_url": "reports/IG_@imustafakucuk_Dd2DoW7u55z_Can’t_sleep.html",
@@ -12764,8 +12764,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfkgAeSsvVt/",
       "gdrive_folder": "https://drive.google.com/open?id=1VHFIngRleLkpL7EQFga3AKAlsK6RP5Tp",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/hGI2C0-C5Ms/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/hGI2C0-C5Ms/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40bellaview_7_DfkgAeSsvVt_life_as_a_movie._%F0%9F%8E%AC/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40bellaview_7_DfkgAeSsvVt_life_as_a_movie._%F0%9F%8E%AC/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/l_wqnzz7Kdw",
         "video_url_original": "https://media.fedu.vn/videos/l_wqnzz7Kdw",
         "report_url": "reports/IG_@bellaview_7_DfkgAeSsvVt_life_as_a_movie._🎬.html",
@@ -12855,8 +12855,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dd67m24O4_Q/",
       "gdrive_folder": "https://drive.google.com/open?id=1UXywyUXeWCK8An3cHBmcMMEQbUvZTnbp",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/83f0H3BS3wg/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/83f0H3BS3wg/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40framebygeorge_Dd67m24O4_Q_Day_30_learning_cinematography/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40framebygeorge_Dd67m24O4_Q_Day_30_learning_cinematography/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/83f0H3BS3wg",
         "video_url_original": "https://media.fedu.vn/videos/83f0H3BS3wg",
         "report_url": "reports/IG_@framebygeorge_Dd67m24O4_Q_Day_30_learning_cinematography.html",
@@ -12932,8 +12932,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/De_w-W7xR0b/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/ChXA7O32O20/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/ChXA7O32O20/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40yula_andrieieva_De_w-W7xR0b_day_15_of_learning_cinematography%E2%80%A6/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40yula_andrieieva_De_w-W7xR0b_day_15_of_learning_cinematography%E2%80%A6/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/ChXA7O32O20",
         "video_url_original": "https://media.fedu.vn/videos/ChXA7O32O20",
         "report_url": "reports/IG_@yula_andrieieva_De_w-W7xR0b_day_15_of_learning_cinematography….html",
@@ -13025,8 +13025,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfFJotmRRJo/",
       "gdrive_folder": "https://drive.google.com/open?id=14uesdg1zY65a9Zqie_USazZ_K4D0uRkG",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/OAWeEVxz-0M/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/OAWeEVxz-0M/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40yula_andrieieva_DfFJotmRRJo_day_17_of_learning_cinematography%E2%80%A6/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40yula_andrieieva_DfFJotmRRJo_day_17_of_learning_cinematography%E2%80%A6/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/OAWeEVxz-0M",
         "video_url_original": "https://media.fedu.vn/videos/OAWeEVxz-0M",
         "report_url": "reports/IG_@yula_andrieieva_DfFJotmRRJo_day_17_of_learning_cinematography….html",
@@ -13106,8 +13106,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfHrFg1RDZU/",
       "gdrive_folder": "https://drive.google.com/open?id=1OunA7UtKTYDmrB6_TK--uhxiZOPSoZRB",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/nKyx13Stncg/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/nKyx13Stncg/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40yula_andrieieva_DfHrFg1RDZU_yula_andrieievaday_18_of_learning_cinematogra/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40yula_andrieieva_DfHrFg1RDZU_yula_andrieievaday_18_of_learning_cinematogra/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DfHrFg1RDZU.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DfHrFg1RDZU.mp4",
         "report_url": "reports/IG_@yula_andrieieva_DfHrFg1RDZU_yula_andrieievaday_18_of_learning_cinematogra.html",
@@ -13199,8 +13199,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfRdoejxPbo/",
       "gdrive_folder": "https://drive.google.com/open?id=1H1gQ4na_aGf2lGtNP7TKOeHaKNc9jGAd",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/74EDLb9oIc0/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/74EDLb9oIc0/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40yula_andrieieva_DfRdoejxPbo_day_20_of_learning_cinematography%E2%80%A6/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40yula_andrieieva_DfRdoejxPbo_day_20_of_learning_cinematography%E2%80%A6/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DfRdoejxPbo.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DfRdoejxPbo.mp4",
         "report_url": "reports/IG_@yula_andrieieva_DfRdoejxPbo_day_20_of_learning_cinematography….html",
@@ -13290,8 +13290,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfZgNkZRl7Q/",
       "gdrive_folder": "https://drive.google.com/open?id=1sXqPgH5IAenw9Fpeg8wwAZk4pM8j-YQl",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/fVnAWiWNwzY/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/fVnAWiWNwzY/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40yula_andrieieva_DfZgNkZRl7Q_day_22_of_learning_cinematography/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40yula_andrieieva_DfZgNkZRl7Q_day_22_of_learning_cinematography/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/fVnAWiWNwzY",
         "video_url_original": "https://media.fedu.vn/videos/fVnAWiWNwzY",
         "report_url": "reports/IG_@yula_andrieieva_DfZgNkZRl7Q_day_22_of_learning_cinematography.html",
@@ -13373,8 +13373,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfutuLzNk6s/",
       "gdrive_folder": "https://drive.google.com/open?id=1MZu59ctvBTRvMJlZRvuJSQCablION9mz",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/s0OH4Dc60G4/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/s0OH4Dc60G4/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40octavianbarbu_DfutuLzNk6s_need_more_stories_to_tell/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40octavianbarbu_DfutuLzNk6s_need_more_stories_to_tell/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/nJGRqXBJR5Y",
         "video_url_original": "https://media.fedu.vn/videos/nJGRqXBJR5Y",
         "report_url": "reports/IG_@octavianbarbu_DfutuLzNk6s_need_more_stories_to_tell.html",
@@ -13456,8 +13456,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dd6Vo4Tgxgy/",
       "gdrive_folder": "https://drive.google.com/open?id=12_wVLaFb4asF8--U-ST6bb6pOaZXf2Q6",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/_J-dEf1KTgk/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/_J-dEf1KTgk/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40huesofdays_Dd6Vo4Tgxgy_Life_at_home/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40huesofdays_Dd6Vo4Tgxgy_Life_at_home/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Dd6Vo4Tgxgy.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Dd6Vo4Tgxgy.mp4",
         "report_url": "reports/IG_@huesofdays_Dd6Vo4Tgxgy_Life_at_home.html",
@@ -13541,8 +13541,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Deg-i6YPJai/",
       "gdrive_folder": "https://drive.google.com/open?id=1ZT-6EzbWwzae3uopQLv6RVvhzRPn_15U",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/oeZ4GGfRTtM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/oeZ4GGfRTtM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40evlnlarisa_Deg-i6YPJai_a_little_kyoto_escape%F0%9F%8D%B5/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40evlnlarisa_Deg-i6YPJai_a_little_kyoto_escape%F0%9F%8D%B5/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Deg-i6YPJai.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Deg-i6YPJai.mp4",
         "report_url": "reports/IG_@evlnlarisa_Deg-i6YPJai_a_little_kyoto_escape🍵.html",
@@ -13622,8 +13622,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DffR9U3IuGE/",
       "gdrive_folder": "https://drive.google.com/open?id=1tr7IwomrxLyExvv_ZklQBlSURsSo_sNa",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/vE9uhwF_qL4/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/vE9uhwF_qL4/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40nadineklercq_DffR9U3IuGE_Starting_a_new_series_Let%E2%80%99s_Talk_%F0%9F%A4%8D/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40nadineklercq_DffR9U3IuGE_Starting_a_new_series_Let%E2%80%99s_Talk_%F0%9F%A4%8D/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DffR9U3IuGE.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DffR9U3IuGE.mp4",
         "report_url": "reports/IG_@nadineklercq_DffR9U3IuGE_Starting_a_new_series_Let’s_Talk_🤍.html",
@@ -13707,8 +13707,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dfry6LeR2Vy/",
       "gdrive_folder": "https://drive.google.com/open?id=1bioFtLvnyFASUY3sJGlvWEKamOCs8HFc",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/DZ4a-Yy8KOM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/DZ4a-Yy8KOM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40lifewith.ren_Dfry6LeR2Vy_Ep._2_of_cooking_dishes_you_recommended_%F0%9F%8C%99_Chi/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40lifewith.ren_Dfry6LeR2Vy_Ep._2_of_cooking_dishes_you_recommended_%F0%9F%8C%99_Chi/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Dfry6LeR2Vy.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Dfry6LeR2Vy.mp4",
         "report_url": "reports/IG_@lifewith.ren_Dfry6LeR2Vy_Ep._2_of_cooking_dishes_you_recommended_🌙_Chi.html",
@@ -13790,8 +13790,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfXj02VIebd/",
       "gdrive_folder": "https://drive.google.com/open?id=1ZyGcg4-OhnxLReCyUPsHVdS33BmcO_OD",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/DfWZnKatw5A/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/DfWZnKatw5A/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40nadineklercq_DfXj02VIebd_I_decided_to_stop_being_so_hard_on_myself/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40nadineklercq_DfXj02VIebd_I_decided_to_stop_being_so_hard_on_myself/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DfXj02VIebd.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DfXj02VIebd.mp4",
         "report_url": "reports/IG_@nadineklercq_DfXj02VIebd_I_decided_to_stop_being_so_hard_on_myself.html",
@@ -13875,8 +13875,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dft8Py0gkrS/",
       "gdrive_folder": "https://drive.google.com/open?id=1GYVmQiIj22schxAR8Bk2gJbkjMnYsSc9",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/HasVZypKsy4/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/HasVZypKsy4/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40annett.mov_Dft8Py0gkrS_One_shot_per_day_in_one_week._It_gives_me_suc/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40annett.mov_Dft8Py0gkrS_One_shot_per_day_in_one_week._It_gives_me_suc/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Dft8Py0gkrS.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Dft8Py0gkrS.mp4",
         "report_url": "reports/IG_@annett.mov_Dft8Py0gkrS_One_shot_per_day_in_one_week._It_gives_me_suc.html",
@@ -13954,8 +13954,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dfsa_mQR_N9/",
       "gdrive_folder": "https://drive.google.com/open?id=1tBIjqHSZUlp69KN0IzYpmvpZuPZveKz7",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/E3wFkNg24IY/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/E3wFkNg24IY/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40yula_andrieieva_Dfsa_mQR_N9_day_25_of_learning_cinematography%E2%80%A6/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40yula_andrieieva_Dfsa_mQR_N9_day_25_of_learning_cinematography%E2%80%A6/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Dfsa_mQR_N9.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Dfsa_mQR_N9.mp4",
         "report_url": "reports/IG_@yula_andrieieva_Dfsa_mQR_N9_day_25_of_learning_cinematography….html",
@@ -14029,8 +14029,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfVNoQRNmzQ/",
       "gdrive_folder": "https://drive.google.com/open?id=1Z33056gno1GEroVTMWZtzOY9vUPHOrjM",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/RxkxexjDCOQ/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/RxkxexjDCOQ/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40matiasderada_DfVNoQRNmzQ_El_resultado_de_un_fashion_film_que_grabamos/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40matiasderada_DfVNoQRNmzQ_El_resultado_de_un_fashion_film_que_grabamos/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/RxkxexjDCOQ",
         "video_url_original": "https://media.fedu.vn/videos/RxkxexjDCOQ",
         "report_url": "reports/IG_@matiasderada_DfVNoQRNmzQ_El_resultado_de_un_fashion_film_que_grabamos.html",
@@ -14112,8 +14112,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DevxmCGs6M-/",
       "gdrive_folder": "https://drive.google.com/open?id=1lnv4a8BElMCLIDN3azmZE25byzo1hGJp",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/pNTmaDZyvd0/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/pNTmaDZyvd0/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40caphex.vn_DevxmCGs6M-_Video_by_caphex.vn/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40caphex.vn_DevxmCGs6M-_Video_by_caphex.vn/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/pNTmaDZyvd0",
         "video_url_original": "https://media.fedu.vn/videos/pNTmaDZyvd0",
         "report_url": "reports/IG_@caphex.vn_DevxmCGs6M-_Video_by_caphex.vn.html",
@@ -14195,8 +14195,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfkufM6RNef/",
       "gdrive_folder": "https://drive.google.com/open?id=1bshXKDVFGEx39k5Zyk3nkwX3v8Ti22UC",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/wfI6PZuULQ8/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/wfI6PZuULQ8/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40yula_andrieieva_DfkufM6RNef_answering_your_most_frequently_asked_question/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40yula_andrieieva_DfkufM6RNef_answering_your_most_frequently_asked_question/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/wfI6PZuULQ8",
         "video_url_original": "https://media.fedu.vn/videos/wfI6PZuULQ8",
         "report_url": "reports/IG_@yula_andrieieva_DfkufM6RNef_answering_your_most_frequently_asked_question.html",
@@ -14280,8 +14280,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfnEOL-yxDN/",
       "gdrive_folder": "https://drive.google.com/open?id=1hS2XVUAyo8oK8fy4x7uSzatr84SLV8Vx",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/i7dDtdRK1SA/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/i7dDtdRK1SA/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40doddsfilms_DfnEOL-yxDN_This_is_how_you_can_make_anything_look_cinema/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40doddsfilms_DfnEOL-yxDN_This_is_how_you_can_make_anything_look_cinema/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/i7dDtdRK1SA",
         "video_url_original": "https://media.fedu.vn/videos/i7dDtdRK1SA",
         "report_url": "reports/IG_@doddsfilms_DfnEOL-yxDN_This_is_how_you_can_make_anything_look_cinema.html",
@@ -14361,8 +14361,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dfj5RUro7oG/",
       "gdrive_folder": "https://drive.google.com/open?id=1T4010-2GcP3msaaRa9281w4m8bbHsW1r",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/dQhvhnizhlA/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/dQhvhnizhlA/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40iman.lizi_Dfj5RUro7oG_the_table%2C_where_my_favorite_part_of_the_day/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40iman.lizi_Dfj5RUro7oG_the_table%2C_where_my_favorite_part_of_the_day/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/dQhvhnizhlA",
         "video_url_original": "https://media.fedu.vn/videos/dQhvhnizhlA",
         "report_url": "reports/IG_@iman.lizi_Dfj5RUro7oG_the_table,_where_my_favorite_part_of_the_day.html",
@@ -14446,8 +14446,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfZsat0NtRF/",
       "gdrive_folder": "https://drive.google.com/open?id=1uqv06qmkcr7pB8SQJMH9thVsLgaPrRDr",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/efjbevR-rUA/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/efjbevR-rUA/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40gizzdear_DfZsat0NtRF_%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%9A%E0%B8%B4%E0%B8%94%E2%80%A6/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40gizzdear_DfZsat0NtRF_%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%9A%E0%B8%B4%E0%B8%94%E2%80%A6/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/efjbevR-rUA",
         "video_url_original": "https://media.fedu.vn/videos/efjbevR-rUA",
         "report_url": "reports/IG_@gizzdear_DfZsat0NtRF_เมื่อเพื่อนบิด….html",
@@ -14527,8 +14527,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DeWup5NInz0/",
       "gdrive_folder": "https://drive.google.com/open?id=1vvU-S3lqR2EYg-NbgXz6C2w5QwOIR7-t",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/k14DTnFW3q8/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/k14DTnFW3q8/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40nata_kravchunas_DeWup5NInz0_The_beauty_of_Budapest%2C_static_shots/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40nata_kravchunas_DeWup5NInz0_The_beauty_of_Budapest%2C_static_shots/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/k14DTnFW3q8",
         "video_url_original": "https://media.fedu.vn/videos/k14DTnFW3q8",
         "report_url": "reports/IG_@nata_kravchunas_DeWup5NInz0_The_beauty_of_Budapest,_static_shots.html",
@@ -14620,8 +14620,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DeXjubJxklb/",
       "gdrive_folder": "https://drive.google.com/open?id=1Gl1Iq-wJGVvyABiNX-7MgS-3c4T9rU79",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/kNNRaFBA2WI/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/kNNRaFBA2WI/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40yula_andrieieva_DeXjubJxklb_day_4_of_learning_cinematography%E2%80%A6/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40yula_andrieieva_DeXjubJxklb_day_4_of_learning_cinematography%E2%80%A6/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/kNNRaFBA2WI",
         "video_url_original": "https://media.fedu.vn/videos/kNNRaFBA2WI",
         "report_url": "reports/IG_@yula_andrieieva_DeXjubJxklb_day_4_of_learning_cinematography….html",
@@ -14713,8 +14713,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfrY4ZuoFs-/",
       "gdrive_folder": "https://drive.google.com/open?id=1grq6dRm5WDAhZz_Ct67fEvw3worfedgB",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/vOTSI5h-EDc/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/vOTSI5h-EDc/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40bryanhynes_DfrY4ZuoFs-_how_do_I_frame_my_shot_That%E2%80%99s_one_of_the_hard/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40bryanhynes_DfrY4ZuoFs-_how_do_I_frame_my_shot_That%E2%80%99s_one_of_the_hard/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/vOTSI5h-EDc",
         "video_url_original": "https://media.fedu.vn/videos/vOTSI5h-EDc",
         "report_url": "reports/IG_@bryanhynes_DfrY4ZuoFs-_how_do_I_frame_my_shot_That’s_one_of_the_hard.html",
@@ -14808,8 +14808,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfmZStjznBN/",
       "gdrive_folder": "https://drive.google.com/open?id=1AsA6rzO5nWw-1yqNv-DKEBVWUGp0ivii",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/qLTTqdd7Dz0/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/qLTTqdd7Dz0/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40jasper_zangz_DfmZStjznBN_mini_vlog_%F0%9F%99%8C/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40jasper_zangz_DfmZStjznBN_mini_vlog_%F0%9F%99%8C/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/qLTTqdd7Dz0",
         "video_url_original": "https://media.fedu.vn/videos/qLTTqdd7Dz0",
         "report_url": "reports/IG_@jasper_zangz_DfmZStjznBN_mini_vlog_🙌.html",
@@ -14901,8 +14901,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdDpqnUBQHU/",
       "gdrive_folder": "https://drive.google.com/open?id=12mHWuNScSv_62wIaMkrRPFBlB-zevCMw",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/YC4oT9hU9eM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/YC4oT9hU9eM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40seungahne_DdDpqnUBQHU_%EC%97%AC%EB%A6%84_%EC%A1%B0%EA%B0%81_%EB%AA%A8%EC%9D%8C/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40seungahne_DdDpqnUBQHU_%EC%97%AC%EB%A6%84_%EC%A1%B0%EA%B0%81_%EB%AA%A8%EC%9D%8C/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/YC4oT9hU9eM",
         "video_url_original": "https://media.fedu.vn/videos/YC4oT9hU9eM",
         "report_url": "reports/IG_@seungahne_DdDpqnUBQHU_여름_조각_모음.html",
@@ -14988,8 +14988,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfmbzVhKMNW/",
       "gdrive_folder": "https://drive.google.com/open?id=1WPhcVsmMkeSRKU6BzrL8fc-XI2eAAXxK",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/NabQimqqWys/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/NabQimqqWys/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mukgenie_DfmbzVhKMNW_%EB%AF%B8%EC%B9%9C_%EB%AF%B8%EB%B0%95%EC%82%BC%EA%B2%B9_%EB%95%9C%EC%97%90_%EC%9D%84%EC%A7%80%EB%A1%9C_%EB%8B%A4%EC%8B%9C_%EA%B0%80%EC%95%BC_%EB%90%A8_%EC%B4%88%EB%B6%88%EC%A7%91/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mukgenie_DfmbzVhKMNW_%EB%AF%B8%EC%B9%9C_%EB%AF%B8%EB%B0%95%EC%82%BC%EA%B2%B9_%EB%95%9C%EC%97%90_%EC%9D%84%EC%A7%80%EB%A1%9C_%EB%8B%A4%EC%8B%9C_%EA%B0%80%EC%95%BC_%EB%90%A8_%EC%B4%88%EB%B6%88%EC%A7%91/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/NabQimqqWys",
         "video_url_original": "https://media.fedu.vn/videos/NabQimqqWys",
         "report_url": "reports/IG_@mukgenie_DfmbzVhKMNW_미친_미박삼겹_땜에_을지로_다시_가야_됨_초불집.html",
@@ -15094,8 +15094,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfUOyUPBtga/",
       "gdrive_folder": "https://drive.google.com/open?id=1QLbtHqcJgXSSlT_y-Qm9X66C9GmC0MNW",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Q3mpGxU40Rg/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Q3mpGxU40Rg/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40hami.mommy_DfUOyUPBtga_New_Vlog_%F0%9F%8D%82/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40hami.mommy_DfUOyUPBtga_New_Vlog_%F0%9F%8D%82/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Q3mpGxU40Rg",
         "video_url_original": "https://media.fedu.vn/videos/Q3mpGxU40Rg",
         "report_url": "reports/IG_@hami.mommy_DfUOyUPBtga_New_Vlog_🍂.html",
@@ -15187,8 +15187,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfopErwpZT-/",
       "gdrive_folder": "https://drive.google.com/open?id=1TwVonvS2RnFcd43xpGsUL-e0EBza-e-U",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/VlvVXg1jyGA/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/VlvVXg1jyGA/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40elliottsauvage_DfopErwpZT-_Sunny_morning_in_the_big_apple_with_%40ericazol/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40elliottsauvage_DfopErwpZT-_Sunny_morning_in_the_big_apple_with_%40ericazol/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/VlvVXg1jyGA",
         "video_url_original": "https://media.fedu.vn/videos/VlvVXg1jyGA",
         "report_url": "reports/IG_@elliottsauvage_DfopErwpZT-_Sunny_morning_in_the_big_apple_with_@ericazol.html",
@@ -15273,8 +15273,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/De3Sy5LoTUY/",
       "gdrive_folder": "https://drive.google.com/open?id=1bGxwSEJvk4xk0hAECgEV4hGTbADoQdr-",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/vnDjUq_sjv0/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/vnDjUq_sjv0/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40lankypov_De3Sy5LoTUY_Possibly_the_best_camera_setup_I%E2%80%99ve_built/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40lankypov_De3Sy5LoTUY_Possibly_the_best_camera_setup_I%E2%80%99ve_built/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/vnDjUq_sjv0",
         "video_url_original": "https://media.fedu.vn/videos/vnDjUq_sjv0",
         "report_url": "reports/IG_@lankypov_De3Sy5LoTUY_Possibly_the_best_camera_setup_I’ve_built.html",
@@ -15355,8 +15355,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfZtLuUI0iQ/",
       "gdrive_folder": "https://drive.google.com/open?id=1VkJ6QyIKY2CmDRkdkHvQV6CLNmHM66mC",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/1IQ8T2qMcQw/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/1IQ8T2qMcQw/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40iman.lizi_DfZtLuUI0iQ_gloomy_november_mornings_are_made_for_staying/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40iman.lizi_DfZtLuUI0iQ_gloomy_november_mornings_are_made_for_staying/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/1IQ8T2qMcQw",
         "video_url_original": "https://media.fedu.vn/videos/1IQ8T2qMcQw",
         "report_url": "reports/IG_@iman.lizi_DfZtLuUI0iQ_gloomy_november_mornings_are_made_for_staying.html",
@@ -15438,8 +15438,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfM2NcMDEkh/",
       "gdrive_folder": "https://drive.google.com/open?id=1H7oVvlwkEpnWnMluGcdrhtzPw5zlnVU8",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/hXgYuIDn-XU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/hXgYuIDn-XU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mikaasmr7_DfM2NcMDEkh_ASMR%F0%9F%92%86%E2%80%8D%E2%99%80_400%EB%A7%8C_%EB%AA%85%EC%9D%B4_%EB%B3%B8_%ED%95%9C%EA%B5%AD_%ED%86%A0%ED%83%88_%EB%B0%94%EB%94%94%EC%BC%80%EC%96%B4%2C_%EB%8B%A4%EC%8B%9C_%EB%8B%A4%EB%85%80%EC%99%94%EC%96%B4%EC%9A%94_%EB%B6%84%EB%8B%B9/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mikaasmr7_DfM2NcMDEkh_ASMR%F0%9F%92%86%E2%80%8D%E2%99%80_400%EB%A7%8C_%EB%AA%85%EC%9D%B4_%EB%B3%B8_%ED%95%9C%EA%B5%AD_%ED%86%A0%ED%83%88_%EB%B0%94%EB%94%94%EC%BC%80%EC%96%B4%2C_%EB%8B%A4%EC%8B%9C_%EB%8B%A4%EB%85%80%EC%99%94%EC%96%B4%EC%9A%94_%EB%B6%84%EB%8B%B9/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/hXgYuIDn-XU",
         "video_url_original": "https://media.fedu.vn/videos/hXgYuIDn-XU",
         "report_url": "reports/IG_@mikaasmr7_DfM2NcMDEkh_ASMR💆‍♀_400만_명이_본_한국_토탈_바디케어,_다시_다녀왔어요_분당.html",
@@ -15523,8 +15523,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/maydaymedia_au/",
       "gdrive_folder": "https://drive.google.com/open?id=1AfJQkxgNWnkN4fWA_ZYMZrtCwpr0uZBr",
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40maydaymedia_au_DegIkbrDAUB_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40maydaymedia_au_DegIkbrDAUB_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@maydaymedia_au_DegIkbrDAUB_Carousel_Analysis.html",
@@ -15609,8 +15609,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DUEJTZWCWj5/",
       "gdrive_folder": "https://drive.google.com/open?id=1bdKacVkcWx8vv6ii6EnQGPKi-gz-JNyl",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/aurFbXsZa_Y/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/aurFbXsZa_Y/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40fotober_media_DUEJTZWCWj5_Every_space_deserves_a_premium_cinematic_edit/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40fotober_media_DUEJTZWCWj5_Every_space_deserves_a_premium_cinematic_edit/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/aurFbXsZa_Y",
         "video_url_original": "https://media.fedu.vn/videos/aurFbXsZa_Y",
         "report_url": "reports/IG_@fotober_media_DUEJTZWCWj5_Every_space_deserves_a_premium_cinematic_edit.html",
@@ -15688,8 +15688,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DXHO0hYkWMd/",
       "gdrive_folder": "https://drive.google.com/open?id=1jvsN3N2yd2hwm2IPGenQqAoMWaT0RFZ3",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/BgKBL0SdhY0/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/BgKBL0SdhY0/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40sellingsocial.co_DXHO0hYkWMd_Realtors%E2%80%A6_your_home_tours_aren%E2%80%99t_underperform/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40sellingsocial.co_DXHO0hYkWMd_Realtors%E2%80%A6_your_home_tours_aren%E2%80%99t_underperform/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DXHO0hYkWMd.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DXHO0hYkWMd.mp4",
         "report_url": "reports/IG_@sellingsocial.co_DXHO0hYkWMd_Realtors…_your_home_tours_aren’t_underperform.html",
@@ -15770,8 +15770,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/100066937796361/",
       "gdrive_folder": "https://drive.google.com/open?id=1F5_EdbgNXd95X4gsezsb0Xj_PKXcD4vr",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/96phDsYx038/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/96phDsYx038/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40100066937796361_2314960032674880_Salman_Rushdie_Teaches_Storytelling_and_Writi/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40100066937796361_2314960032674880_Salman_Rushdie_Teaches_Storytelling_and_Writi/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/96phDsYx038",
         "video_url_original": "https://media.fedu.vn/videos/96phDsYx038",
         "report_url": "reports/IG_@100066937796361_2314960032674880_Salman_Rushdie_Teaches_Storytelling_and_Writi.html",
@@ -15851,8 +15851,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfE8iTOikCn/",
       "gdrive_folder": "https://drive.google.com/open?id=1ou-Xsy2Rf7mvzIEjgaHffZn-CiJe-q9Y",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/maCHV3UlQBU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/maCHV3UlQBU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mila_sfc5_DfE8iTOikCn_%F0%9F%AA%80%F0%9F%8E%B1/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mila_sfc5_DfE8iTOikCn_%F0%9F%AA%80%F0%9F%8E%B1/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/maCHV3UlQBU",
         "video_url_original": "https://media.fedu.vn/videos/maCHV3UlQBU",
         "report_url": "reports/IG_@mila_sfc5_DfE8iTOikCn_🪀🎱.html",
@@ -15928,8 +15928,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DeB8mRYvdRM/",
       "gdrive_folder": "https://drive.google.com/open?id=1H7w29nNpbMcE0tpYbnQOYlSSLyL3EZra",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/6dJI8egNwmA/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/6dJI8egNwmA/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40hcooll_DeB8mRYvdRM_Video_by_hcooll/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40hcooll_DeB8mRYvdRM_Video_by_hcooll/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DeB8mRYvdRM.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DeB8mRYvdRM.mp4",
         "report_url": "reports/IG_@hcooll_DeB8mRYvdRM_Video_by_hcooll.html",
@@ -16011,8 +16011,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfUkgfmgXsI/",
       "gdrive_folder": "https://drive.google.com/open?id=10KxSvoOkHBWcMzf78NWvk4qqpsMu97fY",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/k1k4fHGhETM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/k1k4fHGhETM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40jessbrrd_DfUkgfmgXsI_Home_is_where_I_love_being_me/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40jessbrrd_DfUkgfmgXsI_Home_is_where_I_love_being_me/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DfUkgfmgXsI.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DfUkgfmgXsI.mp4",
         "report_url": "reports/IG_@jessbrrd_DfUkgfmgXsI_Home_is_where_I_love_being_me.html",
@@ -16092,8 +16092,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dfjy8D6IBY4/",
       "gdrive_folder": "https://drive.google.com/open?id=17kXI60tdZXuAgocHVFeNBeb9Y3_LU27v",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/tBlRPt3JXwo/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/tBlRPt3JXwo/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40hana.konichiwa_Dfjy8D6IBY4_%F0%9F%8F%A1%F0%9F%8D%A9%F0%9F%8D%83%F0%9F%8C%BC/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40hana.konichiwa_Dfjy8D6IBY4_%F0%9F%8F%A1%F0%9F%8D%A9%F0%9F%8D%83%F0%9F%8C%BC/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/tBlRPt3JXwo",
         "video_url_original": "https://media.fedu.vn/videos/tBlRPt3JXwo",
         "report_url": "reports/IG_@hana.konichiwa_Dfjy8D6IBY4_🏡🍩🍃🌼.html",
@@ -16169,8 +16169,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dc9qCTmyG6G/",
       "gdrive_folder": "https://drive.google.com/open?id=1qYQnFsFR70pEpI42BWgd_w2s_uCUG9yY",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/bs_hj3a2lYk/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/bs_hj3a2lYk/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40itsannalay_Dc9qCTmyG6G_The_best_decision_I_made_in_Taiwan_was_stayin/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40itsannalay_Dc9qCTmyG6G_The_best_decision_I_made_in_Taiwan_was_stayin/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/bs_hj3a2lYk",
         "video_url_original": "https://media.fedu.vn/videos/bs_hj3a2lYk",
         "report_url": "reports/IG_@itsannalay_Dc9qCTmyG6G_The_best_decision_I_made_in_Taiwan_was_stayin.html",
@@ -16248,8 +16248,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfZnR-dMeSl/",
       "gdrive_folder": "https://drive.google.com/open?id=1CYCBgL4FRt9Q-91lbyrVybVR2Wk31Dg0",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Troo71Ry5pM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Troo71Ry5pM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40neolumo.uralsk_DfZnR-dMeSl_%F0%9F%92%89_%D0%91%D0%BE%D1%82%D0%BE%D0%BA%D1%81%D1%82%D0%B0%D0%BD_%D2%9B%D0%BE%D1%80%D2%9B%D1%83%D0%B4%D1%8B%D2%A3_%D2%9B%D0%B0%D0%B6%D0%B5%D1%82%D1%96_%D0%B6%D0%BE%D2%9B/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40neolumo.uralsk_DfZnR-dMeSl_%F0%9F%92%89_%D0%91%D0%BE%D1%82%D0%BE%D0%BA%D1%81%D1%82%D0%B0%D0%BD_%D2%9B%D0%BE%D1%80%D2%9B%D1%83%D0%B4%D1%8B%D2%A3_%D2%9B%D0%B0%D0%B6%D0%B5%D1%82%D1%96_%D0%B6%D0%BE%D2%9B/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Troo71Ry5pM",
         "video_url_original": "https://media.fedu.vn/videos/Troo71Ry5pM",
         "report_url": "reports/IG_@neolumo.uralsk_DfZnR-dMeSl_💉_Ботокстан_қорқудың_қажеті_жоқ.html",
@@ -16329,8 +16329,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfVygOjybeD/",
       "gdrive_folder": "https://drive.google.com/open?id=1nM-PO9Fhk7peTMni2GWsfbP8i84sJIov",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Cc7OshTr1cU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Cc7OshTr1cU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40roldangilbuena_DfVygOjybeD_Art_of_using_Rule_of_Thirds/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40roldangilbuena_DfVygOjybeD_Art_of_using_Rule_of_Thirds/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Cc7OshTr1cU",
         "video_url_original": "https://media.fedu.vn/videos/Cc7OshTr1cU",
         "report_url": "reports/IG_@roldangilbuena_DfVygOjybeD_Art_of_using_Rule_of_Thirds.html",
@@ -16412,8 +16412,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/De2raaLB1Yx/",
       "gdrive_folder": "https://drive.google.com/open?id=1L0SEBdji2iAPzKfAFSg_Uz3rG5oZahWJ",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/yTXjtbCxYc8/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/yTXjtbCxYc8/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40bryanadamc_De2raaLB1Yx_when_No_Service_is_a_viiibe_%F0%9F%A6%A6/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40bryanadamc_De2raaLB1Yx_when_No_Service_is_a_viiibe_%F0%9F%A6%A6/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/yTXjtbCxYc8",
         "video_url_original": "https://media.fedu.vn/videos/yTXjtbCxYc8",
         "report_url": "reports/IG_@bryanadamc_De2raaLB1Yx_when_No_Service_is_a_viiibe_🦦.html",
@@ -16493,8 +16493,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfOm26EOI-2/",
       "gdrive_folder": "https://drive.google.com/open?id=1yGfyhNNUuknXfP3Ww39wdNGEMVC0mb1u",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/VJADsAn5c6o/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/VJADsAn5c6o/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40so.wonish_DfOm26EOI-2_%EC%B9%B4%ED%8E%98_%EC%82%AC%EC%9E%A5_%EC%9D%BC%EC%A3%BC%EC%9D%BC_%EC%B0%A9%EC%9E%A5_%EB%AA%A8%EC%9D%8C.zip/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40so.wonish_DfOm26EOI-2_%EC%B9%B4%ED%8E%98_%EC%82%AC%EC%9E%A5_%EC%9D%BC%EC%A3%BC%EC%9D%BC_%EC%B0%A9%EC%9E%A5_%EB%AA%A8%EC%9D%8C.zip/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/VJADsAn5c6o",
         "video_url_original": "https://media.fedu.vn/videos/VJADsAn5c6o",
         "report_url": "reports/IG_@so.wonish_DfOm26EOI-2_카페_사장_일주일_착장_모음.zip.html",
@@ -16574,8 +16574,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DeQoLg1PKUP/",
       "gdrive_folder": "https://drive.google.com/open?id=10JUHaMMAw8f0IoMfhEuTjQ6SAIevJn34",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/XuyY20VmADU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/XuyY20VmADU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40ajit_rathore886_DeQoLg1PKUP_Aspect_ratio_%F0%9F%93%BD%EF%B8%8F/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40ajit_rathore886_DeQoLg1PKUP_Aspect_ratio_%F0%9F%93%BD%EF%B8%8F/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/XuyY20VmADU",
         "video_url_original": "https://media.fedu.vn/videos/XuyY20VmADU",
         "report_url": "reports/IG_@ajit_rathore886_DeQoLg1PKUP_Aspect_ratio_📽️.html",
@@ -16655,8 +16655,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DffQ8kCJDpJ/",
       "gdrive_folder": "https://drive.google.com/open?id=1tmmR6Q84hX6ToMiNMAe26PqcQHP1Qlm4",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/AOdb9hGdgEA/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/AOdb9hGdgEA/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40omgadrian_DffQ8kCJDpJ_If_you_enjoyed_this%2C_comment_%E2%80%9CCRAFT%E2%80%9D_for_a_fr/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40omgadrian_DffQ8kCJDpJ_If_you_enjoyed_this%2C_comment_%E2%80%9CCRAFT%E2%80%9D_for_a_fr/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/AOdb9hGdgEA",
         "video_url_original": "https://media.fedu.vn/videos/AOdb9hGdgEA",
         "report_url": "reports/IG_@omgadrian_DffQ8kCJDpJ_If_you_enjoyed_this,_comment_“CRAFT”_for_a_fr.html",
@@ -16738,8 +16738,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/megantanhweewen/",
       "gdrive_folder": "https://drive.google.com/open?id=13hEO49xnGMtTZnwwSxpE_WgrnuTyO47v",
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40megantanhweewen_DfcXCsIDxbz_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40megantanhweewen_DfcXCsIDxbz_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@megantanhweewen_DfcXCsIDxbz_Carousel_Analysis.html",
@@ -16819,8 +16819,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/watch.gabe/",
       "gdrive_folder": "https://drive.google.com/open?id=1lJ8xjhJVEClYy66cm9536jat-S0AtLzM",
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40watch.gabe_DfIqz6goGiM_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40watch.gabe_DfIqz6goGiM_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@watch.gabe_DfIqz6goGiM_Carousel_Analysis.html",
@@ -16898,8 +16898,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfAcUx6NSDN/",
       "gdrive_folder": "https://drive.google.com/open?id=13DMoNONjHAXxiPQNk7iaQCa03781STXO",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/uExpsfsTBds/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/uExpsfsTBds/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40joshdiazfilms_DfAcUx6NSDN_A_slow_day%E2%80%A6_with_a_suspicious_amount_of_thing/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40joshdiazfilms_DfAcUx6NSDN_A_slow_day%E2%80%A6_with_a_suspicious_amount_of_thing/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DfAcUx6NSDN.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DfAcUx6NSDN.mp4",
         "report_url": "reports/IG_@joshdiazfilms_DfAcUx6NSDN_A_slow_day…_with_a_suspicious_amount_of_thing.html",
@@ -16982,8 +16982,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/De2GhOEsg9s/",
       "gdrive_folder": "https://drive.google.com/open?id=1F3jCr-ZfV8j91XbNNkG-M4ruJG8ZewYU",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/_qBeZy1_uXU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/_qBeZy1_uXU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40worldwithreece_De2GhOEsg9s_Shot_ideas_you_can_use_to_film_your_life/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40worldwithreece_De2GhOEsg9s_Shot_ideas_you_can_use_to_film_your_life/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/De2GhOEsg9s.mp4",
         "video_url_original": "https://media.fedu.vn/videos/De2GhOEsg9s.mp4",
         "report_url": "reports/IG_@worldwithreece_De2GhOEsg9s_Shot_ideas_you_can_use_to_film_your_life.html",
@@ -17067,8 +17067,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/61580845559993/",
       "gdrive_folder": "https://drive.google.com/open?id=1xiLMXJDBGEFJ5XPjy584Rwn8pF32o786",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Ec61tIISdzQ/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Ec61tIISdzQ/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%4061580845559993_1122709573644424_Facebook/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%4061580845559993_1122709573644424_Facebook/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/1122709573644424.mp4",
         "video_url_original": "https://media.fedu.vn/videos/1122709573644424.mp4",
         "report_url": "reports/IG_@61580845559993_1122709573644424_Facebook.html",
@@ -17152,8 +17152,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/61580845559993/",
       "gdrive_folder": "https://drive.google.com/open?id=1Zclj2NIjuWcxu0Xt4F2_iKMnnYSUjcEG",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/TFC6FcBEUUA/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/TFC6FcBEUUA/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%4061580845559993_2128206841114053_Facebook/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%4061580845559993_2128206841114053_Facebook/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/2128206841114053.mp4",
         "video_url_original": "https://media.fedu.vn/videos/2128206841114053.mp4",
         "report_url": "reports/IG_@61580845559993_2128206841114053_Facebook.html",
@@ -17233,8 +17233,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DRbJNaajYUd/",
       "gdrive_folder": "https://drive.google.com/open?id=1HdrHKzWvXV0__rxHSnzhvGF9zqAqEc2M",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Kq2gPP1u7nw/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Kq2gPP1u7nw/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40jade.got.curious_DRbJNaajYUd_Reminder_230_Rest_isn%E2%80%99t_optional/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40jade.got.curious_DRbJNaajYUd_Reminder_230_Rest_isn%E2%80%99t_optional/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DRbJNaajYUd.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DRbJNaajYUd.mp4",
         "report_url": "reports/IG_@jade.got.curious_DRbJNaajYUd_Reminder_230_Rest_isn’t_optional.html",
@@ -17314,8 +17314,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DfDgb_3xBNZ/",
       "gdrive_folder": "https://drive.google.com/open?id=1jvu0NAVs8pyOu2JS3GG2jqTWAFXskNmR",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/qZQyWJupddk/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/qZQyWJupddk/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40jade.got.curious_DfDgb_3xBNZ_Your_weird_interests_might_be_how_your_people/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40jade.got.curious_DfDgb_3xBNZ_Your_weird_interests_might_be_how_your_people/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DfDgb_3xBNZ.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DfDgb_3xBNZ.mp4",
         "report_url": "reports/IG_@jade.got.curious_DfDgb_3xBNZ_Your_weird_interests_might_be_how_your_people.html",
@@ -17395,8 +17395,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/1995shomedecor/",
       "gdrive_folder": "https://drive.google.com/open?id=1T3anfUP-yH2LWHZ8Lyb-pMXwZrNz4sZO",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/TJBKEN5o42g/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/TJBKEN5o42g/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%401995shomedecor_7704316044847877397_Nh%C3%A0_b%C3%A0_n%C3%A0o_nhi%E1%BB%81u_gi%C3%A0y_th%C3%AC_tham_kh%E1%BA%A3o_d%E1%BA%A1ng_t%E1%BB%A7_g/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%401995shomedecor_7704316044847877397_Nh%C3%A0_b%C3%A0_n%C3%A0o_nhi%E1%BB%81u_gi%C3%A0y_th%C3%AC_tham_kh%E1%BA%A3o_d%E1%BA%A1ng_t%E1%BB%A7_g/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/7704316044847877397.mp4",
         "video_url_original": "https://media.fedu.vn/videos/7704316044847877397.mp4",
         "report_url": "reports/IG_@1995shomedecor_7704316044847877397_Nhà_bà_nào_nhiều_giày_thì_tham_khảo_dạng_tủ_g.html",
@@ -17476,8 +17476,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/1995shomedecor/",
       "gdrive_folder": "https://drive.google.com/open?id=1-WuWO80pUbXZDyBztwd5sEKBZXdQSsV1",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/g6DPPs2reSI/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/g6DPPs2reSI/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%401995shomedecor_7703182807526395157_T%E1%BB%A7_qu%E1%BA%A7n_%C3%A1o_mini_c%C6%B0ng_x%E1%BB%89u_%2C_ph%E1%BB%91i_m%C3%A0u_theo_y%C3%AAu/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%401995shomedecor_7703182807526395157_T%E1%BB%A7_qu%E1%BA%A7n_%C3%A1o_mini_c%C6%B0ng_x%E1%BB%89u_%2C_ph%E1%BB%91i_m%C3%A0u_theo_y%C3%AAu/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/7703182807526395157.mp4",
         "video_url_original": "https://media.fedu.vn/videos/7703182807526395157.mp4",
         "report_url": "reports/IG_@1995shomedecor_7703182807526395157_Tủ_quần_áo_mini_cưng_xỉu_,_phối_màu_theo_yêu.html",
@@ -17557,8 +17557,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdTsZzToLPQ/",
       "gdrive_folder": "https://drive.google.com/open?id=1IV65nzjyVXYpwZmGmKYww4-FRuMSWzXe",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/FMprpjAI9hU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/FMprpjAI9hU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40iman.lizi_DdTsZzToLPQ_Moments_at_home_%F0%9F%A4%8D/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40iman.lizi_DdTsZzToLPQ_Moments_at_home_%F0%9F%A4%8D/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdTsZzToLPQ.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdTsZzToLPQ.mp4",
         "report_url": "reports/IG_@iman.lizi_DdTsZzToLPQ_Moments_at_home_🤍.html",
@@ -17636,8 +17636,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Ddg5dqqIrYs/",
       "gdrive_folder": "https://drive.google.com/open?id=19uTbTEhOQcRNXbMi_GnejonN370zhRSH",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/BQA7r-124Tc/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/BQA7r-124Tc/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40iman.lizi_Ddg5dqqIrYs_an_evening_made_for_staying_in_%F0%9F%95%AF%EF%B8%8F/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40iman.lizi_Ddg5dqqIrYs_an_evening_made_for_staying_in_%F0%9F%95%AF%EF%B8%8F/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Ddg5dqqIrYs.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Ddg5dqqIrYs.mp4",
         "report_url": "reports/IG_@iman.lizi_Ddg5dqqIrYs_an_evening_made_for_staying_in_🕯️.html",
@@ -17717,8 +17717,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/De66aAuyeE-/",
       "gdrive_folder": "https://drive.google.com/open?id=1Yr1PJkw5bHwuq0zRMYgbBAMEp_1uOVw-",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/-ZVJjexzveM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/-ZVJjexzveM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40ssmbx_22_De66aAuyeE-_DASHIMAKI_dual_pov%F0%9F%8D%B3/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40ssmbx_22_De66aAuyeE-_DASHIMAKI_dual_pov%F0%9F%8D%B3/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/De66aAuyeE-.mp4",
         "video_url_original": "https://media.fedu.vn/videos/De66aAuyeE-.mp4",
         "report_url": "reports/IG_@ssmbx_22_De66aAuyeE-_DASHIMAKI_dual_pov🍳.html",
@@ -17798,8 +17798,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DePB4HDBRzf/",
       "gdrive_folder": "https://drive.google.com/open?id=1HCz2_pJ5H9O57aGU7yZuIPpF_ckMjDov",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/qDXoeyaDoH4/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/qDXoeyaDoH4/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40sitmeiteng_DePB4HDBRzf_Welcome_to_Kyrgyzstan%F0%9F%87%B0%F0%9F%87%AC/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40sitmeiteng_DePB4HDBRzf_Welcome_to_Kyrgyzstan%F0%9F%87%B0%F0%9F%87%AC/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DePB4HDBRzf.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DePB4HDBRzf.mp4",
         "report_url": "reports/IG_@sitmeiteng_DePB4HDBRzf_Welcome_to_Kyrgyzstan🇰🇬.html",
@@ -17879,8 +17879,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Degcxl-MRSa/",
       "gdrive_folder": "https://drive.google.com/open?id=13BFV6Tzn-QuxSDLAmkZggKFUGeCS2mwX",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/IWUdeAxv7oU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/IWUdeAxv7oU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40tuctatuctac_Degcxl-MRSa_Slowly%2C_slowly/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40tuctatuctac_Degcxl-MRSa_Slowly%2C_slowly/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Degcxl-MRSa.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Degcxl-MRSa.mp4",
         "report_url": "reports/IG_@tuctatuctac_Degcxl-MRSa_Slowly,_slowly.html",
@@ -17963,8 +17963,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Der2Xm_skf9/",
       "gdrive_folder": "https://drive.google.com/open?id=1FZuXkj66JPzaoxg6-0EJMYVIqIy97rVw",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/a6PV6fl4Pm8/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/a6PV6fl4Pm8/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40worldwithreece_Der2Xm_skf9_Shot_ideas_you_can_use_to_film_your_life/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40worldwithreece_Der2Xm_skf9_Shot_ideas_you_can_use_to_film_your_life/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Der2Xm_skf9.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Der2Xm_skf9.mp4",
         "report_url": "reports/IG_@worldwithreece_Der2Xm_skf9_Shot_ideas_you_can_use_to_film_your_life.html",
@@ -18046,8 +18046,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdmLA9JBFOt/",
       "gdrive_folder": "https://drive.google.com/open?id=13ltYZYQNoGeZyttVhd04O9RCFfVZJnE7",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/83355KhgZyQ/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/83355KhgZyQ/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40anna_kuchkova_DdmLA9JBFOt_POV_you_said_you_wanted_a_productive_day/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40anna_kuchkova_DdmLA9JBFOt_POV_you_said_you_wanted_a_productive_day/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdmLA9JBFOt.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdmLA9JBFOt.mp4",
         "report_url": "reports/IG_@anna_kuchkova_DdmLA9JBFOt_POV_you_said_you_wanted_a_productive_day.html",
@@ -18123,8 +18123,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/De1nCRhtKzi/",
       "gdrive_folder": "https://drive.google.com/open?id=1TEr8ZHaBiRoyUOLZ0d8zCffkqvHruJBS",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/ci4GhL9Npjw/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/ci4GhL9Npjw/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40xamza_abdulbakiyev_De1nCRhtKzi_Issiq_salat_tayorlab_ko%E2%80%99ring%F0%9F%98%8D%F0%9F%91%87%F0%9F%8F%BB/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40xamza_abdulbakiyev_De1nCRhtKzi_Issiq_salat_tayorlab_ko%E2%80%99ring%F0%9F%98%8D%F0%9F%91%87%F0%9F%8F%BB/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/De1nCRhtKzi.mp4",
         "video_url_original": "https://media.fedu.vn/videos/De1nCRhtKzi.mp4",
         "report_url": "reports/IG_@xamza_abdulbakiyev_De1nCRhtKzi_Issiq_salat_tayorlab_ko’ring😍👇🏻.html",
@@ -18198,8 +18198,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Det8KYKxp3y/",
       "gdrive_folder": "https://drive.google.com/open?id=1Qqt7Qn82vqZlW3lLIJgniqzdYtSvRoxi",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/XB6_QFTmpHg/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/XB6_QFTmpHg/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40by.bennnj_Det8KYKxp3y_Morning_coffee_routine_on_the_%40rocketespresso/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40by.bennnj_Det8KYKxp3y_Morning_coffee_routine_on_the_%40rocketespresso/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Det8KYKxp3y.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Det8KYKxp3y.mp4",
         "report_url": "reports/IG_@by.bennnj_Det8KYKxp3y_Morning_coffee_routine_on_the_@rocketespresso.html",
@@ -18281,8 +18281,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DezFNT-s1Ny/",
       "gdrive_folder": "https://drive.google.com/open?id=12LGSD8MJ2bpslkLXKGqAUWMKalNqVELE",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/11fUSXvKrIQ/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/11fUSXvKrIQ/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40yula_andrieieva_DezFNT-s1Ny_You_don%E2%80%99t_need_a_complicated_scene_to_make_a/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40yula_andrieieva_DezFNT-s1Ny_You_don%E2%80%99t_need_a_complicated_scene_to_make_a/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DezFNT-s1Ny.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DezFNT-s1Ny.mp4",
         "report_url": "reports/IG_@yula_andrieieva_DezFNT-s1Ny_You_don’t_need_a_complicated_scene_to_make_a.html",
@@ -18364,8 +18364,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DSHAu2WjARf/",
       "gdrive_folder": "https://drive.google.com/open?id=1fqx0U6sJlHVKY43VmlXBS1_J448jAw8P",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/L7f7caDpKoY/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/L7f7caDpKoY/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40meliabavi_DSHAu2WjARf_Step_into_the_vibrant_world_of_Melia%2C_where_c/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40meliabavi_DSHAu2WjARf_Step_into_the_vibrant_world_of_Melia%2C_where_c/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DSHAu2WjARf.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DSHAu2WjARf.mp4",
         "report_url": "reports/IG_@meliabavi_DSHAu2WjARf_Step_into_the_vibrant_world_of_Melia,_where_c.html",
@@ -18443,8 +18443,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dewpd4AAULi/",
       "gdrive_folder": "https://drive.google.com/open?id=1s5fBrDSTu63MQ--NErHjh_F4hHpYVJXm",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/EhTTrwLr9sk/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/EhTTrwLr9sk/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40byjxson_Dewpd4AAULi_Life_moves_fast%2C_but_the_moments_stay_fresh_w/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40byjxson_Dewpd4AAULi_Life_moves_fast%2C_but_the_moments_stay_fresh_w/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Dewpd4AAULi.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Dewpd4AAULi.mp4",
         "report_url": "reports/IG_@byjxson_Dewpd4AAULi_Life_moves_fast,_but_the_moments_stay_fresh_w.html",
@@ -18522,8 +18522,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DesDiSBqq-N/",
       "gdrive_folder": "https://drive.google.com/open?id=1NUDzq70ZyzBzdIFyBuljHagfu-bHtOir",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/d-4IVA6K00I/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/d-4IVA6K00I/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40arturbr_DesDiSBqq-N_Every_day_feels_like_a_new_day._Except_someho/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40arturbr_DesDiSBqq-N_Every_day_feels_like_a_new_day._Except_someho/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DesDiSBqq-N.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DesDiSBqq-N.mp4",
         "report_url": "reports/IG_@arturbr_DesDiSBqq-N_Every_day_feels_like_a_new_day._Except_someho.html",
@@ -18603,8 +18603,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdE2qP1o3hQ/",
       "gdrive_folder": "https://drive.google.com/open?id=1JMBw-_gp7N_nii5cgKGkoEvW6JjlfTIt",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/w_xCCrOzF0k/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/w_xCCrOzF0k/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40susuletas_DdE2qP1o3hQ_Huzuru_evinde_bulanlar_%F0%9F%8C%BF%F0%9F%AB%B6%F0%9F%8F%BB/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40susuletas_DdE2qP1o3hQ_Huzuru_evinde_bulanlar_%F0%9F%8C%BF%F0%9F%AB%B6%F0%9F%8F%BB/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdE2qP1o3hQ.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdE2qP1o3hQ.mp4",
         "report_url": "reports/IG_@susuletas_DdE2qP1o3hQ_Huzuru_evinde_bulanlar_🌿🫶🏻.html",
@@ -18688,8 +18688,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/ulanzi/",
       "gdrive_folder": "https://drive.google.com/open?id=1fnU9tzUdDO2wQQhQj06gRazBDKvBUln8",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/fLEHG5D6KgU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/fLEHG5D6KgU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40ulanzi_qFv8s_BOYA_mini_2_micro_kh%C3%B4ng_d%C3%A2y_micro_thu_%C3%A2m_micr/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40ulanzi_qFv8s_BOYA_mini_2_micro_kh%C3%B4ng_d%C3%A2y_micro_thu_%C3%A2m_micr/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/qFv8s.mp4",
         "video_url_original": "https://media.fedu.vn/videos/qFv8s.mp4",
         "report_url": "reports/IG_@ulanzi_qFv8s_BOYA_mini_2_micro_không_dây_micro_thu_âm_micr.html",
@@ -18767,8 +18767,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/100002166591390/",
       "gdrive_folder": "https://drive.google.com/open?id=10FieKvAx1Smx_idWqywNBCOtHKoN5SFs",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/sDJc44BprXU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/sDJc44BprXU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40100002166591390_1073399245568378_Video/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40100002166591390_1073399245568378_Video/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/1073399245568378.mp4",
         "video_url_original": "https://media.fedu.vn/videos/1073399245568378.mp4",
         "report_url": "reports/IG_@100002166591390_1073399245568378_Video.html",
@@ -18846,8 +18846,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DeUMZwQtAHM/",
       "gdrive_folder": "https://drive.google.com/open?id=1uNvfdnjYK7T_avTzz1t0sNDnuc1ESAcZ",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/PEHo-2uwGWY/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/PEHo-2uwGWY/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40khan.ayan9_DeUMZwQtAHM_blink/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40khan.ayan9_DeUMZwQtAHM_blink/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DeUMZwQtAHM.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DeUMZwQtAHM.mp4",
         "report_url": "reports/IG_@khan.ayan9_DeUMZwQtAHM_blink.html",
@@ -18925,8 +18925,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dd4AKzcRdFG/",
       "gdrive_folder": "https://drive.google.com/open?id=1qo0dll_CleIbVCZyGulVqAVPdmoG7ylJ",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/hzwF6pAiSMg/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/hzwF6pAiSMg/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40al_dante_channel_Dd4AKzcRdFG_Shakshuka/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40al_dante_channel_Dd4AKzcRdFG_Shakshuka/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Dd4AKzcRdFG.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Dd4AKzcRdFG.mp4",
         "report_url": "reports/IG_@al_dante_channel_Dd4AKzcRdFG_Shakshuka.html",
@@ -19004,8 +19004,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Ddv7PoCo2AA/",
       "gdrive_folder": "https://drive.google.com/open?id=1jhxoSsfdGKdv9_uDp57YI7uNA-R2AqT7",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/GR9PTyrtH6s/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/GR9PTyrtH6s/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40iman.lizi_Ddv7PoCo2AA_weekend_plans_coffee_by_the_window%2C_crisp_aut/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40iman.lizi_Ddv7PoCo2AA_weekend_plans_coffee_by_the_window%2C_crisp_aut/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Ddv7PoCo2AA.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Ddv7PoCo2AA.mp4",
         "report_url": "reports/IG_@iman.lizi_Ddv7PoCo2AA_weekend_plans_coffee_by_the_window,_crisp_aut.html",
@@ -19083,8 +19083,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dd9JnIBNJs7/",
       "gdrive_folder": "https://drive.google.com/open?id=1sPrI-PkOqV8n-3JmANoW7wtjA260v3AB",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/-T_Oiqokg84/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/-T_Oiqokg84/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40iman.lizi_Dd9JnIBNJs7_welcoming_October_with_slow_days_at_home%2C_war/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40iman.lizi_Dd9JnIBNJs7_welcoming_October_with_slow_days_at_home%2C_war/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Dd9JnIBNJs7.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Dd9JnIBNJs7.mp4",
         "report_url": "reports/IG_@iman.lizi_Dd9JnIBNJs7_welcoming_October_with_slow_days_at_home,_war.html",
@@ -19162,8 +19162,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DeZJOgZoRew/",
       "gdrive_folder": "https://drive.google.com/open?id=11IiSxP5QimS2NT9hREdgkS2TFnRcZ943",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/3GgNtQoDgpQ/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/3GgNtQoDgpQ/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40iman.lizi_DeZJOgZoRew_the_evening_rule_little_lights_only_%F0%9F%95%AF%EF%B8%8F/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40iman.lizi_DeZJOgZoRew_the_evening_rule_little_lights_only_%F0%9F%95%AF%EF%B8%8F/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DeZJOgZoRew.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DeZJOgZoRew.mp4",
         "report_url": "reports/IG_@iman.lizi_DeZJOgZoRew_the_evening_rule_little_lights_only_🕯️.html",
@@ -19241,8 +19241,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DejopHOIoW5/",
       "gdrive_folder": "https://drive.google.com/open?id=1wAfI1nmIFfgFoXepB931I7kYgw2qipfG",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/x3S0-opVJL4/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/x3S0-opVJL4/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40iman.lizi_DejopHOIoW5_autumn_at_home_%F0%9F%8D%82/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40iman.lizi_DejopHOIoW5_autumn_at_home_%F0%9F%8D%82/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DejopHOIoW5.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DejopHOIoW5.mp4",
         "report_url": "reports/IG_@iman.lizi_DejopHOIoW5_autumn_at_home_🍂.html",
@@ -19320,8 +19320,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DbYrq6gIPtC/",
       "gdrive_folder": "https://drive.google.com/open?id=1uXyqnWJ2QzDb3-wyISlUfl8tmkFKLgbw",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/iF-X1bgj8fk/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/iF-X1bgj8fk/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40iman.lizi_DbYrq6gIPtC_Summer_at_home_%F0%9F%8C%9E/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40iman.lizi_DbYrq6gIPtC_Summer_at_home_%F0%9F%8C%9E/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DbYrq6gIPtC.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DbYrq6gIPtC.mp4",
         "report_url": "reports/IG_@iman.lizi_DbYrq6gIPtC_Summer_at_home_🌞.html",
@@ -19399,8 +19399,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DeelURgxPjp/",
       "gdrive_folder": "https://drive.google.com/open?id=1XGSCp2Rr_Vjg2cP5NMBwye5XGD8TuvUI",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/cuAxu8xO1Vk/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/cuAxu8xO1Vk/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40al_dante_channel_DeelURgxPjp_Apple_Braided_Buns/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40al_dante_channel_DeelURgxPjp_Apple_Braided_Buns/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DeelURgxPjp.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DeelURgxPjp.mp4",
         "report_url": "reports/IG_@al_dante_channel_DeelURgxPjp_Apple_Braided_Buns.html",
@@ -19478,8 +19478,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DepzH7jxO0z/",
       "gdrive_folder": "https://drive.google.com/open?id=1i68maEcRW1KLqkACJyyhC00Fsw3vrPKd",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/agKcVlwxnBY/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/agKcVlwxnBY/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40jade.got.curious_DepzH7jxO0z_Nothing_in_these_shots_was_special._A_shadow/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40jade.got.curious_DepzH7jxO0z_Nothing_in_these_shots_was_special._A_shadow/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DepzH7jxO0z.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DepzH7jxO0z.mp4",
         "report_url": "reports/IG_@jade.got.curious_DepzH7jxO0z_Nothing_in_these_shots_was_special._A_shadow.html",
@@ -19561,8 +19561,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DeQYfOdpUdk/",
       "gdrive_folder": "https://drive.google.com/open?id=18hIIYFS2OmF8HthscKz0xe_EI6BCq7zP",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/B2AaF-z5e1c/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/B2AaF-z5e1c/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40bryanadamc_DeQYfOdpUdk_dreamin%E2%80%99_bout_ya_%F0%9F%8E%A5/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40bryanadamc_DeQYfOdpUdk_dreamin%E2%80%99_bout_ya_%F0%9F%8E%A5/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DeQYfOdpUdk.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DeQYfOdpUdk.mp4",
         "report_url": "reports/IG_@bryanadamc_DeQYfOdpUdk_dreamin’_bout_ya_🎥.html",
@@ -19642,8 +19642,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DeHtnziInQn/",
       "gdrive_folder": "https://drive.google.com/open?id=1MvDDsFXQpolrdiwk7BeC_nSVZbp4pkiK",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/qQu-yc2gt9I/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/qQu-yc2gt9I/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40georgepabaker_DeHtnziInQn_Simple_as_that/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40georgepabaker_DeHtnziInQn_Simple_as_that/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DeHtnziInQn.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DeHtnziInQn.mp4",
         "report_url": "reports/IG_@georgepabaker_DeHtnziInQn_Simple_as_that.html",
@@ -19751,8 +19751,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DejfEazN6QT/",
       "gdrive_folder": "https://drive.google.com/open?id=18_OlaYVq4Fg0IUlMEnFXnZ23ny_1sCb5",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/IolT8rak6EY/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/IolT8rak6EY/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40qfroost_DejfEazN6QT_don%E2%80%99t_get_me_wrong%2C_i_still_use_ai_for_my_cre/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40qfroost_DejfEazN6QT_don%E2%80%99t_get_me_wrong%2C_i_still_use_ai_for_my_cre/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DejfEazN6QT.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DejfEazN6QT.mp4",
         "report_url": "reports/IG_@qfroost_DejfEazN6QT_don’t_get_me_wrong,_i_still_use_ai_for_my_cre.html",
@@ -19834,8 +19834,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdHMQmrxQca/",
       "gdrive_folder": "https://drive.google.com/open?id=15nFaZR-6Iv11jtJ9NBup5dSa6EFtzQ7Q",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/PfneRb8VVzA/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/PfneRb8VVzA/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40al_dante_channel_DdHMQmrxQca_Potato_Croquets/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40al_dante_channel_DdHMQmrxQca_Potato_Croquets/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdHMQmrxQca.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdHMQmrxQca.mp4",
         "report_url": "reports/IG_@al_dante_channel_DdHMQmrxQca_Potato_Croquets.html",
@@ -19915,8 +19915,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DbtuUwvzi5c/",
       "gdrive_folder": "https://drive.google.com/open?id=1jgmCEYwAClgLSIDOJsRPoq8-HXW_1RV5",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Ya7dOydoLuY/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Ya7dOydoLuY/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40jigummmmm_DbtuUwvzi5c_%E2%80%9C%EA%B7%B8%EB%9E%98%EC%84%9C_%EA%B0%90%EC%84%B1%EB%A6%B4%EC%8A%A4_%EC%96%B4%EB%96%BB%EA%B2%8C_%EC%B0%8D%EB%8A%94_%EA%B1%B4%EB%8D%B0%E2%81%89%EF%B8%8F%E2%80%9D/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40jigummmmm_DbtuUwvzi5c_%E2%80%9C%EA%B7%B8%EB%9E%98%EC%84%9C_%EA%B0%90%EC%84%B1%EB%A6%B4%EC%8A%A4_%EC%96%B4%EB%96%BB%EA%B2%8C_%EC%B0%8D%EB%8A%94_%EA%B1%B4%EB%8D%B0%E2%81%89%EF%B8%8F%E2%80%9D/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DbtuUwvzi5c.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DbtuUwvzi5c.mp4",
         "report_url": "reports/IG_@jigummmmm_DbtuUwvzi5c_“그래서_감성릴스_어떻게_찍는_건데⁉️”.html",
@@ -19998,8 +19998,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Deb_OOxqZbl/",
       "gdrive_folder": "https://drive.google.com/open?id=1WZi-D0rpTUBQ5Mk3ouJ0xzGY4qEwB7VA",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/rVJ4zbC728s/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/rVJ4zbC728s/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40arturbr_Deb_OOxqZbl_Loop/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40arturbr_Deb_OOxqZbl_Loop/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Deb_OOxqZbl.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Deb_OOxqZbl.mp4",
         "report_url": "reports/IG_@arturbr_Deb_OOxqZbl_Loop.html",
@@ -20075,8 +20075,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DemoZWsuTjr/",
       "gdrive_folder": "https://drive.google.com/open?id=1lcqimbogxlcmHzK3yTFeHNBWJyrL-Y_l",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/ZKOxzBWJ-jk/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/ZKOxzBWJ-jk/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40framebygeorge_DemoZWsuTjr_October_but_cinematic%F0%9F%8D%82/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40framebygeorge_DemoZWsuTjr_October_but_cinematic%F0%9F%8D%82/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DemoZWsuTjr.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DemoZWsuTjr.mp4",
         "report_url": "reports/IG_@framebygeorge_DemoZWsuTjr_October_but_cinematic🍂.html",
@@ -20160,8 +20160,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DebgMp_SYGv/",
       "gdrive_folder": "https://drive.google.com/open?id=1SzI0eMkE9t1qtcPo7u2K-trqJP5agFuj",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/VlQZi24ZhK8/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/VlQZi24ZhK8/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40junko_livlog_DebgMp_SYGv_%E2%81%A1/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40junko_livlog_DebgMp_SYGv_%E2%81%A1/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DebgMp_SYGv.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DebgMp_SYGv.mp4",
         "report_url": "reports/IG_@junko_livlog_DebgMp_SYGv_⁡.html",
@@ -20245,8 +20245,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DeaMdF4RjPv/",
       "gdrive_folder": "https://drive.google.com/open?id=1XoXXlNLt9gAUr06xgH4nUnKLVbw2Eeso",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/psHuZQQ7d8o/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/psHuZQQ7d8o/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40yula_andrieieva_DeaMdF4RjPv_day_5_of_learning_cinematography%E2%80%A6/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40yula_andrieieva_DeaMdF4RjPv_day_5_of_learning_cinematography%E2%80%A6/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DeaMdF4RjPv.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DeaMdF4RjPv.mp4",
         "report_url": "reports/IG_@yula_andrieieva_DeaMdF4RjPv_day_5_of_learning_cinematography….html",
@@ -20330,8 +20330,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DeXSJttMxAv/",
       "gdrive_folder": "https://drive.google.com/open?id=1WTS14P2IHGuJn3e93aptqBWwYGRl4pqX",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/JMqU0lCra6w/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/JMqU0lCra6w/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40worldwithreece_DeXSJttMxAv_Shot_ideas_you_can_use_to_film_your_life/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40worldwithreece_DeXSJttMxAv_Shot_ideas_you_can_use_to_film_your_life/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DeXSJttMxAv.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DeXSJttMxAv.mp4",
         "report_url": "reports/IG_@worldwithreece_DeXSJttMxAv_Shot_ideas_you_can_use_to_film_your_life.html",
@@ -20409,8 +20409,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DeNRxHJPgse/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/8oIelIZi_4c/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/8oIelIZi_4c/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40medium.lady_DeNRxHJPgse_No_shade_no_shame%2C_please_put_down_your_phone/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40medium.lady_DeNRxHJPgse_No_shade_no_shame%2C_please_put_down_your_phone/shot_02_mid.webp",
         "video_url": "https://media.fedu.vn/videos/8oIelIZi_4c",
         "video_url_original": "https://media.fedu.vn/videos/8oIelIZi_4c",
         "report_url": "reports/IG_@medium.lady_DeNRxHJPgse_No_shade_no_shame,_please_put_down_your_phone.html",
@@ -20482,8 +20482,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dd5zh4sqpuA/",
       "gdrive_folder": "https://drive.google.com/open?id=1uwaTERrxceixE8L-M3ukHf8tBOcItSXn",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/fiVSNkLMCeU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/fiVSNkLMCeU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40khaochobtiew6_Dd5zh4sqpuA_%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A7%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%94%E0%B8%B2%E0%B8%A7%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B8%A7_%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A_One_Day_Trip/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40khaochobtiew6_Dd5zh4sqpuA_%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A7%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%94%E0%B8%B2%E0%B8%A7%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B8%A7_%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A_One_Day_Trip/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Dd5zh4sqpuA.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Dd5zh4sqpuA.mp4",
         "report_url": "reports/IG_@khaochobtiew6_Dd5zh4sqpuA_เที่ยวเชียงดาวคนเดียว_ฉบับ_One_Day_Trip.html",
@@ -20560,8 +20560,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/ulanzi/",
       "gdrive_folder": "https://drive.google.com/open?id=1xfcsqZxqYY7ED2wYgkFdgkrU8e4j5aBE",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/6ZJCIaLnBro/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/6ZJCIaLnBro/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40ulanzi_opMhu_%C4%90%E1%BA%BF_%C4%90%E1%BB%A1_%C4%90i%E1%BB%87n_Tho%E1%BA%A1i_Nh%C3%B4m_G%E1%BA%ADp_%C4%90%C6%B0%E1%BB%A3c_%C4%90a_N%C4%83ng_C%C3%B3_T%C3%ADn/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40ulanzi_opMhu_%C4%90%E1%BA%BF_%C4%90%E1%BB%A1_%C4%90i%E1%BB%87n_Tho%E1%BA%A1i_Nh%C3%B4m_G%E1%BA%ADp_%C4%90%C6%B0%E1%BB%A3c_%C4%90a_N%C4%83ng_C%C3%B3_T%C3%ADn/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/opMhu.mp4",
         "video_url_original": "https://media.fedu.vn/videos/opMhu.mp4",
         "report_url": "reports/IG_@ulanzi_opMhu_Đế_Đỡ_Điện_Thoại_Nhôm_Gập_Được_Đa_Năng_Có_Tín.html",
@@ -20638,8 +20638,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdxIiI-C4KI/",
       "gdrive_folder": "https://drive.google.com/open?id=17KRXRysfrb2EL1Xy6GyDuVN7iD0oLZkF",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/vLV1ygMy-HM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/vLV1ygMy-HM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40pablogalafat_DdxIiI-C4KI_Var%C3%ADa_los_planos/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40pablogalafat_DdxIiI-C4KI_Var%C3%ADa_los_planos/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdxIiI-C4KI.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdxIiI-C4KI.mp4",
         "report_url": "reports/IG_@pablogalafat_DdxIiI-C4KI_Varía_los_planos.html",
@@ -20716,8 +20716,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dd_sDyfMRjd/",
       "gdrive_folder": "https://drive.google.com/open?id=1wQxMHyCl_PoRV9wBF98ym19KVnct95ev",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/hY0YiMinW0I/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/hY0YiMinW0I/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40sheratonsaigon_Dd_sDyfMRjd_Saigon%E2%80%99s_best-kept_luxury_secret_%F0%9F%91%80/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40sheratonsaigon_Dd_sDyfMRjd_Saigon%E2%80%99s_best-kept_luxury_secret_%F0%9F%91%80/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Dd_sDyfMRjd.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Dd_sDyfMRjd.mp4",
         "report_url": "reports/IG_@sheratonsaigon_Dd_sDyfMRjd_Saigon’s_best-kept_luxury_secret_👀.html",
@@ -20793,8 +20793,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dd8gb9ss84q/",
       "gdrive_folder": "https://drive.google.com/open?id=1YbFFfx3JEpaRY9ZqiliNyXUyBuzoysQ8",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/K_ilfe2vmAw/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/K_ilfe2vmAw/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40turkishairlines_Dd8gb9ss84q_A_timeless_destination_where_two_continents_c/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40turkishairlines_Dd8gb9ss84q_A_timeless_destination_where_two_continents_c/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Dd8gb9ss84q.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Dd8gb9ss84q.mp4",
         "report_url": "reports/IG_@turkishairlines_Dd8gb9ss84q_A_timeless_destination_where_two_continents_c.html",
@@ -20868,8 +20868,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdGa4hxzlJi/",
       "gdrive_folder": "https://drive.google.com/open?id=1_XocUdQOznz8oNJLkkle6Tgja3ZHWxU8",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/IAhheB7UXp8/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/IAhheB7UXp8/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40itsbybrandon_DdGa4hxzlJi_Paradigme_le_parfum_by_%40pradabeauty/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40itsbybrandon_DdGa4hxzlJi_Paradigme_le_parfum_by_%40pradabeauty/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdGa4hxzlJi.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdGa4hxzlJi.mp4",
         "report_url": "reports/IG_@itsbybrandon_DdGa4hxzlJi_Paradigme_le_parfum_by_@pradabeauty.html",
@@ -20933,8 +20933,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dd1A6GRz1QN/",
       "gdrive_folder": "https://drive.google.com/open?id=1vOfo_SFSb4CnuDi49bfJAom-Ur6-kW40",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/QxucOHjDcLI/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/QxucOHjDcLI/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40hana.konichiwa_Dd1A6GRz1QN_A_slow_day_between_sunshine_and_rain_%F0%9F%8D%83%F0%9F%8C%A6%EF%B8%8F/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40hana.konichiwa_Dd1A6GRz1QN_A_slow_day_between_sunshine_and_rain_%F0%9F%8D%83%F0%9F%8C%A6%EF%B8%8F/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Dd1A6GRz1QN.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Dd1A6GRz1QN.mp4",
         "report_url": "reports/IG_@hana.konichiwa_Dd1A6GRz1QN_A_slow_day_between_sunshine_and_rain_🍃🌦️.html",
@@ -21010,8 +21010,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dd08G0PBtKk/",
       "gdrive_folder": "https://drive.google.com/open?id=1fyVdCFd_6UO-daWKjFMRjkQXkWjaFCie",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/XHDlVTpv7Io/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/XHDlVTpv7Io/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40kfconcept_Dd08G0PBtKk_5_Creative_Ways_to_Use_a_Magic_Arm_%F0%9F%91%80/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40kfconcept_Dd08G0PBtKk_5_Creative_Ways_to_Use_a_Magic_Arm_%F0%9F%91%80/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Dd08G0PBtKk.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Dd08G0PBtKk.mp4",
         "report_url": "reports/IG_@kfconcept_Dd08G0PBtKk_5_Creative_Ways_to_Use_a_Magic_Arm_👀.html",
@@ -21085,8 +21085,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/ulanzi/",
       "gdrive_folder": "https://drive.google.com/open?id=1fl62ubttCgd7PIq2mxGVcQruaCCGH7S_",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/sLuhZ01D3e8/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/sLuhZ01D3e8/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40ulanzi_oSaTN_Tripod_%26_G%E1%BA%ADy_Selfie_T%E1%BB%B1_%C4%90%E1%BB%99ng_MT86%2C_Cao_1.52m_4/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40ulanzi_oSaTN_Tripod_%26_G%E1%BA%ADy_Selfie_T%E1%BB%B1_%C4%90%E1%BB%99ng_MT86%2C_Cao_1.52m_4/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/oSaTN.mp4",
         "video_url_original": "https://media.fedu.vn/videos/oSaTN.mp4",
         "report_url": "reports/IG_@ulanzi_oSaTN_Tripod_&_Gậy_Selfie_Tự_Động_MT86,_Cao_1.52m_4.html",
@@ -21163,8 +21163,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/ulanzi/",
       "gdrive_folder": "https://drive.google.com/open?id=1Y3ujEAuM1abKPYALopAbpU9Jq9eGiYKi",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/wbRlOKO71Ws/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/wbRlOKO71Ws/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40ulanzi_oSa57_Ch%C3%A2n_%C4%90%E1%BA%BF_M%C3%A1y_%E1%BA%A2nh_Nh%E1%BA%B9_v%C3%A0_%C4%90a_N%C4%83ng/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40ulanzi_oSa57_Ch%C3%A2n_%C4%90%E1%BA%BF_M%C3%A1y_%E1%BA%A2nh_Nh%E1%BA%B9_v%C3%A0_%C4%90a_N%C4%83ng/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/oSa57.mp4",
         "video_url_original": "https://media.fedu.vn/videos/oSa57.mp4",
         "report_url": "reports/IG_@ulanzi_oSa57_Chân_Đế_Máy_Ảnh_Nhẹ_và_Đa_Năng.html",
@@ -21241,8 +21241,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DbDAdZShiS9/",
       "gdrive_folder": "https://drive.google.com/open?id=1Cjm9sRyI88sb0MWtS663qdhBftwoEI2w",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/eAD2xfh7q7M/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/eAD2xfh7q7M/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40fiveseven.idn_DbDAdZShiS9_Crispy_outside._Tender_inside/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40fiveseven.idn_DbDAdZShiS9_Crispy_outside._Tender_inside/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DbDAdZShiS9.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DbDAdZShiS9.mp4",
         "report_url": "reports/IG_@fiveseven.idn_DbDAdZShiS9_Crispy_outside._Tender_inside.html",
@@ -21318,8 +21318,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdT9nr_o_SP/",
       "gdrive_folder": "https://drive.google.com/open?id=121Ucux2VwHoHXQDEwrOrmBM-lwAhvWdS",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/lWy9YUeTwSI/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/lWy9YUeTwSI/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40page_vrn_DdT9nr_o_SP_%D0%9A%D0%B0%D0%BA%D0%B8%D0%BC_%D0%B1%D1%8B_%D0%BD%D0%B8_%D0%B1%D1%8B%D0%BB_%D0%B2%D0%B0%D1%88_%D0%B7%D0%B0%D0%B2%D1%82%D1%80%D0%B0%D0%BA%2C_%D0%B2_P%2BAGE_%D0%BE%D0%BD_%D0%B1%D1%83%D0%B4%D0%B5%D1%82/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40page_vrn_DdT9nr_o_SP_%D0%9A%D0%B0%D0%BA%D0%B8%D0%BC_%D0%B1%D1%8B_%D0%BD%D0%B8_%D0%B1%D1%8B%D0%BB_%D0%B2%D0%B0%D1%88_%D0%B7%D0%B0%D0%B2%D1%82%D1%80%D0%B0%D0%BA%2C_%D0%B2_P%2BAGE_%D0%BE%D0%BD_%D0%B1%D1%83%D0%B4%D0%B5%D1%82/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdT9nr_o_SP.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdT9nr_o_SP.mp4",
         "report_url": "reports/IG_@page_vrn_DdT9nr_o_SP_Каким_бы_ни_был_ваш_завтрак,_в_P+AGE_он_будет.html",
@@ -21393,8 +21393,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dc0iEdiuYZ-/",
       "gdrive_folder": "https://drive.google.com/open?id=14jZqD0bo7o1vrrEX-TlNU52h_9oVt3OQ",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/kpCfb4kchSM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/kpCfb4kchSM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40ecuator_cafe_Dc0iEdiuYZ-_Exist%C4%83_pauze_de_cafea_%C8%99i_exist%C4%83_momente_%C3%AEn_ca/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40ecuator_cafe_Dc0iEdiuYZ-_Exist%C4%83_pauze_de_cafea_%C8%99i_exist%C4%83_momente_%C3%AEn_ca/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Dc0iEdiuYZ-.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Dc0iEdiuYZ-.mp4",
         "report_url": "reports/IG_@ecuator_cafe_Dc0iEdiuYZ-_Există_pauze_de_cafea_și_există_momente_în_ca.html",
@@ -21471,8 +21471,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/ulanzi/",
       "gdrive_folder": "https://drive.google.com/open?id=1LwBMuvrx5NJ4WaH-ksXAk2AI37qsQaNT",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/ocj57rzJ84A/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/ocj57rzJ84A/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40ulanzi_ohBhc_G%E1%BA%ADy_T%E1%BB%B1_S%C6%B0%E1%BB%9Bng_Ulanzi_MT85_C%C3%B3_%C4%90%C3%A8n_Pin_Nh%E1%BB%8F_v%C3%A0_Ch/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40ulanzi_ohBhc_G%E1%BA%ADy_T%E1%BB%B1_S%C6%B0%E1%BB%9Bng_Ulanzi_MT85_C%C3%B3_%C4%90%C3%A8n_Pin_Nh%E1%BB%8F_v%C3%A0_Ch/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/ohBhc.mp4",
         "video_url_original": "https://media.fedu.vn/videos/ohBhc.mp4",
         "report_url": "reports/IG_@ulanzi_ohBhc_Gậy_Tự_Sướng_Ulanzi_MT85_Có_Đèn_Pin_Nhỏ_và_Ch.html",
@@ -21546,8 +21546,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/ulanzi/",
       "gdrive_folder": "https://drive.google.com/open?id=1wvlGnqucbJJMguvRsIakAt9vwwUb-Gv3",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/vpDgBQDV9XE/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/vpDgBQDV9XE/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40ulanzi_ohxID_G%E1%BA%ADy_T%E1%BB%B1_S%C6%B0%E1%BB%9Bng_C%C3%B3_T%E1%BB%AB_T%C3%ADnh_Cho_Vlogging_T%C6%B0%C6%A1ng_Th/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40ulanzi_ohxID_G%E1%BA%ADy_T%E1%BB%B1_S%C6%B0%E1%BB%9Bng_C%C3%B3_T%E1%BB%AB_T%C3%ADnh_Cho_Vlogging_T%C6%B0%C6%A1ng_Th/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/ohxID.mp4",
         "video_url_original": "https://media.fedu.vn/videos/ohxID.mp4",
         "report_url": "reports/IG_@ulanzi_ohxID_Gậy_Tự_Sướng_Có_Từ_Tính_Cho_Vlogging_Tương_Th.html",
@@ -21621,8 +21621,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/Chibuzor_Ossai/",
       "gdrive_folder": "https://drive.google.com/open?id=1CNnLeiXJaNlkwwcnwWipR5ttQpAsqPIh",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/7IrXx3J9ens/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/7IrXx3J9ens/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40Chibuzor_Ossai_DdRGI36Aj0X_Carousel_Analysis/slide_01_mid.jpg",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Chibuzor_Ossai_DdRGI36Aj0X_Carousel_Analysis/slide_03_mid.jpg",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@Chibuzor_Ossai_DdRGI36Aj0X_Carousel_Analysis.html",
@@ -21698,8 +21698,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Ddga9BDzenm/",
       "gdrive_folder": "https://drive.google.com/open?id=1kbyWWOFSA450bGpxr-VkkpNSuAu12Lc_",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/rMANbHwCYW4/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/rMANbHwCYW4/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40dwslestari_Ddga9BDzenm_buat_yang_sering_nanyain_font_yang_aku_pakai%2C/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40dwslestari_Ddga9BDzenm_buat_yang_sering_nanyain_font_yang_aku_pakai%2C/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Ddga9BDzenm.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Ddga9BDzenm.mp4",
         "report_url": "reports/IG_@dwslestari_Ddga9BDzenm_buat_yang_sering_nanyain_font_yang_aku_pakai,.html",
@@ -21773,8 +21773,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DeEiCwlhMwT/",
       "gdrive_folder": "https://drive.google.com/open?id=122n7DXJRLb7-vZmxG7X7ZU24EKGJHx72",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/O-BMQ_zLDP4/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/O-BMQ_zLDP4/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40debyauliaa_DeEiCwlhMwT_Sudut_Vietnam_dan_warna_warninya_%F0%9F%A5%B0%E2%9C%A8/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40debyauliaa_DeEiCwlhMwT_Sudut_Vietnam_dan_warna_warninya_%F0%9F%A5%B0%E2%9C%A8/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DeEiCwlhMwT.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DeEiCwlhMwT.mp4",
         "report_url": "reports/IG_@debyauliaa_DeEiCwlhMwT_Sudut_Vietnam_dan_warna_warninya_🥰✨.html",
@@ -21848,8 +21848,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Ddfa3zCu3kj/",
       "gdrive_folder": "https://drive.google.com/open?id=1BUZMbHm8ZliOOhauokKC-qEMr2N2xtgy",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Ed7rzh938ow/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Ed7rzh938ow/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40by.bennnj_Ddfa3zCu3kj_Making_cinematic_videos_on_my_Sony_a6400_with/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40by.bennnj_Ddfa3zCu3kj_Making_cinematic_videos_on_my_Sony_a6400_with/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Ddfa3zCu3kj.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Ddfa3zCu3kj.mp4",
         "report_url": "reports/IG_@by.bennnj_Ddfa3zCu3kj_Making_cinematic_videos_on_my_Sony_a6400_with.html",
@@ -21923,8 +21923,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/100033115395865/",
       "gdrive_folder": "https://drive.google.com/open?id=1e5W8aloIBjoMQz7u9FRfBFCibZg4DdTx",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Q7UvgJmSu0Y/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Q7UvgJmSu0Y/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40100033115395865_2304710183702297_Video/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40100033115395865_2304710183702297_Video/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/2304710183702297.mp4",
         "video_url_original": "https://media.fedu.vn/videos/2304710183702297.mp4",
         "report_url": "reports/IG_@100033115395865_2304710183702297_Video.html",
@@ -21996,8 +21996,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcwPu99sDKI/",
       "gdrive_folder": "https://drive.google.com/open?id=1X3z2SO0M-lGX8YK6eiutTSOrf6GWxQVw",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/4pgkHrYun9A/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/4pgkHrYun9A/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40iamaayushswamy_DcwPu99sDKI_how_to_yap_on_camera/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40iamaayushswamy_DcwPu99sDKI_how_to_yap_on_camera/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1Gy3KBWKJnlioRux8HEazbGr7fIlpzjgP&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1Gy3KBWKJnlioRux8HEazbGr7fIlpzjgP&export=download",
         "report_url": "reports/IG_@iamaayushswamy_DcwPu99sDKI_how_to_yap_on_camera.html",
@@ -22065,8 +22065,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/nNkE1fK9eQs/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/qMtvhc2dXeg/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/qMtvhc2dXeg/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40MasterClass_nNkE1fK9eQs_Coach_K_Teaches_Values-Driven_Leadership_Offi/shot_02_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40MasterClass_nNkE1fK9eQs_Coach_K_Teaches_Values-Driven_Leadership_Offi/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/nNkE1fK9eQs.mp4",
         "video_url_original": "https://media.fedu.vn/videos/nNkE1fK9eQs.mp4",
         "report_url": "reports/IG_@MasterClass_nNkE1fK9eQs_Coach_K_Teaches_Values-Driven_Leadership_Offi.html",
@@ -22134,8 +22134,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/UOAgJxrGKzk/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/kRuvO58lS1M/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/kRuvO58lS1M/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40MasterClass_UOAgJxrGKzk_Make_the_Markets_Work_for_You_With_Ray_Dalio/shot_02_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40MasterClass_UOAgJxrGKzk_Make_the_Markets_Work_for_You_With_Ray_Dalio/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/UOAgJxrGKzk.mp4",
         "video_url_original": "https://media.fedu.vn/videos/UOAgJxrGKzk.mp4",
         "report_url": "reports/IG_@MasterClass_UOAgJxrGKzk_Make_the_Markets_Work_for_You_With_Ray_Dalio.html",
@@ -22203,8 +22203,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/TheConflictPlaybook/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/FTGf1HIsPTE/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/FTGf1HIsPTE/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40local_creator_uU8uPchm7is_uU8uPchm7is/shot_02_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40local_creator_uU8uPchm7is_uU8uPchm7is/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/creator.mp4",
         "video_url_original": "https://media.fedu.vn/videos/creator.mp4",
         "report_url": "reports/IG_@local_creator_uU8uPchm7is_uU8uPchm7is.html",
@@ -22278,8 +22278,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/q8rX4GUZSsU/",
       "gdrive_folder": "https://drive.google.com/open?id=1urerNxGpW_QtVgdvQcwyTgYn3AdEHzsr",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/JR5-DWov8Uc/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/JR5-DWov8Uc/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40MasterClass_q8rX4GUZSsU_Chris_Voss_Teaches_the_Art_of_Negotiation_Off/shot_02_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40MasterClass_q8rX4GUZSsU_Chris_Voss_Teaches_the_Art_of_Negotiation_Off/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/q8rX4GUZSsU.mp4",
         "video_url_original": "https://media.fedu.vn/videos/q8rX4GUZSsU.mp4",
         "report_url": "reports/IG_@MasterClass_q8rX4GUZSsU_Chris_Voss_Teaches_the_Art_of_Negotiation_Off.html",
@@ -22351,8 +22351,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/vw77HWoTdoA/",
       "gdrive_folder": "https://drive.google.com/open?id=1VNjqMlpogvSqEEcH40UAjL81VcP-fsg1",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/03aPyz0nToA/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/03aPyz0nToA/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40MasterClass_vw77HWoTdoA_Business_Rebels_Turn_Buyers_Into_Believers_wi/shot_02_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40MasterClass_vw77HWoTdoA_Business_Rebels_Turn_Buyers_Into_Believers_wi/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/vw77HWoTdoA.mp4",
         "video_url_original": "https://media.fedu.vn/videos/vw77HWoTdoA.mp4",
         "report_url": "reports/IG_@MasterClass_vw77HWoTdoA_Business_Rebels_Turn_Buyers_Into_Believers_wi.html",
@@ -22426,8 +22426,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/MasterClass/",
       "gdrive_folder": "https://drive.google.com/open?id=1AkPXeX_AOvwx8LYw3CpNXiay6jRJtHTh",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/w0hkHnV5ysU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/w0hkHnV5ysU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40local_creator_Introducing%EF%BC%9A_MasterClass_Certificates_%5B6nDfNU_Introducing%EF%BC%9A_MasterClass_Certificates_%5B6nDfNU/shot_02_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40local_creator_Introducing%EF%BC%9A_MasterClass_Certificates_%5B6nDfNU_Introducing%EF%BC%9A_MasterClass_Certificates_%5B6nDfNU/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Introducing%EF%BC%9A_MasterClass_Certificates_%5B6nDfNU.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Introducing%EF%BC%9A_MasterClass_Certificates_%5B6nDfNU.mp4",
         "report_url": "reports/IG_@local_creator_Introducing：_MasterClass_Certificates_[6nDfNU_Introducing：_MasterClass_Certificates_[6nDfNU.html",
@@ -22499,8 +22499,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dah5Tp8oji1/",
       "gdrive_folder": "https://drive.google.com/open?id=1JrrZCbipHd48EvYjCLNx8_kOxn0MC_KC",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Vi1V1d50qtA/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Vi1V1d50qtA/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40shogentle_Dah5Tp8oji1_The_Sound_Transition_Thing_That_Makes_Cuts_Fe/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40shogentle_Dah5Tp8oji1_The_Sound_Transition_Thing_That_Makes_Cuts_Fe/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Dah5Tp8oji1.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Dah5Tp8oji1.mp4",
         "report_url": "reports/IG_@shogentle_Dah5Tp8oji1_The_Sound_Transition_Thing_That_Makes_Cuts_Fe.html",
@@ -22574,8 +22574,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Db1jadggnGA/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/iqOrd8jL9xM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/iqOrd8jL9xM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40taimoorm_Db1jadggnGA_Vibe_coding_is_the_future/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40taimoorm_Db1jadggnGA_Vibe_coding_is_the_future/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Db1jadggnGA.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Db1jadggnGA.mp4",
         "report_url": "reports/IG_@taimoorm_Db1jadggnGA_Vibe_coding_is_the_future.html",
@@ -22649,8 +22649,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DbbVPaTsaun/",
       "gdrive_folder": "https://drive.google.com/open?id=18IupHiZVPWV55H7cc-yODrPu0bsB4MuC",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/IXRWnIihCAQ/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/IXRWnIihCAQ/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40corentinhuard_DbbVPaTsaun_The_Age_of_Distraction/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40corentinhuard_DbbVPaTsaun_The_Age_of_Distraction/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DbbVPaTsaun.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DbbVPaTsaun.mp4",
         "report_url": "reports/IG_@corentinhuard_DbbVPaTsaun_The_Age_of_Distraction.html",
@@ -22722,8 +22722,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dd6kWLjxNQJ/",
       "gdrive_folder": "https://drive.google.com/open?id=1pxLq2jG-jptnIdoDBuPWjAHDZSMNSNAx",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/h0IVbNmr66M/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/h0IVbNmr66M/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40anatta.ha_Dd6kWLjxNQJ_solo_date_to_the_bookstore_%F0%9F%98%97/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40anatta.ha_Dd6kWLjxNQJ_solo_date_to_the_bookstore_%F0%9F%98%97/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Dd6kWLjxNQJ.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Dd6kWLjxNQJ.mp4",
         "report_url": "reports/IG_@anatta.ha_Dd6kWLjxNQJ_solo_date_to_the_bookstore_😗.html",
@@ -22797,8 +22797,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Ddac5QTtTFH/",
       "gdrive_folder": "https://drive.google.com/open?id=1kUr1gMlPH0YyxiOjFaT555sTlfE0W12s",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/dMZtkjhAyxs/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/dMZtkjhAyxs/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40aleexsea_Ddac5QTtTFH_Making_memories_and_editing_videos._New_vlog/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40aleexsea_Ddac5QTtTFH_Making_memories_and_editing_videos._New_vlog/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Ddac5QTtTFH.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Ddac5QTtTFH.mp4",
         "report_url": "reports/IG_@aleexsea_Ddac5QTtTFH_Making_memories_and_editing_videos._New_vlog.html",
@@ -22872,8 +22872,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcSXWp_O1JQ/",
       "gdrive_folder": "https://drive.google.com/open?id=1-l_dIjh6cZGRLpkNMv6mpJzR-LXIGTSK",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/6cXYodt7BHI/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/6cXYodt7BHI/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40therealmarcozavala_DcSXWp_O1JQ_Comment_%E2%80%9Cshot%E2%80%9D_for_a_list_of_10/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40therealmarcozavala_DcSXWp_O1JQ_Comment_%E2%80%9Cshot%E2%80%9D_for_a_list_of_10/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DcSXWp_O1JQ.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DcSXWp_O1JQ.mp4",
         "report_url": "reports/IG_@therealmarcozavala_DcSXWp_O1JQ_Comment_“shot”_for_a_list_of_10.html",
@@ -22950,8 +22950,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dd4L578RNhz/",
       "gdrive_folder": "https://drive.google.com/open?id=1uyrx5keUl2v-4nwGQXuBDL5p30kX4y5a",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/q5DWt43lEfo/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/q5DWt43lEfo/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mendozallopis_Dd4L578RNhz_The_Assembling/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mendozallopis_Dd4L578RNhz_The_Assembling/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Dd4L578RNhz.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Dd4L578RNhz.mp4",
         "report_url": "reports/IG_@mendozallopis_Dd4L578RNhz_The_Assembling.html",
@@ -23023,8 +23023,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdUK7JNtjGG/",
       "gdrive_folder": "https://drive.google.com/open?id=1npvD9PD_XcF29kfKYFQlYP3jFbfz9_zd",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/_dAnkolItkY/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/_dAnkolItkY/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40austinwhite711_DdUK7JNtjGG_is_this_%E2%80%9Callowed%E2%80%9D_%F0%9F%A4%B7%F0%9F%8F%BB%E2%80%8D%E2%99%82%EF%B8%8F/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40austinwhite711_DdUK7JNtjGG_is_this_%E2%80%9Callowed%E2%80%9D_%F0%9F%A4%B7%F0%9F%8F%BB%E2%80%8D%E2%99%82%EF%B8%8F/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdUK7JNtjGG.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdUK7JNtjGG.mp4",
         "report_url": "reports/IG_@austinwhite711_DdUK7JNtjGG_is_this_“allowed”_🤷🏻‍♂️.html",
@@ -23098,8 +23098,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdwxosERt7n/",
       "gdrive_folder": "https://drive.google.com/open?id=13IG0wJyf9fn_OfT-5xefar1Vrpwly6Ue",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/fedr6x8RGuI/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/fedr6x8RGuI/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40sametxhunter_DdwxosERt7n_It%E2%80%99s_Now_or_Never/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40sametxhunter_DdwxosERt7n_It%E2%80%99s_Now_or_Never/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdwxosERt7n.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdwxosERt7n.mp4",
         "report_url": "reports/IG_@sametxhunter_DdwxosERt7n_It’s_Now_or_Never.html",
@@ -23171,8 +23171,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DduU6THJQ8y/",
       "gdrive_folder": "https://drive.google.com/open?id=1Wy867kfUetobBstiBdby-tdGzqcAhOlu",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/c9Lwac8Lk60/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/c9Lwac8Lk60/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40nouince_DduU6THJQ8y_O_que_traz_mais_autoridade_%F0%9F%91%80/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40nouince_DduU6THJQ8y_O_que_traz_mais_autoridade_%F0%9F%91%80/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DduU6THJQ8y.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DduU6THJQ8y.mp4",
         "report_url": "reports/IG_@nouince_DduU6THJQ8y_O_que_traz_mais_autoridade_👀.html",
@@ -23246,8 +23246,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdsodC0hSmZ/",
       "gdrive_folder": "https://drive.google.com/open?id=1eL2BQyOGvKffMN1c1Xz4Cqq3dSrOOv9Q",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/SC6L4jNgbGY/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/SC6L4jNgbGY/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40ajit_rathore886_DdsodC0hSmZ_Static_Shots%F0%9F%94%A5%F0%9F%93%BD%EF%B8%8F/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40ajit_rathore886_DdsodC0hSmZ_Static_Shots%F0%9F%94%A5%F0%9F%93%BD%EF%B8%8F/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdsodC0hSmZ.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdsodC0hSmZ.mp4",
         "report_url": "reports/IG_@ajit_rathore886_DdsodC0hSmZ_Static_Shots🔥📽️.html",
@@ -23323,8 +23323,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/alexmegino/",
       "gdrive_folder": "https://drive.google.com/open?id=1XRNo3e6pNubqB-3XC18ed-xIkIiba9Yu",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/aIR9V1o4JI0/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/aIR9V1o4JI0/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40alexmegino_DdzHC1ljMjk_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40alexmegino_DdzHC1ljMjk_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@alexmegino_DdzHC1ljMjk_Carousel_Analysis.html",
@@ -23401,8 +23401,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/ulanzi/",
       "gdrive_folder": "https://drive.google.com/open?id=17y2tpde8wLwSgWpQCU-7gKwRYwv36UTI",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/e2VcSltcofU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/e2VcSltcofU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40ulanzi_ohxID_MagSafe_Compatible_Selfie_Stick_Tripod_Produc/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40ulanzi_ohxID_MagSafe_Compatible_Selfie_Stick_Tripod_Produc/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/ohxID.mp4",
         "video_url_original": "https://media.fedu.vn/videos/ohxID.mp4",
         "report_url": "reports/IG_@ulanzi_ohxID_MagSafe_Compatible_Selfie_Stick_Tripod_Produc.html",
@@ -23474,8 +23474,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdZb-x1OuDw/",
       "gdrive_folder": "https://drive.google.com/open?id=1lz1ircSwfjzwzRwUsy12kCogNKGvr0mt",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/eQDGFnbVraU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/eQDGFnbVraU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40framebygeorge_DdZb-x1OuDw_Day_20_learning_cinematography/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40framebygeorge_DdZb-x1OuDw_Day_20_learning_cinematography/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdZb-x1OuDw.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdZb-x1OuDw.mp4",
         "report_url": "reports/IG_@framebygeorge_DdZb-x1OuDw_Day_20_learning_cinematography.html",
@@ -23547,8 +23547,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdW1eYoO7Nb/",
       "gdrive_folder": "https://drive.google.com/open?id=1NTRTilyCE3_FP8kb5Aflnwg-RNVCc7Hc",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/LW8Lr6qycEE/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/LW8Lr6qycEE/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40framebygeorge_DdW1eYoO7Nb_Day_19_learning_cinematography/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40framebygeorge_DdW1eYoO7Nb_Day_19_learning_cinematography/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdW1eYoO7Nb.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdW1eYoO7Nb.mp4",
         "report_url": "reports/IG_@framebygeorge_DdW1eYoO7Nb_Day_19_learning_cinematography.html",
@@ -23620,8 +23620,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdejCP_tg7G/",
       "gdrive_folder": "https://drive.google.com/open?id=1_55gHhhZEFtW15e1So3KBR_4URTIkEld",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Z4Il9f4_4Ps/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Z4Il9f4_4Ps/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40framebygeorge_DdejCP_tg7G_Day_22_learning_cinematography/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40framebygeorge_DdejCP_tg7G_Day_22_learning_cinematography/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdejCP_tg7G.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdejCP_tg7G.mp4",
         "report_url": "reports/IG_@framebygeorge_DdejCP_tg7G_Day_22_learning_cinematography.html",
@@ -23693,8 +23693,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcwVaP0Of8D/",
       "gdrive_folder": "https://drive.google.com/open?id=1DOjAo5ZR9G1Wl_Z6DDu6sNl7Qbt97kSR",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/pfeRnq12Btw/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/pfeRnq12Btw/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40framebygeorge_DcwVaP0Of8D_Day_5_learning_cinematography/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40framebygeorge_DcwVaP0Of8D_Day_5_learning_cinematography/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DcwVaP0Of8D.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DcwVaP0Of8D.mp4",
         "report_url": "reports/IG_@framebygeorge_DcwVaP0Of8D_Day_5_learning_cinematography.html",
@@ -23766,8 +23766,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdMh8uRukGJ/",
       "gdrive_folder": "https://drive.google.com/open?id=1JSyWXdo19Jo4A4ndDboBAyFrz_v3c7JD",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/A4ypFnTyy0M/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/A4ypFnTyy0M/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40framebygeorge_DdMh8uRukGJ_Day_16_learning_cinematography/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40framebygeorge_DdMh8uRukGJ_Day_16_learning_cinematography/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdMh8uRukGJ.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdMh8uRukGJ.mp4",
         "report_url": "reports/IG_@framebygeorge_DdMh8uRukGJ_Day_16_learning_cinematography.html",
@@ -23839,8 +23839,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdPQJLvulmd/",
       "gdrive_folder": "https://drive.google.com/open?id=10XajVkentv46mXLHUEbmQjW0FMgBbFEo",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/0APEJfI-0ac/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/0APEJfI-0ac/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40framebygeorge_DdPQJLvulmd_Day_17_learning_cinematography/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40framebygeorge_DdPQJLvulmd_Day_17_learning_cinematography/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdPQJLvulmd.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdPQJLvulmd.mp4",
         "report_url": "reports/IG_@framebygeorge_DdPQJLvulmd_Day_17_learning_cinematography.html",
@@ -23912,8 +23912,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdcH-N-ONJw/",
       "gdrive_folder": "https://drive.google.com/open?id=1yk4wFncaPLdsSvNHlNxbRbrNocNvYT3-",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/SBBGhDIIs5g/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/SBBGhDIIs5g/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40framebygeorge_DdcH-N-ONJw_Day_21_learning_cinematography/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40framebygeorge_DdcH-N-ONJw_Day_21_learning_cinematography/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdcH-N-ONJw.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdcH-N-ONJw.mp4",
         "report_url": "reports/IG_@framebygeorge_DdcH-N-ONJw_Day_21_learning_cinematography.html",
@@ -23985,8 +23985,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdhHCL6OOfK/",
       "gdrive_folder": "https://drive.google.com/open?id=1IFg_OKI7kUOt-ly3c9kHmvTi05aTQAkO",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/b0mTl_HsdYk/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/b0mTl_HsdYk/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40framebygeorge_DdhHCL6OOfK_Day_23_learning_cinematography/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40framebygeorge_DdhHCL6OOfK_Day_23_learning_cinematography/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdhHCL6OOfK.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdhHCL6OOfK.mp4",
         "report_url": "reports/IG_@framebygeorge_DdhHCL6OOfK_Day_23_learning_cinematography.html",
@@ -24058,8 +24058,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdjxG1Hu8P6/",
       "gdrive_folder": "https://drive.google.com/open?id=1jUMmD4k4pIklvJPWWiCfRx0ZidgMiM65",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/3K2d7oEhiTY/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/3K2d7oEhiTY/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40framebygeorge_DdjxG1Hu8P6_Day_24_learning_cinematography/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40framebygeorge_DdjxG1Hu8P6_Day_24_learning_cinematography/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdjxG1Hu8P6.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdjxG1Hu8P6.mp4",
         "report_url": "reports/IG_@framebygeorge_DdjxG1Hu8P6_Day_24_learning_cinematography.html",
@@ -24131,8 +24131,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdgqYzZM67T/",
       "gdrive_folder": "https://drive.google.com/open?id=1gHfcuXLxNrWlpg6JewI95liPvBzQfXr3",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/CGHS-gGSNJQ/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/CGHS-gGSNJQ/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40iz_hxn_DdgqYzZM67T_How_we_pull_up_in_Smart_Style_%F0%9F%95%B6%EF%B8%8F_%23fitcheck_%23l/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40iz_hxn_DdgqYzZM67T_How_we_pull_up_in_Smart_Style_%F0%9F%95%B6%EF%B8%8F_%23fitcheck_%23l/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdgqYzZM67T.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdgqYzZM67T.mp4",
         "report_url": "reports/IG_@iz_hxn_DdgqYzZM67T_How_we_pull_up_in_Smart_Style_🕶️_#fitcheck_#l.html",
@@ -24204,8 +24204,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdtKOH-TN_c/",
       "gdrive_folder": "https://drive.google.com/open?id=1O_tPcBCvKB1Abn7opnTFMB0AR5iasyMn",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/ID8ZO0ReIFQ/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/ID8ZO0ReIFQ/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40jackwebstter_DdtKOH-TN_c_How_to_film_cinematic_running_shots_part_2/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40jackwebstter_DdtKOH-TN_c_How_to_film_cinematic_running_shots_part_2/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdtKOH-TN_c.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdtKOH-TN_c.mp4",
         "report_url": "reports/IG_@jackwebstter_DdtKOH-TN_c_How_to_film_cinematic_running_shots_part_2.html",
@@ -24277,8 +24277,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdeYvmLsms6/",
       "gdrive_folder": "https://drive.google.com/open?id=12nNGR0hvF8lHvGMcZSDPXkEUVz1Jfsvr",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/sxtLWq0KqAo/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/sxtLWq0KqAo/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40%D0%9C%D0%B0%D1%88%D0%B0_%D0%9F%D0%B0%D0%BA_%D0%A4%D0%95%D0%A8%D0%9D-%D0%98%D0%9D%D0%A4%D0%9B%D0%AE%D0%95%D0%9D%D0%A1%D0%95%D0%A0_DdeYvmLsms6_Video_by__mariapark/shot_01_mid.jpg",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40%D0%9C%D0%B0%D1%88%D0%B0_%D0%9F%D0%B0%D0%BA_%D0%A4%D0%95%D0%A8%D0%9D-%D0%98%D0%9D%D0%A4%D0%9B%D0%AE%D0%95%D0%9D%D0%A1%D0%95%D0%A0_DdeYvmLsms6_Video_by__mariapark/shot_03_mid.jpg",
         "video_url": "https://media.fedu.vn/videos/DdeYvmLsms6.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdeYvmLsms6.mp4",
         "report_url": "reports/IG_@Маша_Пак_ФЕШН-ИНФЛЮЕНСЕР_DdeYvmLsms6_Video_by__mariapark.html",
@@ -24357,8 +24357,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdGx-fkPeeU/",
       "gdrive_folder": "https://drive.google.com/open?id=1HIlhpyXrcRgOZAaeHmXU0CTZ-0TEIMC8",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/O1eLfJHQ69k/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/O1eLfJHQ69k/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40pausehereii_DdGx-fkPeeU_A_DAY_IN_CHIANG_MAI/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40pausehereii_DdGx-fkPeeU_A_DAY_IN_CHIANG_MAI/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdGx-fkPeeU.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdGx-fkPeeU.mp4",
         "report_url": "reports/IG_@pausehereii_DdGx-fkPeeU_A_DAY_IN_CHIANG_MAI.html",
@@ -24437,8 +24437,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdYHuz_sXs0/",
       "gdrive_folder": "https://drive.google.com/open?id=1_s9Y0nQITKOKXapdjDfmXtO-JNVcu9Vo",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/6hg5D0eHfps/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/6hg5D0eHfps/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40KUZYA_%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%D0%B6_Reels_DdYHuz_sXs0_Video_by_kuzya.tm/shot_01_mid.jpg",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40KUZYA_%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%D0%B6_Reels_DdYHuz_sXs0_Video_by_kuzya.tm/shot_03_mid.jpg",
         "video_url": "https://media.fedu.vn/videos/DdYHuz_sXs0.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdYHuz_sXs0.mp4",
         "report_url": "reports/IG_@KUZYA_монтаж_Reels_DdYHuz_sXs0_Video_by_kuzya.tm.html",
@@ -24518,8 +24518,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdPESzcNS-W/",
       "gdrive_folder": "https://drive.google.com/open?id=1rDkR-ZuXss0KP_8xVHHV7CcjRH5glT-A",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/aY1KeK3603g/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/aY1KeK3603g/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40A%C5%81EC_RIJKS_DdPESzcNS-W_Video_by_alecrijks/shot_01_mid.jpg",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40A%C5%81EC_RIJKS_DdPESzcNS-W_Video_by_alecrijks/shot_03_mid.jpg",
         "video_url": "https://media.fedu.vn/videos/DdPESzcNS-W.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdPESzcNS-W.mp4",
         "report_url": "reports/IG_@AŁEC_RIJKS_DdPESzcNS-W_Video_by_alecrijks.html",
@@ -24598,8 +24598,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdlmRIcBw81/",
       "gdrive_folder": "https://drive.google.com/open?id=1DEy6O_CtKFtXNXaIXbeFxAud8WBUUpOp",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/MrQQxhd5aBQ/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/MrQQxhd5aBQ/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40Harry_DdlmRIcBw81_Video_by_hdnimedia/shot_01_mid.jpg",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Harry_DdlmRIcBw81_Video_by_hdnimedia/shot_03_mid.jpg",
         "video_url": "https://media.fedu.vn/videos/DdlmRIcBw81.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdlmRIcBw81.mp4",
         "report_url": "reports/IG_@Harry_DdlmRIcBw81_Video_by_hdnimedia.html",
@@ -24675,8 +24675,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DddqrBQy8lQ/",
       "gdrive_folder": "https://drive.google.com/open?id=1JR5GcB9GC5FtB7o4s6ymo4qNrtxZFHE1",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/cg2QufZZILE/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/cg2QufZZILE/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40takashi.film_DddqrBQy8lQ_One_day%2C_Vietnam._%F0%9F%87%BB%F0%9F%87%B3/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40takashi.film_DddqrBQy8lQ_One_day%2C_Vietnam._%F0%9F%87%BB%F0%9F%87%B3/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DddqrBQy8lQ.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DddqrBQy8lQ.mp4",
         "report_url": "reports/IG_@takashi.film_DddqrBQy8lQ_One_day,_Vietnam._🇻🇳.html",
@@ -24752,8 +24752,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dblr-88PjlJ/",
       "gdrive_folder": "https://drive.google.com/open?id=1A7n_9slaFXFz-YEHw0m1sT8r6GI-sXKC",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/_ykLQAi6660/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/_ykLQAi6660/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40qaqu_uu_Dblr-88PjlJ_yelena_belova_would_call_this_small_baby_pota/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40qaqu_uu_Dblr-88PjlJ_yelena_belova_would_call_this_small_baby_pota/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Dblr-88PjlJ.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Dblr-88PjlJ.mp4",
         "report_url": "reports/IG_@qaqu_uu_Dblr-88PjlJ_yelena_belova_would_call_this_small_baby_pota.html",
@@ -24830,8 +24830,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dbd8gmqRAc3/",
       "gdrive_folder": "https://drive.google.com/open?id=1GpOHM-1HGj5srXqhkvW9bDXT92UKjyNn",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/12r-XJYnasI/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/12r-XJYnasI/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40cinematic_lee_Dbd8gmqRAc3_It%E2%80%99s_a_constant_struggle_%F0%9F%98%85/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40cinematic_lee_Dbd8gmqRAc3_It%E2%80%99s_a_constant_struggle_%F0%9F%98%85/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Dbd8gmqRAc3.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Dbd8gmqRAc3.mp4",
         "report_url": "reports/IG_@cinematic_lee_Dbd8gmqRAc3_It’s_a_constant_struggle_😅.html",
@@ -24910,8 +24910,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/dvdnguyen/",
       "gdrive_folder": "https://drive.google.com/open?id=1bePhOYnqH7lCeZ4Z6g9xVTwFl_QmdsTx",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/vPG7yoNu1gs/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/vPG7yoNu1gs/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40dvdnguyen_DdXbbBiEq7P_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40dvdnguyen_DdXbbBiEq7P_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@dvdnguyen_DdXbbBiEq7P_Carousel_Analysis.html",
@@ -24990,8 +24990,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/shotsbyzaid/",
       "gdrive_folder": "https://drive.google.com/open?id=1pwQ4qBZFqfQvdBLbseH_oyIjTgkk3xCl",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/NRzB8BE7Zi8/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/NRzB8BE7Zi8/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40shotsbyzaid_DdkimD5DPNL_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40shotsbyzaid_DdkimD5DPNL_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@shotsbyzaid_DdkimD5DPNL_Carousel_Analysis.html",
@@ -25061,8 +25061,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Ddb6rA7NwQd/",
       "gdrive_folder": "https://drive.google.com/open?id=1jpYV1rRzpuPRMXcYkd1oVjIxfm7pBZFo",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/3M9UC4BWe78/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/3M9UC4BWe78/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40ELENA_%F0%9D%97%94%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%81%F0%9D%97%B5%F0%9D%97%B2%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%B0_%F0%9D%97%9C%F0%9D%97%BB%F0%9D%98%80%F0%9D%97%BD%F0%9D%97%B6%F0%9D%97%BF%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%BC%F0%9D%97%BB_%F0%9D%97%9F%F0%9D%97%B6%F0%9D%97%B3%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%81%F0%9D%98%86%F0%9D%97%B9%F0%9D%97%B2_Ddb6rA7NwQd_Video_by_elenabuntushak/shot_01_mid.jpg",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40ELENA_%F0%9D%97%94%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%81%F0%9D%97%B5%F0%9D%97%B2%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%B0_%F0%9D%97%9C%F0%9D%97%BB%F0%9D%98%80%F0%9D%97%BD%F0%9D%97%B6%F0%9D%97%BF%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%BC%F0%9D%97%BB_%F0%9D%97%9F%F0%9D%97%B6%F0%9D%97%B3%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%81%F0%9D%98%86%F0%9D%97%B9%F0%9D%97%B2_Ddb6rA7NwQd_Video_by_elenabuntushak/shot_01_mid.jpg",
         "video_url": "https://media.fedu.vn/videos/Ddb6rA7NwQd.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Ddb6rA7NwQd.mp4",
         "report_url": "reports/IG_@ELENA_𝗔𝗲𝘀𝘁𝗵𝗲𝘁𝗶𝗰_𝗜𝗻𝘀𝗽𝗶𝗿𝗮𝘁𝗶𝗼𝗻_𝗟𝗶𝗳𝗲𝘀𝘁𝘆𝗹𝗲_Ddb6rA7NwQd_Video_by_elenabuntushak.html",
@@ -25140,8 +25140,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdncdgVRBIp/",
       "gdrive_folder": "https://drive.google.com/open?id=15f4ENSXRedq4eLtFI1lp4sl0POS5aiaB",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/jALNOsIArJQ/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/jALNOsIArJQ/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40jsnhow_DdncdgVRBIp_Soft_sounds%2C_quiet_minds%2C_and_a_moment_to_jus/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40jsnhow_DdncdgVRBIp_Soft_sounds%2C_quiet_minds%2C_and_a_moment_to_jus/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdncdgVRBIp.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdncdgVRBIp.mp4",
         "report_url": "reports/IG_@jsnhow_DdncdgVRBIp_Soft_sounds,_quiet_minds,_and_a_moment_to_jus.html",
@@ -25217,8 +25217,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DajU5I5AKIu/",
       "gdrive_folder": "https://drive.google.com/open?id=1j4mO6nKt6LgUO3IxuX5mZqds_Jx5kiyc",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/A4RAQ0cpNAQ/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/A4RAQ0cpNAQ/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40celfstudies_DajU5I5AKIu_LA_VLOG_%21%21_%28horizontal_edition%F0%9F%A4%B3%29/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40celfstudies_DajU5I5AKIu_LA_VLOG_%21%21_%28horizontal_edition%F0%9F%A4%B3%29/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DajU5I5AKIu.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DajU5I5AKIu.mp4",
         "report_url": "reports/IG_@celfstudies_DajU5I5AKIu_LA_VLOG_!!_(horizontal_edition🤳).html",
@@ -25295,8 +25295,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/minghan1004/",
       "gdrive_folder": "https://drive.google.com/open?id=1lKaYZouaG5kBosLWf-uH6J7bpS1npP0_",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/rRdbuqQ8fvo/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/rRdbuqQ8fvo/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40minghan1004_DdESxNlE2Ay_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40minghan1004_DdESxNlE2Ay_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@minghan1004_DdESxNlE2Ay_Carousel_Analysis.html",
@@ -25372,8 +25372,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdoJCWrT0Do/",
       "gdrive_folder": "https://drive.google.com/open?id=18lzj7U1p1eJhKXFLjKKqWl4l378SMCEN",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/krn5bpvvBnU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/krn5bpvvBnU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40nana_icroom_DdoJCWrT0Do_vlog%E6%92%AE%E5%BD%B1%E3%80%81%E3%81%A9%E3%82%93%E3%81%AA%E7%94%BB%E8%A7%92%E3%81%A7%E4%BD%95%E3%82%92%E6%92%AE%E3%81%A3%E3%81%9F%E3%82%89%E3%81%84%E3%81%84%E3%81%8B%E3%82%8F%E3%81%8B%E3%82%93%E3%81%AA%E3%81%84%E2%80%A6/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40nana_icroom_DdoJCWrT0Do_vlog%E6%92%AE%E5%BD%B1%E3%80%81%E3%81%A9%E3%82%93%E3%81%AA%E7%94%BB%E8%A7%92%E3%81%A7%E4%BD%95%E3%82%92%E6%92%AE%E3%81%A3%E3%81%9F%E3%82%89%E3%81%84%E3%81%84%E3%81%8B%E3%82%8F%E3%81%8B%E3%82%93%E3%81%AA%E3%81%84%E2%80%A6/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdoJCWrT0Do.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdoJCWrT0Do.mp4",
         "report_url": "reports/IG_@nana_icroom_DdoJCWrT0Do_vlog撮影、どんな画角で何を撮ったらいいかわかんない….html",
@@ -25450,8 +25450,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdrKmGFBMzc/",
       "gdrive_folder": "https://drive.google.com/open?id=1XV5vSDQMjtUC89Xlsr1Q3n27zEzPVHR6",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/ANLAvVS4i3k/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/ANLAvVS4i3k/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40hu321938_DdrKmGFBMzc_%E6%8B%8D%E5%87%BA%E4%B8%AD%E7%A7%8B%E8%8A%82%E7%9A%84%E6%B0%9B%E5%9B%B4%E6%84%9F/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40hu321938_DdrKmGFBMzc_%E6%8B%8D%E5%87%BA%E4%B8%AD%E7%A7%8B%E8%8A%82%E7%9A%84%E6%B0%9B%E5%9B%B4%E6%84%9F/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdrKmGFBMzc.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdrKmGFBMzc.mp4",
         "report_url": "reports/IG_@hu321938_DdrKmGFBMzc_拍出中秋节的氛围感.html",
@@ -25527,8 +25527,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DaJofHTvQw3/",
       "gdrive_folder": "https://drive.google.com/open?id=1f2vxG06uSScrGWIQ8wUZCSis4u3plwGT",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/vrZZkctQmiw/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/vrZZkctQmiw/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40alenkabalenka_DaJofHTvQw3_1010_would_hit_that_corner_again/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40alenkabalenka_DaJofHTvQw3_1010_would_hit_that_corner_again/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DaJofHTvQw3.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DaJofHTvQw3.mp4",
         "report_url": "reports/IG_@alenkabalenka_DaJofHTvQw3_1010_would_hit_that_corner_again.html",
@@ -25600,8 +25600,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcYZMc7Sc49/",
       "gdrive_folder": "https://drive.google.com/open?id=1zGqGRyDAPcrgo_sBQlxwyQKhi3-ttG1W",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/x_rk44NllDY/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/x_rk44NllDY/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40Sodam_Kim_DcYZMc7Sc49_Video_by_31.ioa/shot_01_mid.jpg",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Sodam_Kim_DcYZMc7Sc49_Video_by_31.ioa/shot_03_mid.jpg",
         "video_url": "https://media.fedu.vn/videos/DcYZMc7Sc49.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DcYZMc7Sc49.mp4",
         "report_url": "reports/IG_@Sodam_Kim_DcYZMc7Sc49_Video_by_31.ioa.html",
@@ -25679,8 +25679,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcODbRTu-E1/",
       "gdrive_folder": "https://drive.google.com/open?id=14DzuicpD8Ppi-G99YgIBSmYVtG6VhHF3",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/tdwAZnbDtaE/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/tdwAZnbDtaE/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40holberrydietitian_DcODbRTu-E1_sunday_morn_%3D_%F0%9F%A5%96%F0%9F%8D%93%F0%9F%AB%90%F0%9F%8D%AF%E2%98%95%EF%B8%8F/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40holberrydietitian_DcODbRTu-E1_sunday_morn_%3D_%F0%9F%A5%96%F0%9F%8D%93%F0%9F%AB%90%F0%9F%8D%AF%E2%98%95%EF%B8%8F/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DcODbRTu-E1.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DcODbRTu-E1.mp4",
         "report_url": "reports/IG_@holberrydietitian_DcODbRTu-E1_sunday_morn_=_🥖🍓🫐🍯☕️.html",
@@ -25758,8 +25758,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdkHw7gIXLj/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/V_CLmJV0KBk/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/V_CLmJV0KBk/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40rubtsov.a_DdkHw7gIXLj_%D0%92_%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D1%83/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40rubtsov.a_DdkHw7gIXLj_%D0%92_%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D1%83/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdkHw7gIXLj.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdkHw7gIXLj.mp4",
         "report_url": "reports/IG_@rubtsov.a_DdkHw7gIXLj_В_библиотеку.html",
@@ -25837,8 +25837,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DddgEE5R2CW/",
       "gdrive_folder": "https://drive.google.com/open?id=1jHLlwt2VYjylAA_kzJTiiYF_qRlKIdnK",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/b08B44YPpEE/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/b08B44YPpEE/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40starsinmycam_DddgEE5R2CW_i_blink_and_it%E2%80%99s_night_time/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40starsinmycam_DddgEE5R2CW_i_blink_and_it%E2%80%99s_night_time/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DddgEE5R2CW.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DddgEE5R2CW.mp4",
         "report_url": "reports/IG_@starsinmycam_DddgEE5R2CW_i_blink_and_it’s_night_time.html",
@@ -25912,8 +25912,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdplzLRytOA/",
       "gdrive_folder": "https://drive.google.com/open?id=13fPjZdgXQRbuS6b0XBKHXh83prqe7jn3",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/qUJyD5YJ6nc/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/qUJyD5YJ6nc/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40Flying_DdplzLRytOA_Video_by_loveqinghe/shot_01_mid.jpg",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Flying_DdplzLRytOA_Video_by_loveqinghe/shot_03_mid.jpg",
         "video_url": "https://media.fedu.vn/videos/DdplzLRytOA.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdplzLRytOA.mp4",
         "report_url": "reports/IG_@Flying_DdplzLRytOA_Video_by_loveqinghe.html",
@@ -25990,8 +25990,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Ddqo7-eTI2A/",
       "gdrive_folder": "https://drive.google.com/open?id=173H2_gYQ3Jb3fG2L7QBDsKKW1i9UpoLq",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/8akbXVaT10k/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/8akbXVaT10k/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40lisha_ho_Ddqo7-eTI2A_Wait%E2%80%A6_%40ralphlauren_%2B_coffee_at_KLCC_%F0%9F%91%80/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40lisha_ho_Ddqo7-eTI2A_Wait%E2%80%A6_%40ralphlauren_%2B_coffee_at_KLCC_%F0%9F%91%80/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Ddqo7-eTI2A.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Ddqo7-eTI2A.mp4",
         "report_url": "reports/IG_@lisha_ho_Ddqo7-eTI2A_Wait…_@ralphlauren_+_coffee_at_KLCC_👀.html",
@@ -26068,8 +26068,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdrBPIwIpg-/",
       "gdrive_folder": "https://drive.google.com/open?id=1EXCY7mh_1c249E-QyK-S-bNXpvCUi1sb",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/dY4rg1w-15U/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/dY4rg1w-15U/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40aangelazunigaa_DdrBPIwIpg-_BTS_from_Day_56_of_Capturing_10_Clips_Until_I/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40aangelazunigaa_DdrBPIwIpg-_BTS_from_Day_56_of_Capturing_10_Clips_Until_I/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdrBPIwIpg-.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdrBPIwIpg-.mp4",
         "report_url": "reports/IG_@aangelazunigaa_DdrBPIwIpg-_BTS_from_Day_56_of_Capturing_10_Clips_Until_I.html",
@@ -26133,8 +26133,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcvZ-FowD_A/",
       "gdrive_folder": "https://drive.google.com/open?id=1MuKg5h7d2w-hbxyV3ldPnKYBtjOJeVIn",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/d1C7DMZn5rk/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/d1C7DMZn5rk/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40bysuncan_DcvZ-FowD_A_Smooth_Criminal_Punch_Transition_Travel/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40bysuncan_DcvZ-FowD_A_Smooth_Criminal_Punch_Transition_Travel/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1y3zSD0GyixX_DnPy8JuDPAjo0UfdpeiV&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1y3zSD0GyixX_DnPy8JuDPAjo0UfdpeiV&export=download",
         "report_url": "reports/Smooth Criminal Punch Transition Travel - @bysuncan.html",
@@ -26208,8 +26208,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdGQQL-ih_O/",
       "gdrive_folder": "https://drive.google.com/open?id=1VKWWYnGNESEaygN1xFyg1tFjIwpk0fEO",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/ZOlZKdad_LM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/ZOlZKdad_LM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40adz.mov_DdGQQL-ih_O_the_land_of_smiles_%F0%9F%87%B9%F0%9F%87%AD_%23thailand_%23cinematograp/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40adz.mov_DdGQQL-ih_O_the_land_of_smiles_%F0%9F%87%B9%F0%9F%87%AD_%23thailand_%23cinematograp/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdGQQL-ih_O.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdGQQL-ih_O.mp4",
         "report_url": "reports/IG_@adz.mov_DdGQQL-ih_O_the_land_of_smiles_🇹🇭_#thailand_#cinematograp.html",
@@ -26285,8 +26285,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdpxcaOMaQS/",
       "gdrive_folder": "https://drive.google.com/open?id=16isg21uNDnExzovsvh21ie3i2CJgU4D6",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/smwXmviSd5s/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/smwXmviSd5s/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40iamaayushswamy_DdpxcaOMaQS_caption_placement/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40iamaayushswamy_DdpxcaOMaQS_caption_placement/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdpxcaOMaQS.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdpxcaOMaQS.mp4",
         "report_url": "reports/IG_@iamaayushswamy_DdpxcaOMaQS_caption_placement.html",
@@ -26363,8 +26363,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dc-d8hKRMQm/",
       "gdrive_folder": "https://drive.google.com/open?id=1RywY47h3XGUj7Jm-QuXorTNz1xgNCykp",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/ym5IHfXNMn4/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/ym5IHfXNMn4/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40jxnjuvv_Dc-d8hKRMQm_A_city_full_of_joy_everywhere_I_go_%E2%99%A5%EF%B8%8F/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40jxnjuvv_Dc-d8hKRMQm_A_city_full_of_joy_everywhere_I_go_%E2%99%A5%EF%B8%8F/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Dc-d8hKRMQm.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Dc-d8hKRMQm.mp4",
         "report_url": "reports/IG_@jxnjuvv_Dc-d8hKRMQm_A_city_full_of_joy_everywhere_I_go_♥️.html",
@@ -26442,8 +26442,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdoYrPsy9g-/",
       "gdrive_folder": "https://drive.google.com/open?id=11A-_2ispdj1ZnybNBJ6sAPh5XqIoZF-4",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/vRMYmtFBu9s/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/vRMYmtFBu9s/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40acupper_DdoYrPsy9g-_hello_is_konnichiwa/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40acupper_DdoYrPsy9g-_hello_is_konnichiwa/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdoYrPsy9g-.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdoYrPsy9g-.mp4",
         "report_url": "reports/IG_@acupper_DdoYrPsy9g-_hello_is_konnichiwa.html",
@@ -26520,8 +26520,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdoWrpERdvD/",
       "gdrive_folder": "https://drive.google.com/open?id=1rO12yj-J-PJ9dovhucnms7wAZeF5HIqU",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/1YrmyjSeN2k/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/1YrmyjSeN2k/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mylenesmind_DdoWrpERdvD_can_you_guess_the_theme_%F0%9F%91%80/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mylenesmind_DdoWrpERdvD_can_you_guess_the_theme_%F0%9F%91%80/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdoWrpERdvD.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdoWrpERdvD.mp4",
         "report_url": "reports/IG_@mylenesmind_DdoWrpERdvD_can_you_guess_the_theme_👀.html",
@@ -26597,8 +26597,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/yongandmike/",
       "gdrive_folder": "https://drive.google.com/open?id=1NtzhI2ky7qXfw7rUx15vALfaCxGnyKKv",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/wwaoGJmdIik/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/wwaoGJmdIik/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40yongandmike_DdolqWHEsws_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40yongandmike_DdolqWHEsws_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@yongandmike_DdolqWHEsws_Carousel_Analysis.html",
@@ -26674,8 +26674,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdpIITJKrmR/",
       "gdrive_folder": "https://drive.google.com/open?id=1cF57zbVIVagOUg77YE_I4WuhjojWi3qH",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/ancf23Ux394/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/ancf23Ux394/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40filmwithred_DdpIITJKrmR_An_escape_from_the_noise_of_Tokyo._%F0%9F%87%AF%F0%9F%87%B5/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40filmwithred_DdpIITJKrmR_An_escape_from_the_noise_of_Tokyo._%F0%9F%87%AF%F0%9F%87%B5/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdpIITJKrmR.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdpIITJKrmR.mp4",
         "report_url": "reports/IG_@filmwithred_DdpIITJKrmR_An_escape_from_the_noise_of_Tokyo._🇯🇵.html",
@@ -26752,8 +26752,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Ddj6wlTxAAJ/",
       "gdrive_folder": "https://drive.google.com/open?id=1VY54zEq1qtEnDTwc_dLiZev9WOe2Adcr",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/RJ4FkYp0Rls/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/RJ4FkYp0Rls/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40laylaa_398_Ddj6wlTxAAJ_%E2%99%A5%EF%B8%8F/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40laylaa_398_Ddj6wlTxAAJ_%E2%99%A5%EF%B8%8F/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Ddj6wlTxAAJ.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Ddj6wlTxAAJ.mp4",
         "report_url": "reports/IG_@laylaa_398_Ddj6wlTxAAJ_♥️.html",
@@ -26830,8 +26830,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdlmZczPsCE/",
       "gdrive_folder": "https://drive.google.com/open?id=1cBNVTDKPkVxlbKpHBZYiKnQDN-qsbSlX",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/DfHVnpqs01I/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/DfHVnpqs01I/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40hena_film_vlog_DdlmZczPsCE_%ED%98%BC%EC%9E%90_%EB%A7%8C%EB%93%9C%EB%8A%94%EB%8D%B0_%EC%B4%AC%EC%98%81%EC%9D%80_%EB%88%84%EA%B0%80_%ED%95%98%EB%83%90%EA%B3%A0%EC%9A%94%F0%9F%A4%B7%F0%9F%8F%BB%E2%80%8D%E2%99%80%EF%B8%8F_%EC%A0%9C%ED%92%88%EC%A0%9C%EA%B3%B5/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40hena_film_vlog_DdlmZczPsCE_%ED%98%BC%EC%9E%90_%EB%A7%8C%EB%93%9C%EB%8A%94%EB%8D%B0_%EC%B4%AC%EC%98%81%EC%9D%80_%EB%88%84%EA%B0%80_%ED%95%98%EB%83%90%EA%B3%A0%EC%9A%94%F0%9F%A4%B7%F0%9F%8F%BB%E2%80%8D%E2%99%80%EF%B8%8F_%EC%A0%9C%ED%92%88%EC%A0%9C%EA%B3%B5/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdlmZczPsCE.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdlmZczPsCE.mp4",
         "report_url": "reports/IG_@hena_film_vlog_DdlmZczPsCE_혼자_만드는데_촬영은_누가_하냐고요🤷🏻‍♀️_제품제공.html",
@@ -26907,8 +26907,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdnqexOTN8A/",
       "gdrive_folder": "https://drive.google.com/open?id=1CH_r7zVJ6gwta51c8ia6nOJ6LUgu0GfO",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/TszFHlMOX5A/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/TszFHlMOX5A/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40jigummmmm_DdnqexOTN8A_%EC%84%A4%EA%B1%B0%EC%A7%80%ED%95%98%EB%8A%94_%EB%AA%A8%EC%8A%B5%EB%8F%84_%EC%98%88%EC%81%98%EA%B2%8C_%EC%B0%8D%EC%9D%84_%EC%88%98_%EC%9E%88%EB%83%90%EA%B3%A0%EC%9A%94/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40jigummmmm_DdnqexOTN8A_%EC%84%A4%EA%B1%B0%EC%A7%80%ED%95%98%EB%8A%94_%EB%AA%A8%EC%8A%B5%EB%8F%84_%EC%98%88%EC%81%98%EA%B2%8C_%EC%B0%8D%EC%9D%84_%EC%88%98_%EC%9E%88%EB%83%90%EA%B3%A0%EC%9A%94/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdnqexOTN8A.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdnqexOTN8A.mp4",
         "report_url": "reports/IG_@jigummmmm_DdnqexOTN8A_설거지하는_모습도_예쁘게_찍을_수_있냐고요.html",
@@ -26984,8 +26984,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdpZ0RvhwXu/",
       "gdrive_folder": "https://drive.google.com/open?id=1265iDt_n4n25KqIrRQiWIdU-nBAFrlfZ",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/NwmSWOlDn3s/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/NwmSWOlDn3s/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40dopeitsdamo_DdpZ0RvhwXu_Art_of_Static_Shots_%F0%9F%8E%A5/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40dopeitsdamo_DdpZ0RvhwXu_Art_of_Static_Shots_%F0%9F%8E%A5/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdpZ0RvhwXu.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdpZ0RvhwXu.mp4",
         "report_url": "reports/IG_@dopeitsdamo_DdpZ0RvhwXu_Art_of_Static_Shots_🎥.html",
@@ -27062,8 +27062,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdoooYmq-cd/",
       "gdrive_folder": "https://drive.google.com/open?id=1W18YrkZwvxirTC_zyeVWOHDyvSWfJzKu",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/hgMirP7zciA/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/hgMirP7zciA/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40etaemin_DdoooYmq-cd_Get_ready_for_the_shoot/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40etaemin_DdoooYmq-cd_Get_ready_for_the_shoot/shot_02_mid_thumb.webp",
         "video_url": "https://media.fedu.vn/videos/DdoooYmq-cd.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdoooYmq-cd.mp4",
         "report_url": "reports/IG_@etaemin_DdoooYmq-cd_Get_ready_for_the_shoot.html",
@@ -27142,8 +27142,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/davidmurphyfilm/",
       "gdrive_folder": "https://drive.google.com/open?id=1oyvXqkBFmADg382K5xr5RIlrD03DPTFT",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/MtMAV2OiRiE/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/MtMAV2OiRiE/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40davidmurphyfilm_Ddo3aQxjMeq_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40davidmurphyfilm_Ddo3aQxjMeq_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@davidmurphyfilm_Ddo3aQxjMeq_Carousel_Analysis.html",
@@ -27221,8 +27221,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Ddo-TSWMZpG/",
       "gdrive_folder": "https://drive.google.com/open?id=1xSm9N6e0gF6gcGmMxKf80K1qurSAwJXm",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/lMrRVGRT_SU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/lMrRVGRT_SU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40joshdiazfilms_Ddo-TSWMZpG_Video_by_joshdiazfilms/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40joshdiazfilms_Ddo-TSWMZpG_Video_by_joshdiazfilms/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Ddo-TSWMZpG.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Ddo-TSWMZpG.mp4",
         "report_url": "reports/IG_@joshdiazfilms_Ddo-TSWMZpG_Video_by_joshdiazfilms.html",
@@ -27298,8 +27298,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dap0s2RhySa/",
       "gdrive_folder": "https://drive.google.com/open?id=127YaHjxy_jWKLU8lu486KFqQDziCpugs",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/M7s6zVtgkPQ/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/M7s6zVtgkPQ/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40yifan.liii_Dap0s2RhySa_summer_in_florence_%F0%9F%A4%8D/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40yifan.liii_Dap0s2RhySa_summer_in_florence_%F0%9F%A4%8D/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Dap0s2RhySa.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Dap0s2RhySa.mp4",
         "report_url": "reports/IG_@yifan.liii_Dap0s2RhySa_summer_in_florence_🤍.html",
@@ -27376,8 +27376,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DakwX2NBYs1/",
       "gdrive_folder": "https://drive.google.com/open?id=12LdyqY0SY26_mVx1gXWyix5oh79qB_Il",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/4EREsvDzpb4/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/4EREsvDzpb4/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40la6vish_DakwX2NBYs1_Fukuoka_%F0%9F%87%AF%F0%9F%87%B5/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40la6vish_DakwX2NBYs1_Fukuoka_%F0%9F%87%AF%F0%9F%87%B5/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DakwX2NBYs1.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DakwX2NBYs1.mp4",
         "report_url": "reports/IG_@la6vish_DakwX2NBYs1_Fukuoka_🇯🇵.html",
@@ -27454,8 +27454,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/ulanzi/",
       "gdrive_folder": "https://drive.google.com/open?id=1QoeN5j8ikkZ9C1ck0JCoMKxzjo6G95uE",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/k10VJKlZctU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/k10VJKlZctU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40ulanzi_oUVbZ_Magnetic_Phone_Tripod_Desktop_Stand/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40ulanzi_oUVbZ_Magnetic_Phone_Tripod_Desktop_Stand/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/oUVbZ.mp4",
         "video_url_original": "https://media.fedu.vn/videos/oUVbZ.mp4",
         "report_url": "reports/IG_@ulanzi_oUVbZ_Magnetic_Phone_Tripod_Desktop_Stand.html",
@@ -27531,8 +27531,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/ulanzi/",
       "gdrive_folder": "https://drive.google.com/open?id=1mhJx7U0sFLrfkwJVYQO7k5OpssUzTsn-",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/TutgZXDPEWQ/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/TutgZXDPEWQ/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40ulanzi_oUV0c_MT86_Auto-Deploy_Tripod_%26_Selfie_Stick%2C_1.52m/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40ulanzi_oUV0c_MT86_Auto-Deploy_Tripod_%26_Selfie_Stick%2C_1.52m/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/oUV0c.mp4",
         "video_url_original": "https://media.fedu.vn/videos/oUV0c.mp4",
         "report_url": "reports/IG_@ulanzi_oUV0c_MT86_Auto-Deploy_Tripod_&_Selfie_Stick,_1.52m.html",
@@ -27608,8 +27608,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/ulanzi/",
       "gdrive_folder": "https://drive.google.com/open?id=1RgH7Nkpid8CWVfmCfA_Rqqj4J_CHlge9",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Tj0bMuO3kCs/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Tj0bMuO3kCs/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40ulanzi_lazada_Easy_Open_Portable_Aluminum_Trigopod/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40ulanzi_lazada_Easy_Open_Portable_Aluminum_Trigopod/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/lazada.mp4",
         "video_url_original": "https://media.fedu.vn/videos/lazada.mp4",
         "report_url": "reports/IG_@ulanzi_lazada_Easy_Open_Portable_Aluminum_Trigopod.html",
@@ -27686,8 +27686,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/ulanzi/",
       "gdrive_folder": "https://drive.google.com/open?id=1Ia3LKZR9RsVtadzPHnNZvkAYVz2P-Qh4",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/i7u7HKtpf4w/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/i7u7HKtpf4w/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40ulanzi_oU2DB_Quick_Release_Folding_L_Bracket_and_Plate_Cam/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40ulanzi_oU2DB_Quick_Release_Folding_L_Bracket_and_Plate_Cam/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/ulanzi_oU2DB.mp4",
         "video_url_original": "https://media.fedu.vn/videos/ulanzi_oU2DB.mp4",
         "report_url": "reports/IG_@ulanzi_oU2DB_Quick_Release_Folding_L_Bracket_and_Plate_Cam.html",
@@ -27764,8 +27764,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdnXgxUyok1/",
       "gdrive_folder": "https://drive.google.com/open?id=1Sq5tKwyS6UMOGGb7TjvpL7C0kI91dDjp",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/wG-R7cp0atg/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/wG-R7cp0atg/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40german991020_DdnXgxUyok1_South_Korea_stills_-_Final_Series/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40german991020_DdnXgxUyok1_South_Korea_stills_-_Final_Series/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdnXgxUyok1.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdnXgxUyok1.mp4",
         "report_url": "reports/IG_@german991020_DdnXgxUyok1_South_Korea_stills_-_Final_Series.html",
@@ -27842,8 +27842,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdlVIp9S9zv/",
       "gdrive_folder": "https://drive.google.com/open?id=192K5ZToaZSIbmAlMJk3yBQWJALTmjl32",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/53LhKAG3vIM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/53LhKAG3vIM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40maxryman_DdlVIp9S9zv_day_in_the_life_%E2%98%95%EF%B8%8F/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40maxryman_DdlVIp9S9zv_day_in_the_life_%E2%98%95%EF%B8%8F/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdlVIp9S9zv.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdlVIp9S9zv.mp4",
         "report_url": "reports/IG_@maxryman_DdlVIp9S9zv_day_in_the_life_☕️.html",
@@ -27917,8 +27917,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/mcjacoub/",
       "gdrive_folder": "https://drive.google.com/open?id=1NYPJnPfl1XDYsQyub0HGUq-lQMv5EjIW",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/rwJRy-0bPbs/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/rwJRy-0bPbs/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mcjacoub_Ddlh5pagYie_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mcjacoub_Ddlh5pagYie_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@mcjacoub_Ddlh5pagYie_Carousel_Analysis.html",
@@ -27994,8 +27994,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/ECOM_Ulanzi/",
       "gdrive_folder": "https://drive.google.com/open?id=13TlqCDe1yswRqKF3yVF6CP91t6kEmmlI",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/jCApEBqfXLw/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/jCApEBqfXLw/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40EcomBrand_ECOM_Ulanzi_Ulanzi/shot_01_mid.jpg",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40EcomBrand_ECOM_Ulanzi_Ulanzi/shot_03_mid.jpg",
         "video_url": "https://media.fedu.vn/videos/ECOM_Ulanzi.mp4",
         "video_url_original": "https://media.fedu.vn/videos/ECOM_Ulanzi.mp4",
         "report_url": "reports/IG_@EcomBrand_ECOM_Ulanzi_Ulanzi.html",
@@ -28069,8 +28069,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcgEuvwx47P/",
       "gdrive_folder": "https://drive.google.com/open?id=1179_EAbMzoN3AwtT6rP9fOwKUoBNdTTv",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/uklzzAUyjjQ/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/uklzzAUyjjQ/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mario.prawira_DcgEuvwx47P_How_to_do_a_before_after_with_a_prop_and_your/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mario.prawira_DcgEuvwx47P_How_to_do_a_before_after_with_a_prop_and_your/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DcgEuvwx47P.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DcgEuvwx47P.mp4",
         "report_url": "reports/IG_@mario.prawira_DcgEuvwx47P_How_to_do_a_before_after_with_a_prop_and_your.html",
@@ -28142,8 +28142,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Ddga_xPq9fE/",
       "gdrive_folder": "https://drive.google.com/open?id=17t3eUlVsggq04CFo2XnoxINYrbDcDY3C",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/T6SoDlc-J7g/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/T6SoDlc-J7g/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mario.prawira_Ddga_xPq9fE_Jutsu_Transition_Shisha_Version/shot_01_mid.jpg",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mario.prawira_Ddga_xPq9fE_Jutsu_Transition_Shisha_Version/shot_03_mid.jpg",
         "video_url": "https://media.fedu.vn/videos/Ddga_xPq9fE.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Ddga_xPq9fE.mp4",
         "report_url": "reports/IG_@mario.prawira_Ddga_xPq9fE_Jutsu_Transition_Shisha_Version.html",
@@ -28220,8 +28220,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdXdf-aBCMu/",
       "gdrive_folder": "https://drive.google.com/open?id=1-9gi_IIJzlG2aNDnJ5YT-dlqdQmDc-Bv",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/EOU7ehgaxvs/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/EOU7ehgaxvs/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mario.prawira_DdXdf-aBCMu_How_to_film_your_solo_travels_in_a_hotel_room/shot_01_mid.jpg",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mario.prawira_DdXdf-aBCMu_How_to_film_your_solo_travels_in_a_hotel_room/shot_03_mid.jpg",
         "video_url": "https://media.fedu.vn/videos/DdXdf-aBCMu.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdXdf-aBCMu.mp4",
         "report_url": "reports/IG_@mario.prawira_DdXdf-aBCMu_How_to_film_your_solo_travels_in_a_hotel_room.html",
@@ -28302,8 +28302,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdlWfRSMioH/",
       "gdrive_folder": "https://drive.google.com/open?id=1Wl29ZNaQVd-t8wMBakkcrfsJ8mG4Nd4Z",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/zvo0KMQBb30/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/zvo0KMQBb30/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40pauline_%ED%8F%B4%EB%A6%B0_%E1%A5%AB%E1%AD%A1%E3%80%82%E0%BC%98%E2%8B%86%E2%9C%BF_DdlWfRSMioH_Video_by_pau.liine/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40pauline_%ED%8F%B4%EB%A6%B0_%E1%A5%AB%E1%AD%A1%E3%80%82%E0%BC%98%E2%8B%86%E2%9C%BF_DdlWfRSMioH_Video_by_pau.liine/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdlWfRSMioH.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdlWfRSMioH.mp4",
         "report_url": "reports/IG_@pauline_폴린_ᥫ᭡。༘⋆✿_DdlWfRSMioH_Video_by_pau.liine.html",
@@ -28385,8 +28385,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcA80Aez6Aw/",
       "gdrive_folder": "https://drive.google.com/open?id=1oVTlUavPqlb8l_meLPGGTilWnvIFiGWj",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Sh8_V2tik0c/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Sh8_V2tik0c/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40%E0%B8%AB%E0%B8%A2%E0%B8%81.%E0%B8%A5%E0%B8%B0%E0%B8%81%E0%B8%B1%E0%B8%99_%EA%94%9B_DcA80Aez6Aw_Video_by_yok.lagun/shot_01_mid.jpg",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40%E0%B8%AB%E0%B8%A2%E0%B8%81.%E0%B8%A5%E0%B8%B0%E0%B8%81%E0%B8%B1%E0%B8%99_%EA%94%9B_DcA80Aez6Aw_Video_by_yok.lagun/shot_03_mid.jpg",
         "video_url": "https://media.fedu.vn/videos/DcA80Aez6Aw.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DcA80Aez6Aw.mp4",
         "report_url": "reports/IG_@หยก.ละกัน_ꔛ_DcA80Aez6Aw_Video_by_yok.lagun.html",
@@ -28465,8 +28465,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdeWMWLsaHA/",
       "gdrive_folder": "https://drive.google.com/open?id=1p7Bq3B1-kQMM-vxmp4Iw83Kr7EUDp5Xy",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/6xOOeN9yiFo/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/6xOOeN9yiFo/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40%D0%96%D0%B0%D0%BC%D1%8C%D1%8F%D0%BD%D0%B0_%D0%9E%D1%81%D0%BE%D0%B7%D0%BD%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9_%D1%81%D1%82%D0%B8%D0%BB%D0%B8%D1%81%D1%82_UGC_DdeWMWLsaHA_Video_by_zhamyana/shot_01_mid.jpg",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40%D0%96%D0%B0%D0%BC%D1%8C%D1%8F%D0%BD%D0%B0_%D0%9E%D1%81%D0%BE%D0%B7%D0%BD%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9_%D1%81%D1%82%D0%B8%D0%BB%D0%B8%D1%81%D1%82_UGC_DdeWMWLsaHA_Video_by_zhamyana/shot_03_mid.jpg",
         "video_url": "https://media.fedu.vn/videos/DdeWMWLsaHA.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdeWMWLsaHA.mp4",
         "report_url": "reports/IG_@Жамьяна_Осознанный_стилист_UGC_DdeWMWLsaHA_Video_by_zhamyana.html",
@@ -28542,8 +28542,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdgwV6dsxcS/",
       "gdrive_folder": "https://drive.google.com/open?id=1QmXry5txLU4vCZcK6bjiGkbiAGrEg2FU",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/KUwYFI9bOFY/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/KUwYFI9bOFY/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40Megan_Tan_DdgwV6dsxcS_Video_by_megantanhweewen/shot_01_mid.jpg",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Megan_Tan_DdgwV6dsxcS_Video_by_megantanhweewen/shot_03_mid.jpg",
         "video_url": "https://media.fedu.vn/videos/DdgwV6dsxcS.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdgwV6dsxcS.mp4",
         "report_url": "reports/IG_@Megan_Tan_DdgwV6dsxcS_Video_by_megantanhweewen.html",
@@ -28619,8 +28619,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdbCdHFKZsP/",
       "gdrive_folder": "https://drive.google.com/open?id=1TrKEslz5f0-vToucfldVqxVIuHSb19Wp",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/P_Mx0vZiiX0/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/P_Mx0vZiiX0/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40hena_film_vlog_DcVzQCSP1MR_Healing_Homecoming_Daily_Vlog/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40hena_film_vlog_DcVzQCSP1MR_Healing_Homecoming_Daily_Vlog/shot_03_mid_thumb.webp",
         "video_url": "https://media.fedu.vn/videos/DdbCdHFKZsP.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdbCdHFKZsP.mp4",
         "report_url": "reports/IG_@hena_film_vlog_DdbCdHFKZsP_햇빛_없는_집,_음식_촬영_가능함🤔_제품제공.html",
@@ -28697,8 +28697,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdiSb5Rp2LB/",
       "gdrive_folder": "https://drive.google.com/open?id=11zxP1lZnEPdBQIPQ59EXYHRnoeOZ9SAP",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/A7zsKDHc3W4/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/A7zsKDHc3W4/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40german991020_DdiSb5Rp2LB_Lost_in_Seoul/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40german991020_DdiSb5Rp2LB_Lost_in_Seoul/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdiSb5Rp2LB.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdiSb5Rp2LB.mp4",
         "report_url": "reports/IG_@german991020_DdiSb5Rp2LB_Lost_in_Seoul.html",
@@ -28774,8 +28774,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdeCKRRRGvd/",
       "gdrive_folder": "https://drive.google.com/open?id=1CR7hseDvzdQYlIY2V8apXle_98MVzGFz",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/6giezHJTr1U/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/6giezHJTr1U/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mylene_mae_DdeCKRRRGvd_Video_by_mylenesmind/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mylene_mae_DdeCKRRRGvd_Video_by_mylenesmind/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdeCKRRRGvd.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdeCKRRRGvd.mp4",
         "report_url": "reports/IG_@mylene_mae_DdeCKRRRGvd_Video_by_mylenesmind.html",
@@ -28847,8 +28847,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DXjRnwCISNU/",
       "gdrive_folder": "https://drive.google.com/open?id=1SxMHEKzO1xMFvhCrIfqgVjE5Hdj_ujen",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/KbMCMoBCCzs/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/KbMCMoBCCzs/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40Saro_Deele_DXjRnwCISNU_Video_by_sarodeele/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Saro_Deele_DXjRnwCISNU_Video_by_sarodeele/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1SMei8RPB2Pf6Bv1opQQ3iqMmGSrjPF31&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1SMei8RPB2Pf6Bv1opQQ3iqMmGSrjPF31&export=download",
         "report_url": "reports/IG_@Saro_Deele_DXjRnwCISNU_Video_by_sarodeele.html",
@@ -28922,8 +28922,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DYXXgkbxPj7/",
       "gdrive_folder": "https://drive.google.com/open?id=1xc0-Qd09yhuC6vFhe7J-Uu9YMGaskfoz",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/mJimTdauo5U/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/mJimTdauo5U/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40Leticia_Quadros_DYXXgkbxPj7_Video_by_leticiaqdrs/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Leticia_Quadros_DYXXgkbxPj7_Video_by_leticiaqdrs/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1ZjxcCe9A7j5WJOejaKUdmhiQVjWgpa7P&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1ZjxcCe9A7j5WJOejaKUdmhiQVjWgpa7P&export=download",
         "report_url": "reports/IG_@Leticia_Quadros_DYXXgkbxPj7_Video_by_leticiaqdrs.html",
@@ -28999,8 +28999,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/nemo_ooo/",
       "gdrive_folder": "https://drive.google.com/open?id=1GXwo7n7ny0wuu737MIdNOO19b5itzwyH",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/ydgxtgzDVS8/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/ydgxtgzDVS8/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40%E5%B0%BC%E8%8E%ABNemo_%E0%BD%B2%E0%BE%80_%E1%97%A6%E2%86%9E%E2%97%83_DclWb98PiK_Video_by_nemo_ooo/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40%E5%B0%BC%E8%8E%ABNemo_%E0%BD%B2%E0%BE%80_%E1%97%A6%E2%86%9E%E2%97%83_DclWb98PiK_Video_by_nemo_ooo/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1YhO_sFe_tO3yNsyTzq55dxLUmJ22amkY&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1YhO_sFe_tO3yNsyTzq55dxLUmJ22amkY&export=download",
         "report_url": "reports/IG_@尼莫Nemo_ིྀ_ᗦ↞◃_DclWb98PiK_Video_by_nemo_ooo.html",
@@ -29079,8 +29079,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DazzVqPBfje/",
       "gdrive_folder": "https://drive.google.com/open?id=1fj0vsLa2k5zyPZ3e13O9J24_zvkqdACC",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/150p8RrJzD8/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/150p8RrJzD8/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40X%C3%8DU_%C4%90I_%C4%82N_DazzVqPBfje_Video_by_xiudian/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40X%C3%8DU_%C4%90I_%C4%82N_DazzVqPBfje_Video_by_xiudian/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1YfGyKO_29EZTBm2DSbqxgtczhmym3WfA&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1YfGyKO_29EZTBm2DSbqxgtczhmym3WfA&export=download",
         "report_url": "reports/IG_@XÍU_ĐI_ĂN_DazzVqPBfje_Video_by_xiudian.html",
@@ -29158,8 +29158,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Db-xDk4vWNQ/",
       "gdrive_folder": "https://drive.google.com/open?id=1Q4JBlIJP8mpHQJef-evSCurRypAkTiuG",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/SYL-XYzimsM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/SYL-XYzimsM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40misa%EF%BD%9C%E7%AF%8940%E5%B9%B4%E3%83%9E%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%B3%E6%9A%AE%E3%82%89%E3%81%97_Db-xDk4vWNQ_Video_by_mi_no_ie_39/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40misa%EF%BD%9C%E7%AF%8940%E5%B9%B4%E3%83%9E%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%B3%E6%9A%AE%E3%82%89%E3%81%97_Db-xDk4vWNQ_Video_by_mi_no_ie_39/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1-PnhImGi421E6Tb65SI2z-OH8oeZezJ4&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1-PnhImGi421E6Tb65SI2z-OH8oeZezJ4&export=download",
         "report_url": "reports/IG_@misa｜築40年マンション暮らし_Db-xDk4vWNQ_Video_by_mi_no_ie_39.html",
@@ -29238,8 +29238,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdOu2yRsmDy/",
       "gdrive_folder": "https://drive.google.com/open?id=1f9Ieq-YU2Pgxq6hgIKkMgpwfZMLnyliE",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/qSCUd-8DMaM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/qSCUd-8DMaM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40Studio_Berdua_DdOu2yRsmDy_Video_by_studioberdua/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Studio_Berdua_DdOu2yRsmDy_Video_by_studioberdua/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1rIzKaO80LS-TYEeX6pLM9Nq2P-GazN6H&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1rIzKaO80LS-TYEeX6pLM9Nq2P-GazN6H&export=download",
         "report_url": "reports/IG_@Studio_Berdua_DdOu2yRsmDy_Video_by_studioberdua.html",
@@ -29318,8 +29318,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Da5KgjAxfOG/",
       "gdrive_folder": "https://drive.google.com/open?id=14SXW0ICuWhGrWTU2lfrmcRsljApor3bk",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/cU4r4thprFI/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/cU4r4thprFI/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40Rika_%E3%83%93%E3%82%AA%E3%83%88%E3%83%BC%E3%83%97%E3%82%81%E3%81%A0%E3%81%8B%E6%A4%8D%E7%89%A9%E3%81%AE%E3%81%82%E3%82%8B%E6%9A%AE%E3%82%89%E3%81%97_Da5KgjAxfOG_Video_by_r_6cafe/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Rika_%E3%83%93%E3%82%AA%E3%83%88%E3%83%BC%E3%83%97%E3%82%81%E3%81%A0%E3%81%8B%E6%A4%8D%E7%89%A9%E3%81%AE%E3%81%82%E3%82%8B%E6%9A%AE%E3%82%89%E3%81%97_Da5KgjAxfOG_Video_by_r_6cafe/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1cw9_D31MRd8zV8dRO0M9WGv8o7umR5g7&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1cw9_D31MRd8zV8dRO0M9WGv8o7umR5g7&export=download",
         "report_url": "reports/IG_@Rika_ビオトープめだか植物のある暮らし_Da5KgjAxfOG_Video_by_r_6cafe.html",
@@ -29398,8 +29398,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdA1ErpRMg2/",
       "gdrive_folder": "https://drive.google.com/open?id=1QApLtcKzu2GSywp5wWHdtfNnBnmEHk77",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/gVnN9GqPWsI/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/gVnN9GqPWsI/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40Eugenia_Syd_UGC_creator_DdA1ErpRMg2_Video_by_eugcreates.ugc/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Eugenia_Syd_UGC_creator_DdA1ErpRMg2_Video_by_eugcreates.ugc/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1G2EW6_EpvstQd8zapZHVQQS_-1NI8oSp&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1G2EW6_EpvstQd8zapZHVQQS_-1NI8oSp&export=download",
         "report_url": "reports/IG_@Eugenia_Syd_UGC_creator_DdA1ErpRMg2_Video_by_eugcreates.ugc.html",
@@ -29479,8 +29479,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Daz3Po8zHIE/",
       "gdrive_folder": "https://drive.google.com/open?id=1_zRjagGz50fh6zPiJWuE7lJZbTdPE-LT",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/TAEQwBk5Yjs/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/TAEQwBk5Yjs/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40Hayden_Slow_Korean_%26_Daily_Life_Daz3Po8zHIE_Video_by_haydenkorean/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Hayden_Slow_Korean_%26_Daily_Life_Daz3Po8zHIE_Video_by_haydenkorean/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1Hp2PPIhE2zrptqcX90UPTjs2rMPew2lk&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1Hp2PPIhE2zrptqcX90UPTjs2rMPew2lk&export=download",
         "report_url": "reports/IG_@Hayden_Slow_Korean_&_Daily_Life_Daz3Po8zHIE_Video_by_haydenkorean.html",
@@ -29558,8 +29558,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdWa3o2zc0w/",
       "gdrive_folder": "https://drive.google.com/open?id=1brLILpFYjHRn6bKUZbfgAS3fxVbdER6D",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/KfTQeGJ566o/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/KfTQeGJ566o/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40JAEHYUNG_DdWa3o2zc0w_Video_by__hyungs/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40JAEHYUNG_DdWa3o2zc0w_Video_by__hyungs/shot_01_mid_thumb.webp",
         "video_url": "https://drive.google.com/uc?id=1cLJn5nqj8aZCrJsYOeoHVv40BGsPzCOl&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1cLJn5nqj8aZCrJsYOeoHVv40BGsPzCOl&export=download",
         "report_url": "reports/IG_@JAEHYUNG_DdWa3o2zc0w_Video_by__hyungs.html",
@@ -29638,8 +29638,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DccpHbETFSr/",
       "gdrive_folder": "https://drive.google.com/open?id=1YbVTddldNL3jxkHRfrm6qgFsO2ehx5US",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/58485CO1Z4w/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/58485CO1Z4w/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40Indang_Ayu_DccpHbETFSr_Video_by_indanayuu/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Indang_Ayu_DccpHbETFSr_Video_by_indanayuu/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1FTIi3M7OvOzZZ5YpOkfWHtRbQZKay6fL&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1FTIi3M7OvOzZZ5YpOkfWHtRbQZKay6fL&export=download",
         "report_url": "reports/IG_@Indang_Ayu_DccpHbETFSr_Video_by_indanayuu.html",
@@ -29718,8 +29718,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcVnyJyNWGY/",
       "gdrive_folder": "https://drive.google.com/open?id=1aw5kKg-NdXs45CjNVF_-VA5p7Z7fx2kW",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/_0mx4X4kZE4/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/_0mx4X4kZE4/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40UME_%F0%9F%93%8D%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BC%D0%B8%D1%80_DcVnyJyNWGY_Video_by_ume.izakaya/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40UME_%F0%9F%93%8D%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BC%D0%B8%D1%80_DcVnyJyNWGY_Video_by_ume.izakaya/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1H30Z9tsLBPa3HVlKTclDhlVIlGM1KMba&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1H30Z9tsLBPa3HVlKTclDhlVIlGM1KMba&export=download",
         "report_url": "reports/IG_@UME_📍минск-мир_DcVnyJyNWGY_Video_by_ume.izakaya.html",
@@ -29797,8 +29797,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcxcVGtxjNl/",
       "gdrive_folder": "https://drive.google.com/open?id=1cnS_6mtlO52naIU-DIE-pRJoiEN8nys8",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/RABRB3mXURo/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/RABRB3mXURo/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40Five_Oars_Coffee_Roasters_DcxcVGtxjNl_Video_by_focr.sg/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Five_Oars_Coffee_Roasters_DcxcVGtxjNl_Video_by_focr.sg/shot_02_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1QpXLSybzXgrShstQexi8sX3JS9oYgQR0&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1QpXLSybzXgrShstQexi8sX3JS9oYgQR0&export=download",
         "report_url": "reports/IG_@Five_Oars_Coffee_Roasters_DcxcVGtxjNl_Video_by_focr.sg.html",
@@ -29875,8 +29875,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Db0tHr8Bs7x/",
       "gdrive_folder": "https://drive.google.com/open?id=11ygVMIp2N-AbkDYAQ-nfVkRVAqmtcXq0",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/OySmshNU7f4/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/OySmshNU7f4/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40%EA%B1%B0%EB%B6%81%EC%9D%B4_%EC%86%8C%EC%98%81_Db0tHr8Bs7x_Video_by_slowkoreanvlog/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40%EA%B1%B0%EB%B6%81%EC%9D%B4_%EC%86%8C%EC%98%81_Db0tHr8Bs7x_Video_by_slowkoreanvlog/shot_01_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1o9gqk252zhKePStPv_M_t6CKvsTGJtXy&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1o9gqk252zhKePStPv_M_t6CKvsTGJtXy&export=download",
         "report_url": "reports/IG_@거북이_소영_Db0tHr8Bs7x_Video_by_slowkoreanvlog.html",
@@ -29955,8 +29955,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdTZsoxTVFz/",
       "gdrive_folder": "https://drive.google.com/open?id=1HdVCAZjV9j82oIE9Z_Bu-_ixwVcH0fyK",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/UOrRgGtQPv0/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/UOrRgGtQPv0/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40%EA%B7%9C%EB%A6%AC%F0%9F%8D%8A%E3%85%A3Corporate_Girlie%F0%9F%87%B0%F0%9F%87%B7_DdTZsoxTVFz_Video_by_gyuree_k/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40%EA%B7%9C%EB%A6%AC%F0%9F%8D%8A%E3%85%A3Corporate_Girlie%F0%9F%87%B0%F0%9F%87%B7_DdTZsoxTVFz_Video_by_gyuree_k/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1XYgm27Nb9OaCXIwh_dPHxVUagSP48-fR&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1XYgm27Nb9OaCXIwh_dPHxVUagSP48-fR&export=download",
         "report_url": "reports/IG_@규리🍊ㅣCorporate_Girlie🇰🇷_DdTZsoxTVFz_Video_by_gyuree_k.html",
@@ -30038,8 +30038,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DZ8w6MsSMAw/",
       "gdrive_folder": "https://drive.google.com/open?id=17B1h27000Snbr6BE0M1oZvvehy01aP3s",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/5rQDf2pFS1k/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/5rQDf2pFS1k/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40Jenny_Yoo_%F0%9F%87%B0%F0%9F%87%B7_DZ8w6MsSMAw_Video_by_yooinoz/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Jenny_Yoo_%F0%9F%87%B0%F0%9F%87%B7_DZ8w6MsSMAw_Video_by_yooinoz/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1jdXNcymlBCukKGSPTgf6e6Nhn-MI2Q73&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1jdXNcymlBCukKGSPTgf6e6Nhn-MI2Q73&export=download",
         "report_url": "reports/IG_@Jenny_Yoo_🇰🇷_DZ8w6MsSMAw_Video_by_yooinoz.html",
@@ -30121,8 +30121,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DaClEhzB5WC/",
       "gdrive_folder": "https://drive.google.com/open?id=1S4sCJFZBrL_26Y6vyEOY3I8xll4SKUQm",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/CJ8Z8-omB9s/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/CJ8Z8-omB9s/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40drea_%28%EC%9D%B4%ED%98%84%29_DaClEhzB5WC_Video_by_dreakwon/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40drea_%28%EC%9D%B4%ED%98%84%29_DaClEhzB5WC_Video_by_dreakwon/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1cNySTCgmdQc7oF4NbjOiY_2PAMTVOMDa&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1cNySTCgmdQc7oF4NbjOiY_2PAMTVOMDa&export=download",
         "report_url": "reports/IG_@drea_(이현)_DaClEhzB5WC_Video_by_dreakwon.html",
@@ -30203,8 +30203,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcBXsaezmjo/",
       "gdrive_folder": "https://drive.google.com/open?id=1FZUyp_litWf6aWgrlRI25B7tzh7naodt",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/72dJEu8jw_M/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/72dJEu8jw_M/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40Korea_Street_Views_DcBXsaezmjo_Video_by_korea_street_views/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Korea_Street_Views_DcBXsaezmjo_Video_by_korea_street_views/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1rSVpgijHy7eyyDhaPYN9ZpvQitm6jU3b&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1rSVpgijHy7eyyDhaPYN9ZpvQitm6jU3b&export=download",
         "report_url": "reports/IG_@Korea_Street_Views_DcBXsaezmjo_Video_by_korea_street_views.html",
@@ -30282,8 +30282,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/Banh_shimano/",
       "gdrive_folder": "https://drive.google.com/open?id=1xfnYgWstdUwWu9AXqBr0fkWq2sB9gr9C",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/UIyL7B9efWg/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/UIyL7B9efWg/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40Banh_shimano_Dc0-FXlE4kV_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Banh_shimano_Dc0-FXlE4kV_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@Banh_shimano_Dc0-FXlE4kV_Carousel_Analysis.html",
@@ -30366,8 +30366,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdVBqUzj3o5/",
       "gdrive_folder": "https://drive.google.com/open?id=1Hs-u5AoGHrd-mg49jmBM8I-O2NutDbwQ",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/4pekWzGTO4A/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/4pekWzGTO4A/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40creator_DdVBqUzj3o5_Video_DdVBqUzj3o5/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40creator_DdVBqUzj3o5_Video_DdVBqUzj3o5/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1aJ2Lh-R54_RkLXlDojwQnUzMsOVtfgxc&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1aJ2Lh-R54_RkLXlDojwQnUzMsOVtfgxc&export=download",
         "report_url": "reports/IG_@creator_DdVBqUzj3o5_Video_DdVBqUzj3o5.html",
@@ -30449,8 +30449,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcgQDZ_JNIr/",
       "gdrive_folder": "https://drive.google.com/open?id=1T7sxGzg-EaG119963kNBrmkIqnTOJTz_",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/0caXpQny1O0/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/0caXpQny1O0/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40%F0%9D%90%82%F0%9D%90%A2%F0%9D%90%A7%F0%9D%90%9D%F0%9D%90%B2%F0%9F%8C%BC_DcgQDZ_JNIr_Video_by_clarissaacindy/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40%F0%9D%90%82%F0%9D%90%A2%F0%9D%90%A7%F0%9D%90%9D%F0%9D%90%B2%F0%9F%8C%BC_DcgQDZ_JNIr_Video_by_clarissaacindy/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=16PvK85hmI1EJL4XJUQwwhz_VCxkuUdgK&export=download",
         "video_url_original": "https://drive.google.com/uc?id=16PvK85hmI1EJL4XJUQwwhz_VCxkuUdgK&export=download",
         "report_url": "reports/IG_@𝐂𝐢𝐧𝐝𝐲🌼_DcgQDZ_JNIr_Video_by_clarissaacindy.html",
@@ -30531,8 +30531,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdU4rBeMXZt/",
       "gdrive_folder": "https://drive.google.com/open?id=1H366mWBzK1FYscO4jgpr3RJa4KGpj3-P",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/E6knTDsloYg/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/E6knTDsloYg/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40Jackson_Sword_DdU4rBeMXZt_Video_by_byjacksonsword/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Jackson_Sword_DdU4rBeMXZt_Video_by_byjacksonsword/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1dDNHOi-WbQKPIfsxFv0iLm-xOSX35U7N&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1dDNHOi-WbQKPIfsxFv0iLm-xOSX35U7N&export=download",
         "report_url": "reports/IG_@Jackson_Sword_DdU4rBeMXZt_Video_by_byjacksonsword.html",
@@ -30614,8 +30614,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdT9CF7tGzn/",
       "gdrive_folder": "https://drive.google.com/open?id=1CC0q-MyoLsowvikuTodmmaAYaeO-wG88",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/oY97pF9krmM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/oY97pF9krmM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40Pascal_Blaurock_DdT9CF7tGzn_Video_by_pascal_blaurock/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Pascal_Blaurock_DdT9CF7tGzn_Video_by_pascal_blaurock/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1IxFP2l_Qo95exkj5sFhYzHM_giLWd0Nc&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1IxFP2l_Qo95exkj5sFhYzHM_giLWd0Nc&export=download",
         "report_url": "reports/IG_@Pascal_Blaurock_DdT9CF7tGzn_Video_by_pascal_blaurock.html",
@@ -30697,8 +30697,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdT4EOzveQL/",
       "gdrive_folder": "https://drive.google.com/open?id=143z0kwx9S-8onoXKta0EWaRfahIBIwH6",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/vffMSSlxfqo/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/vffMSSlxfqo/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40Megan_Tan_DdT4EOzveQL_Video_by_megantanhweewen/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Megan_Tan_DdT4EOzveQL_Video_by_megantanhweewen/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1eNX7yR7Z_m2tfANzAFhVfRFWNpwKV0Fg&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1eNX7yR7Z_m2tfANzAFhVfRFWNpwKV0Fg&export=download",
         "report_url": "reports/IG_@Megan_Tan_DdT4EOzveQL_Video_by_megantanhweewen.html",
@@ -30779,8 +30779,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdQwL3Ahci1/",
       "gdrive_folder": "https://drive.google.com/open?id=1gkuAgqETeupD5LAnmo3D_fF1Vrs6OuVi",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/wHVqsitcaDM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/wHVqsitcaDM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40%EC%8B%A0_%E1%84%8B%E1%85%B2%E1%84%8B%E1%85%B3%E1%86%AB_yueun_shin_DdQwL3Ahci1_Video_by_yuuxeun/shot_01_mid_thumb.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40%EC%8B%A0_%E1%84%8B%E1%85%B2%E1%84%8B%E1%85%B3%E1%86%AB_yueun_shin_DdQwL3Ahci1_Video_by_yuuxeun/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1lGJO0xQWVDaI52hP2-Xd1r6tePvGJBOF&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1lGJO0xQWVDaI52hP2-Xd1r6tePvGJBOF&export=download",
         "report_url": "reports/IG_@신_유은_yueun_shin_DdQwL3Ahci1_Video_by_yuuxeun.html",
@@ -30857,8 +30857,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dcx7pQpS6zs/",
       "gdrive_folder": "https://drive.google.com/open?id=1EK51Jedrou_VlxABkztbqV8V68B_HxKI",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/il9TAYFakEU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/il9TAYFakEU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%403413882081_Dcx7pQpS6zs_Video_by_syooaann/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%403413882081_Dcx7pQpS6zs_Video_by_syooaann/shot_01_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1KCkjopt5p3xJCJPcxbeRSBts83Bu56g4&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1KCkjopt5p3xJCJPcxbeRSBts83Bu56g4&export=download",
         "report_url": "reports/IG_@3413882081_Dcx7pQpS6zs_Video_by_syooaann.html",
@@ -30938,8 +30938,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DOd8XMMjxcH/",
       "gdrive_folder": "https://drive.google.com/open?id=1M46LI4n-xF4i6uQL_fG0-D_3dwAp5-TD",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/O1wS0M_ueuM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/O1wS0M_ueuM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40Megan_Tan_DOd8XMMjxcH_Video_by_megantanhweewen/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Megan_Tan_DOd8XMMjxcH_Video_by_megantanhweewen/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1q5LoiPwKOEKeUupDU2Mf4KXD8c39qZ5e&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1q5LoiPwKOEKeUupDU2Mf4KXD8c39qZ5e&export=download",
         "report_url": "reports/IG_@Megan_Tan_DOd8XMMjxcH_Video_by_megantanhweewen.html",
@@ -31013,8 +31013,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdTeHleIqkg/",
       "gdrive_folder": "https://drive.google.com/open?id=1phw5IyEy-KGuMU0z0lEIAqv4-W5efeew",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/6P7zBTMRnEc/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/6P7zBTMRnEc/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40AL%2C_The_Creator_Videography_Reels_DdTeHleIqkg_Video_by_shogentle/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40AL%2C_The_Creator_Videography_Reels_DdTeHleIqkg_Video_by_shogentle/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1G7s1zBlYAQTZa88c5GYfIPOePrvh_dCD&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1G7s1zBlYAQTZa88c5GYfIPOePrvh_dCD&export=download",
         "report_url": "reports/IG_@AL,_The_Creator_Videography_Reels_DdTeHleIqkg_Video_by_shogentle.html",
@@ -31095,8 +31095,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dc6qXoKoYKh/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/h31imB-2msg/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/h31imB-2msg/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40iman.lizi_Dc6qXoKoYKh/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40iman.lizi_Dc6qXoKoYKh/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1mLx_1K2TFKrGUWCHPyLWTQFgETbvdJth&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1mLx_1K2TFKrGUWCHPyLWTQFgETbvdJth&export=download",
         "report_url": "reports/IG_@iman.lizi_Dc6qXoKoYKh.html",
@@ -31177,8 +31177,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdSUI9BvhqR/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/wUuBOH_prSo/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/wUuBOH_prSo/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40hayancook_DdSUI9BvhqR/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40hayancook_DdSUI9BvhqR/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1BRDBbh2AOYcxmNnCwPqcMP-vXx3hKpUn&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1BRDBbh2AOYcxmNnCwPqcMP-vXx3hKpUn&export=download",
         "report_url": "reports/IG_@hayancook_DdSUI9BvhqR.html",
@@ -31259,8 +31259,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdL6pHDSKRc/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/f1ka5ZCskLo/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/f1ka5ZCskLo/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40cushygarden_DdL6pHDSKRc/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40cushygarden_DdL6pHDSKRc/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1YtR7AKnpXOyTfma_Wq4shnZW17j4rFj2&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1YtR7AKnpXOyTfma_Wq4shnZW17j4rFj2&export=download",
         "report_url": "reports/IG_@cushygarden_DdL6pHDSKRc.html",
@@ -31341,8 +31341,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Db-S8i1hXwF/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/XgZMr2yihMA/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/XgZMr2yihMA/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40dev_zero_Db-S8i1hXwF/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40dev_zero_Db-S8i1hXwF/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1s1fDnQq5tT9R1oFDCECRHTRCIFVIhtvT&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1s1fDnQq5tT9R1oFDCECRHTRCIFVIhtvT&export=download",
         "report_url": "reports/IG_@dev_zero_Db-S8i1hXwF.html",
@@ -31423,8 +31423,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dco_DevvUla/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/935pOKl7ffw/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/935pOKl7ffw/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40nagisa.decor_Dco_DevvUla/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40nagisa.decor_Dco_DevvUla/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1f_B-4HsPYSsra232SugW0ZZrVsgoPZlA&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1f_B-4HsPYSsra232SugW0ZZrVsgoPZlA&export=download",
         "report_url": "reports/IG_@nagisa.decor_Dco_DevvUla.html",
@@ -31505,8 +31505,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdBlAWRO1Hl/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/0ZBKBTYlBHQ/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/0ZBKBTYlBHQ/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40yuto_creator_DdBlAWRO1Hl/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40yuto_creator_DdBlAWRO1Hl/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1Q81YhpI8Sem0lUSjo23Q7exxriBF0JHC&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1Q81YhpI8Sem0lUSjo23Q7exxriBF0JHC&export=download",
         "report_url": "reports/IG_@yuto_creator_DdBlAWRO1Hl.html",
@@ -31587,8 +31587,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdRGd8evPK-/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/P77hTLe5BVs/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/P77hTLe5BVs/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40beixin_DdRGd8evPK-/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40beixin_DdRGd8evPK-/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=19jME9YNP7ja2oPjPMJ3hTsj-gVOmU_NO&export=download",
         "video_url_original": "https://drive.google.com/uc?id=19jME9YNP7ja2oPjPMJ3hTsj-gVOmU_NO&export=download",
         "report_url": "reports/IG_@beixin_DdRGd8evPK-.html",
@@ -31669,8 +31669,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdKGq2TMhf4/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/ZnvOY-VtTck/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/ZnvOY-VtTck/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40layton_video_DdKGq2TMhf4/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40layton_video_DdKGq2TMhf4/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1XqZPEFRHky4VuHxVDU0x3iUqf6zYagwf&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1XqZPEFRHky4VuHxVDU0x3iUqf6zYagwf&export=download",
         "report_url": "reports/IG_@layton_video_DdKGq2TMhf4.html",
@@ -31751,8 +31751,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdPLvUpBwCl/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/ctOqcWHqXrA/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/ctOqcWHqXrA/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40kienobifilms_DdPLvUpBwCl/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40kienobifilms_DdPLvUpBwCl/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=17f4y-oTAjMpQyONUaiAmSnJ97CXc1jy_&export=download",
         "video_url_original": "https://drive.google.com/uc?id=17f4y-oTAjMpQyONUaiAmSnJ97CXc1jy_&export=download",
         "report_url": "reports/IG_@kienobifilms_DdPLvUpBwCl.html",
@@ -31833,8 +31833,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DaDFH_TSii8/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/pBSgxzAJK7o/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/pBSgxzAJK7o/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40aki_japan_DaDFH_TSii8/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40aki_japan_DaDFH_TSii8/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=17fluf1FYClqNxPm2p6a2bbW1bZ0uiw3q&export=download",
         "video_url_original": "https://drive.google.com/uc?id=17fluf1FYClqNxPm2p6a2bbW1bZ0uiw3q&export=download",
         "report_url": "reports/IG_@aki_japan_DaDFH_TSii8.html",
@@ -31915,8 +31915,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdRg_ybtlKI/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/f6X7OYQ3jUU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/f6X7OYQ3jUU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40nathanael.lct_DdRg_ybtlKI/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40nathanael.lct_DdRg_ybtlKI/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=10UmGq8XMm_Dj8SPhgT0K9CaSs-tzTm3W&export=download",
         "video_url_original": "https://drive.google.com/uc?id=10UmGq8XMm_Dj8SPhgT0K9CaSs-tzTm3W&export=download",
         "report_url": "reports/IG_@nathanael.lct_DdRg_ybtlKI.html",
@@ -31997,8 +31997,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdMrb4ARxHv/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/8uP7o0v4reI/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/8uP7o0v4reI/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40c.j.visuals_DdMrb4ARxHv/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40c.j.visuals_DdMrb4ARxHv/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1NweuL1vCEtywHwUDHP17v6gQykK82XFh&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1NweuL1vCEtywHwUDHP17v6gQykK82XFh&export=download",
         "report_url": "reports/IG_@c.j.visuals_DdMrb4ARxHv.html",
@@ -32079,8 +32079,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dc3PgRbBp-m/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/MJavmluSdyU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/MJavmluSdyU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40genya_jp_Dc3PgRbBp-m/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40genya_jp_Dc3PgRbBp-m/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1XdtYpn5pJbCYPZLi1aDT8lzqueGj_s-e&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1XdtYpn5pJbCYPZLi1aDT8lzqueGj_s-e&export=download",
         "report_url": "reports/IG_@genya_jp_Dc3PgRbBp-m.html",
@@ -32161,8 +32161,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdHGBpZOzIm/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/qqmWBhwhgHo/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/qqmWBhwhgHo/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40charlotte.arsenault_DdHGBpZOzIm/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40charlotte.arsenault_DdHGBpZOzIm/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1s6cwvJDZNkPuna2m3QB5C_g1dbwVDAAY&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1s6cwvJDZNkPuna2m3QB5C_g1dbwVDAAY&export=download",
         "report_url": "reports/IG_@charlotte.arsenault_DdHGBpZOzIm.html",
@@ -32243,8 +32243,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdO2XLIKiXo/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/WcB5f3suD-4/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/WcB5f3suD-4/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40arturbr_DdO2XLIKiXo/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40arturbr_DdO2XLIKiXo/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1zCO91r3ItXwE3DpThzN1UO5WhrBz-0Ne&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1zCO91r3ItXwE3DpThzN1UO5WhrBz-0Ne&export=download",
         "report_url": "reports/IG_@arturbr_DdO2XLIKiXo.html",
@@ -32325,8 +32325,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dc6Cxf-QRWh/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Afr7KlENu-A/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Afr7KlENu-A/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40jazziesillona_Dc6Cxf-QRWh/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40jazziesillona_Dc6Cxf-QRWh/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1bNpjZ5bqYQQNW3w1YjRMNGOdohEvBXbT&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1bNpjZ5bqYQQNW3w1YjRMNGOdohEvBXbT&export=download",
         "report_url": "reports/IG_@jazziesillona_Dc6Cxf-QRWh.html",
@@ -32407,8 +32407,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdR7dEIxzT9/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/oifTliFfxXo/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/oifTliFfxXo/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40c.j.visuals_DdR7dEIxzT9/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40c.j.visuals_DdR7dEIxzT9/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1uGEoVDI1XBuNb6GaGpnFPegaH-6EWsEz&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1uGEoVDI1XBuNb6GaGpnFPegaH-6EWsEz&export=download",
         "report_url": "reports/IG_@c.j.visuals_DdR7dEIxzT9.html",
@@ -32489,8 +32489,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdBr6LZqkFd/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Q7SAWRAZJa0/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Q7SAWRAZJa0/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40jusorok_korea_DdBr6LZqkFd/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40jusorok_korea_DdBr6LZqkFd/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=15psTu9Mpk-YsBVGdrZhhcoXwcjKIWV0p&export=download",
         "video_url_original": "https://drive.google.com/uc?id=15psTu9Mpk-YsBVGdrZhhcoXwcjKIWV0p&export=download",
         "report_url": "reports/IG_@jusorok_korea_DdBr6LZqkFd.html",
@@ -32571,8 +32571,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdRe4-xpHs2/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Hm3Z1X8yPIg/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Hm3Z1X8yPIg/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40arianballate_DdRe4-xpHs2/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40arianballate_DdRe4-xpHs2/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1roDvyfaQoRdR7Gw-dr-Hp5XsMG3g5WgI&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1roDvyfaQoRdR7Gw-dr-Hp5XsMG3g5WgI&export=download",
         "report_url": "reports/IG_@arianballate_DdRe4-xpHs2.html",
@@ -32653,8 +32653,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdD_QqPB7aW/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/erJoW89VVR0/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/erJoW89VVR0/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40genya_jp_DdD_QqPB7aW/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40genya_jp_DdD_QqPB7aW/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=17gqXCesMveA8rHtL50nj8bmzR7fmaWmB&export=download",
         "video_url_original": "https://drive.google.com/uc?id=17gqXCesMveA8rHtL50nj8bmzR7fmaWmB&export=download",
         "report_url": "reports/IG_@genya_jp_DdD_QqPB7aW.html",
@@ -32880,8 +32880,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DatbbgJviTV/",
       "gdrive_folder": "https://drive.google.com/open?id=1BZI-pZznTc7KAL7lbt-Iyj48UoJmujVC",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/-CqBPlOPgwo/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/-CqBPlOPgwo/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40kawoon.lee_DatbbgJviTV_Teaching_Nervous_System_Not_Emergency/extracted_shots/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40kawoon.lee_DatbbgJviTV_Teaching_Nervous_System_Not_Emergency/extracted_shots/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1uyhc5TVwH7m6bPYaeK3XLNHCbq5x-T7v&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1uyhc5TVwH7m6bPYaeK3XLNHCbq5x-T7v&export=download",
         "report_url": "reports/IG_@kawoon.lee_DatbbgJviTV_Teaching_Nervous_System_Not_Emergency.html",
@@ -32967,8 +32967,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DbQtoVPRMWk/",
       "gdrive_folder": "https://drive.google.com/open?id=19USS6XpFGWQSJzEzK6ZsT-g4aoCa7QSJ",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/3u5TMr-M5Tg/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/3u5TMr-M5Tg/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mercantegi_DbQtoVPRMWk_5_Cenas_Criativas_Trabalho/extracted_shots/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mercantegi_DbQtoVPRMWk_5_Cenas_Criativas_Trabalho/extracted_shots/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1n11mLGjuCdzbzAV9kaDlcB5sQnbBaITx&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1n11mLGjuCdzbzAV9kaDlcB5sQnbBaITx&export=download",
         "report_url": "reports/5 Cenas Criativas Trabalho - @mercantegi.html",
@@ -33052,8 +33052,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdBorQ2KEli/",
       "gdrive_folder": "https://drive.google.com/open?id=1_edbje9S5JP2TMQ-TXsl0h1UUA3Nz5_s",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/uCzuelnT4BU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/uCzuelnT4BU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40turapinaanastasiia_DdBorQ2KEli_How_I_Film_Alone_Cafe_UGC_Suction_Mount/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40turapinaanastasiia_DdBorQ2KEli_How_I_Film_Alone_Cafe_UGC_Suction_Mount/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1ArWLJhoOtSdUQiDsnsv1EO2tHt_bBzRG&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1ArWLJhoOtSdUQiDsnsv1EO2tHt_bBzRG&export=download",
         "report_url": "reports/How I Film Alone in a Cafe - UGC Suction Mount - @turapinaanastasiia.html",
@@ -33136,8 +33136,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DaGGMTdtawm/",
       "gdrive_folder": "https://drive.google.com/open?id=145DqOK7p01WVztGU3ZUhvoxc_JivIain",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/yK60tI_48NQ/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/yK60tI_48NQ/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40vicgaibar_DaGGMTdtawm_Cannes_Street_Fit_Check_Tripod_OOTD/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40vicgaibar_DaGGMTdtawm_Cannes_Street_Fit_Check_Tripod_OOTD/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1NM0OyKKorE8361mcGGDXUIN3Z5eIc1XW&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1NM0OyKKorE8361mcGGDXUIN3Z5eIc1XW&export=download",
         "report_url": "reports/Cannes Street Fit Check - @vicgaibar.html",
@@ -33215,8 +33215,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdLedJjsbNW/",
       "gdrive_folder": "https://drive.google.com/open?id=1RIepbYRGh8Y4hiyQeXd8L4YOGxn0N9JR",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/TMNPTUYlV_w/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/TMNPTUYlV_w/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40hannya.tattoos_DdLedJjsbNW_Asian_Dragon_Tattoo_Journey/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40hannya.tattoos_DdLedJjsbNW_Asian_Dragon_Tattoo_Journey/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1SzgWqWQ7VdtWpN-5n4OrZ9mAsEUZ66MT&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1SzgWqWQ7VdtWpN-5n4OrZ9mAsEUZ66MT&export=download",
         "report_url": "reports/IG_@hannya.tattoos_DdLedJjsbNW_Asian_Dragon_Tattoo_Journey.html",
@@ -33293,8 +33293,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdN_aljAIY0/",
       "gdrive_folder": "https://drive.google.com/open?id=1yMebk10dOCBk2OADq2utwUE2AIkuwSHV",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Mw1P7ZCe2T0/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Mw1P7ZCe2T0/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40celfstudies_DdN_aljAIY0_Day_In_My_Life_SF_Speed_Transitions/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40celfstudies_DdN_aljAIY0_Day_In_My_Life_SF_Speed_Transitions/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1BAfc_gWmcRZ6XcA6Cut48a1Ie1fREQ5s&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1BAfc_gWmcRZ6XcA6Cut48a1Ie1fREQ5s&export=download",
         "report_url": "reports/Day In My Life SF Speed Transitions - @celfstudies.html",
@@ -33373,8 +33373,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdHf_1yA4WQ/",
       "gdrive_folder": "https://drive.google.com/open?id=1CGWSETD2YW3yOMbz5cls1Bvq52URsK5y",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/XsUS14pcWi8/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/XsUS14pcWi8/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40hanoi.liebe_DdHf_1yA4WQ_Massage_and_Matcha/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40hanoi.liebe_DdHf_1yA4WQ_Massage_and_Matcha/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1TSaRvnQHJN4OYJgmhIwKHzcrG8rizyNK&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1TSaRvnQHJN4OYJgmhIwKHzcrG8rizyNK&export=download",
         "report_url": "reports/IG_@hanoi.liebe_DdHf_1yA4WQ_Massage_and_Matcha.html",
@@ -33454,8 +33454,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdAyywnSxU8/",
       "gdrive_folder": "https://drive.google.com/open?id=1GXrw8FtkoFNuUrKGp36tTGduZf1gs5hL",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/HpmvDBxTswo/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/HpmvDBxTswo/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40vnexpress_hanoi_DdAyywnSxU8_Autumn_In_Hanoi/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40vnexpress_hanoi_DdAyywnSxU8_Autumn_In_Hanoi/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1ZzBfeWAWQWqfZga331YrcV2hULvSOj2A&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1ZzBfeWAWQWqfZga331YrcV2hULvSOj2A&export=download",
         "report_url": "reports/Autumn in Hanoi - @vnexpress_hanoi.html",
@@ -33535,8 +33535,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdAYPcwgfv1/",
       "gdrive_folder": "https://drive.google.com/open?id=1C_utEcBCcYsdTEz5UtXrdf9z5feCCOF-",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/2A0zbQqLhL0/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/2A0zbQqLhL0/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40utsint_DdAYPcwgfv1_UTS_Vietnam_Open_Day_Campus_Tour/extracted_shots/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40utsint_DdAYPcwgfv1_UTS_Vietnam_Open_Day_Campus_Tour/extracted_shots/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OyvazuDf6_Ve0OsMK09aZbN-bJopz697&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OyvazuDf6_Ve0OsMK09aZbN-bJopz697&export=download",
         "report_url": "reports/UTS Vietnam Open Day Campus Tour - @utsint.html",
@@ -33612,8 +33612,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdNKlIqPagO/",
       "gdrive_folder": "https://drive.google.com/open?id=1sf_OVQkhH_jNbbaQv1Yr0p7Bvao70uSE",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/GlVZM5wuJ8U/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/GlVZM5wuJ8U/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40the.isaacelguera_DdNKlIqPagO_Kien_Truc_Chuoi_Canh_Sequence/extracted_shots/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40the.isaacelguera_DdNKlIqPagO_Kien_Truc_Chuoi_Canh_Sequence/extracted_shots/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1TghJCZcLRbKJEj5hkf2sMmzhUx0obMHo&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1TghJCZcLRbKJEj5hkf2sMmzhUx0obMHo&export=download",
         "report_url": "reports/Kien Truc Chuoi Canh Sequence - @the.isaacelguera.html",
@@ -33692,8 +33692,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DbOMM0Pu1HA/",
       "gdrive_folder": "https://drive.google.com/open?id=1Jxwli-mCsHgBFhUoZhWFH5t9X9W7joNZ",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/CmejhZh84Ls/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/CmejhZh84Ls/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40hairpositiveofficial_DbOMM0Pu1HA_House_of_Hair_One_Take_Curly_Runway/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40hairpositiveofficial_DbOMM0Pu1HA_House_of_Hair_One_Take_Curly_Runway/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1-6T09kkpt3iFsM5jk-HM4oS97FrWhEBg&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1-6T09kkpt3iFsM5jk-HM4oS97FrWhEBg&export=download",
         "report_url": "reports/House of Hair One-Take Curly Runway - @hairpositiveofficial.html",
@@ -33769,8 +33769,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdL904CMnq3/",
       "gdrive_folder": "https://drive.google.com/open?id=1KphWjU1Qq6UKnDnKwc6hBPlEov2exaB6",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/DPSyW544iJw/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/DPSyW544iJw/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40moodme.sg_DdL904CMnq3_Slow_Living_Scent_Giftspace/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40moodme.sg_DdL904CMnq3_Slow_Living_Scent_Giftspace/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1YyRPrj3FxZsvRJ7wl6nr4ShrRNVrArNy&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1YyRPrj3FxZsvRJ7wl6nr4ShrRNVrArNy&export=download",
         "report_url": "reports/Slow Living Scent & Giftspace - @moodme.sg.html",
@@ -33851,8 +33851,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdFBLQMOTwM/",
       "gdrive_folder": "https://drive.google.com/open?id=1AbENDdElh2uh30BzczOghjm--9xxeP7f",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/9eSvPFwnFmo/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/9eSvPFwnFmo/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40jassminechi_DdFBLQMOTwM_Shanghai_Coffee_Guide/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40jassminechi_DdFBLQMOTwM_Shanghai_Coffee_Guide/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1emDu_dnfJf4jjgtED7oP2WnwQ13IOoLu&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1emDu_dnfJf4jjgtED7oP2WnwQ13IOoLu&export=download",
         "report_url": "reports/The Ultimate Shanghai Coffee Guide - @jassminechi.html",
@@ -33928,8 +33928,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Db-mZWEKECo/",
       "gdrive_folder": "https://drive.google.com/open?id=1Vs39vW4CcrmGQYDf6GGW3NnfMCyYmo12",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/FKDuLkfKepY/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/FKDuLkfKepY/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40hena_film_vlog_Db-mZWEKECo_4_Cu_May_Sieu_Thi_Ulanzi_MA38_MT85/extracted_shots/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40hena_film_vlog_Db-mZWEKECo_4_Cu_May_Sieu_Thi_Ulanzi_MA38_MT85/extracted_shots/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1ynjmpJGwTi2xxrs32WP3r8nusVfIMvZL&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1ynjmpJGwTi2xxrs32WP3r8nusVfIMvZL&export=download",
         "report_url": "reports/4 Cu May Sieu Thi Bang Gia Do Ulanzi MA38 MT85 - @hena_film_vlog.html",
@@ -34013,8 +34013,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dc3ifsHTIhL/",
       "gdrive_folder": "https://drive.google.com/open?id=1TE1CCndPyCYYuVtA6nJMTOE8WhCrpg_C",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/S_gJ2XU2U7U/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/S_gJ2XU2U7U/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40lee.rabo_Dc3ifsHTIhL_Introverted_Homebody_Freelancer_Daily_Vlog/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40lee.rabo_Dc3ifsHTIhL_Introverted_Homebody_Freelancer_Daily_Vlog/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1ieEKFSw-UZ7vsoC_aWfPPbec4dirGyCt&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1ieEKFSw-UZ7vsoC_aWfPPbec4dirGyCt&export=download",
         "report_url": "reports/A Day in the Life of an Introverted Freelancer - @lee.rabo.html",
@@ -34092,8 +34092,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdGp4XftvIn/",
       "gdrive_folder": "https://drive.google.com/open?id=1DrCfVLsopXFieYTCiPaqPOd5ICV6wVBM",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/DIf9xxCY8uw/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/DIf9xxCY8uw/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40naohasa_DdGp4XftvIn_5_Outfits_Match_Cut_Walk/extracted_shots/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40naohasa_DdGp4XftvIn_5_Outfits_Match_Cut_Walk/extracted_shots/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/5%20Outfits%20Match%20Cut%20Walk%20-%20@naohasa.mp4",
         "video_url_original": "https://media.fedu.vn/videos/5%20Outfits%20Match%20Cut%20Walk%20-%20@naohasa.mp4",
         "report_url": "reports/5 Outfits Match Cut Walk - @naohasa.html",
@@ -34171,8 +34171,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dcxi128sxO9/",
       "gdrive_folder": "https://drive.google.com/open?id=1-7BlIChO1_mFvDRdYTDQAFApRQmeNOrI",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/f38MZg8fi3c/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/f38MZg8fi3c/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40sanjogchopra_Dcxi128sxO9_Dancing_To_The_Beat_Gym_Motivation/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40sanjogchopra_Dcxi128sxO9_Dancing_To_The_Beat_Gym_Motivation/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1Kri4_F8TcvKYfeYpgVKAIoet_WUCHZ8-&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1Kri4_F8TcvKYfeYpgVKAIoet_WUCHZ8-&export=download",
         "report_url": "reports/IG_@sanjogchopra_Dcxi128sxO9_Dancing_To_The_Beat_Gym_Motivation.html",
@@ -34252,8 +34252,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdHMOB0xfd1/",
       "gdrive_folder": "https://drive.google.com/open?id=1JYbmscjwapUSFA9qM4zxdjxotMVSNkfc",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/CAc3x1or4G0/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/CAc3x1or4G0/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40lizzypalios_DdHMOB0xfd1_Content_Creation_Process/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40lizzypalios_DdHMOB0xfd1_Content_Creation_Process/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1g5cT9WazmMofokiaPPV_xi7gSfh1F08Y&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1g5cT9WazmMofokiaPPV_xi7gSfh1F08Y&export=download",
         "report_url": "reports/IG_@lizzypalios_DdHMOB0xfd1_Content_Creation_Process.html",
@@ -34329,8 +34329,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcoGfdghNwd/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Ipg_eELzDzI/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Ipg_eELzDzI/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40treechurchlogan_DcoGfdghNwd_Bring_A_Friend_To_Church/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40treechurchlogan_DcoGfdghNwd_Bring_A_Friend_To_Church/shot_03_mid.webp",
         "video_url": "",
         "video_url_original": "",
         "report_url": "reports/Bring A Friend To Church Skit - @treechurchlogan.html",
@@ -34394,8 +34394,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/tattebakery/",
       "gdrive_folder": "https://drive.google.com/open?id=11KrjCL35NeaATtV2AePDjVWj0j90ywPY",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/-St6SoxJsGE/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/-St6SoxJsGE/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40tattebakery_DcJM7AWOa___Soundtrack_Of_Newest_Cafe_NYC/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40tattebakery_DcJM7AWOa___Soundtrack_Of_Newest_Cafe_NYC/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1EDcHyk7Pewhlrh6MCnemcTT3RnTNmgZ_&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1EDcHyk7Pewhlrh6MCnemcTT3RnTNmgZ_&export=download",
         "report_url": "reports/Soundtrack of Newest Cafe NYC - @tattebakery.html",
@@ -34471,8 +34471,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dcmav1VBv4H/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/L-UJlBb0fqk/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/L-UJlBb0fqk/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40kristinagoose_Dcmav1VBv4H_Casual_Make_It_Bomb_Outfit_Transition/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40kristinagoose_Dcmav1VBv4H_Casual_Make_It_Bomb_Outfit_Transition/shot_01_mid.webp",
         "video_url": "",
         "video_url_original": "",
         "report_url": "reports/Casual But Make It Bomb Outfit Transition - @kristinagoose.html",
@@ -34536,8 +34536,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DbH76S5yg5W/",
       "gdrive_folder": "https://drive.google.com/open?id=1-O9WxOLsK1gVAsxJh9ZZT7Ni4HxjImrz",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/3Oz60JvZw_0/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/3Oz60JvZw_0/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40saebomoh_DbH76S5yg5W_Summer_Hong_Kong_Travel_Vlog/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40saebomoh_DbH76S5yg5W_Summer_Hong_Kong_Travel_Vlog/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1AnCtKf6UV1sfsCGjPQyn3fmhSGb1aiIa&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1AnCtKf6UV1sfsCGjPQyn3fmhSGb1aiIa&export=download",
         "report_url": "reports/A Little Hong Kong A Lot Of Happiness - @saebomoh.html",
@@ -34613,8 +34613,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcxgmP1zZPk/",
       "gdrive_folder": "https://drive.google.com/open?id=1daXkschS5VsG6IsiZ6RIgWNe8_TSYn12",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/lURot6amD3k/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/lURot6amD3k/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40kisho_men_DcxgmP1zZPk_Allblack_Is_My_Dominion/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40kisho_men_DcxgmP1zZPk_Allblack_Is_My_Dominion/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1t1YNQmudiJ5nAv5JdpOoreB8lKH19IYm&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1t1YNQmudiJ5nAv5JdpOoreB8lKH19IYm&export=download",
         "report_url": "reports/IG_@kisho_men_DcxgmP1zZPk_Allblack_Is_My_Dominion.html",
@@ -34678,8 +34678,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdBnto_O0He/",
       "gdrive_folder": "https://drive.google.com/open?id=1EowHEhv1gKD7xejitZkm5hc8OK1D_eq0",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/cgsrFOmW3FY/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/cgsrFOmW3FY/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40korea_bigmama_DdBnto_O0He_Banana_Snickers_Twist/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40korea_bigmama_DdBnto_O0He_Banana_Snickers_Twist/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1PmB81EDu74LBZQe1gaDq96H9osSLm0bc&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1PmB81EDu74LBZQe1gaDq96H9osSLm0bc&export=download",
         "report_url": "reports/IG_@korea_bigmama_DdBnto_O0He_Banana_Snickers_Twist.html",
@@ -34743,8 +34743,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdH6HGNxEYT/",
       "gdrive_folder": "https://drive.google.com/open?id=11KKOJuXLuykv1ZlksHdjqcnk1S-9ek02",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/3gKpH1_-6_Y/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/3gKpH1_-6_Y/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40quinematic_DdH6HGNxEYT_Time_To_Go_For_A_Run/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40quinematic_DdH6HGNxEYT_Time_To_Go_For_A_Run/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1KKgy-jCjS4Is3jcuGuKkQaP6TBjOhULP&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1KKgy-jCjS4Is3jcuGuKkQaP6TBjOhULP&export=download",
         "report_url": "reports/Time To Go For A Run - @quinematic.html",
@@ -34808,8 +34808,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dc3DUsvpkrP/",
       "gdrive_folder": "https://drive.google.com/open?id=1gZ8vi0mkdIejL6YPvrSIGtAYT02YQ5Cz",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/_BMNrbhe5OA/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/_BMNrbhe5OA/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40dimasyudhystira_Dc3DUsvpkrP_Gunung_Sumbing_Trekking_Match_Cut/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40dimasyudhystira_Dc3DUsvpkrP_Gunung_Sumbing_Trekking_Match_Cut/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=18MEyTu0X9v_9lJyQJSfoWrU04xZP5dtc&export=download",
         "video_url_original": "https://drive.google.com/uc?id=18MEyTu0X9v_9lJyQJSfoWrU04xZP5dtc&export=download",
         "report_url": "reports/Gunung Sumbing Trekking Match Cut - @dimasyudhystira.html",
@@ -34885,8 +34885,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DbA22ywhMSI/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/XVBMFcjNqlM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/XVBMFcjNqlM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40ju_seobang_DbA22ywhMSI_Steal_Father_In_Law_Snacks/shot_08_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40ju_seobang_DbA22ywhMSI_Steal_Father_In_Law_Snacks/shot_08_mid.webp",
         "video_url": "",
         "video_url_original": "",
         "report_url": "reports/IG_@ju_seobang_DbA22ywhMSI_Steal_Father_In_Law_Snacks.html",
@@ -34962,8 +34962,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdF81brAiIj/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/7eSbqf-WZoA/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/7eSbqf-WZoA/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40allure.cafebar_DdF81brAiIj_The_Place_You_Wanna_Be/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40allure.cafebar_DdF81brAiIj_The_Place_You_Wanna_Be/shot_01_mid.webp",
         "video_url": "",
         "video_url_original": "",
         "report_url": "reports/IG_@allure.cafebar_DdF81brAiIj_The_Place_You_Wanna_Be.html",
@@ -35027,8 +35027,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DaBLA-QJcrk/",
       "gdrive_folder": "https://drive.google.com/open?id=1gWe4uEuHlmLN6ImVnvT98cDYsB0tz_Dl",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/nyW_YJ5InZU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/nyW_YJ5InZU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40steven.vuu_DaBLA-QJcrk_How_I_Wake_Up_Skit/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40steven.vuu_DaBLA-QJcrk_How_I_Wake_Up_Skit/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=10kdcqpe1Ubu7-Rxinb0gdmrGcrDzE6oE&export=download",
         "video_url_original": "https://drive.google.com/uc?id=10kdcqpe1Ubu7-Rxinb0gdmrGcrDzE6oE&export=download",
         "report_url": "reports/IG_@steven.vuu_DaBLA-QJcrk_How_I_Wake_Up_Skit.html",
@@ -35092,8 +35092,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdGRCKwsaaI/",
       "gdrive_folder": "https://drive.google.com/open?id=1Z2Uovd7AL7uKMnhRpBsTfc6mJ7U9RwSY",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/fHViIAg_MCM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/fHViIAg_MCM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40kulniyasally_DdGRCKwsaaI_Kamera_05x_Behind_The_Scene_Food_POV/extracted_shots/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40kulniyasally_DdGRCKwsaaI_Kamera_05x_Behind_The_Scene_Food_POV/extracted_shots/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1_a0AIgmkErEXjrITbRZ2faejtIO-Wred&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1_a0AIgmkErEXjrITbRZ2faejtIO-Wred&export=download",
         "report_url": "reports/IG_@kulniyasally_DdGRCKwsaaI_Kamera_05x_Behind_The_Scene_Food_POV.html",
@@ -35157,8 +35157,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdLsL-cSekL/",
       "gdrive_folder": "https://drive.google.com/open?id=1rjW471Zu_gi1z0G-rV7sOnuhGM1aX1jq",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/KBkmSbkFWuM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/KBkmSbkFWuM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40hsuan_yunn_DdLsL-cSekL_Outdoor_Fashion_Match_Cut_Gear_Showcase/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40hsuan_yunn_DdLsL-cSekL_Outdoor_Fashion_Match_Cut_Gear_Showcase/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=18lCFHqwYjPDczHjkMKye6RlUF8e9gJt4&export=download",
         "video_url_original": "https://drive.google.com/uc?id=18lCFHqwYjPDczHjkMKye6RlUF8e9gJt4&export=download",
         "report_url": "reports/Outdoor Fashion Match Cut Gear Showcase - @hsuan_yunn.html",
@@ -35234,8 +35234,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdK6GtHJPrH/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/QJXngmhW0fE/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/QJXngmhW0fE/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40breth.co_DdK6GtHJPrH_Viral_Skateboard_Booth_Tour_Central_Market/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40breth.co_DdK6GtHJPrH_Viral_Skateboard_Booth_Tour_Central_Market/shot_01_mid.webp",
         "video_url": "",
         "video_url_original": "",
         "report_url": "reports/IG_@breth.co_DdK6GtHJPrH_Viral_Skateboard_Booth_Tour_Central_Market.html",
@@ -35299,8 +35299,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdM7gO4yD-c/",
       "gdrive_folder": "https://drive.google.com/open?id=1T7j9z63Hh4qD1c86e01Yd-H_2pB1oQeW",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/7jAFT67i58E/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/7jAFT67i58E/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40steven.vuu_DdM7gO4yD-c_Meta_RayBan_Hero_Cosmetics_Skit/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40steven.vuu_DdM7gO4yD-c_Meta_RayBan_Hero_Cosmetics_Skit/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=11wpzTiDpJhuYHR2YtFHf4YNnYBH0QnqM&export=download",
         "video_url_original": "https://drive.google.com/uc?id=11wpzTiDpJhuYHR2YtFHf4YNnYBH0QnqM&export=download",
         "report_url": "reports/Meta Ray-Ban AI vs Tri Mun Hero Cosmetics Skit - @steven.vuu.html",
@@ -35364,8 +35364,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdJaKjQCMTm/",
       "gdrive_folder": "https://drive.google.com/open?id=1j4DIeOUcRDlGJVjvfLBO_2bq-8JQu9V6",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/YQpg4oROHiE/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/YQpg4oROHiE/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40yegor.sky_DdJaKjQCMTm_How_To_Film_Yourself_In_City/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40yegor.sky_DdJaKjQCMTm_How_To_Film_Yourself_In_City/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1gaJv5LhE1f595ygYeZu1pBBMi2xJAyVp&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1gaJv5LhE1f595ygYeZu1pBBMi2xJAyVp&export=download",
         "report_url": "reports/IG_@yegor.sky_DdJaKjQCMTm_How_To_Film_Yourself_In_City.html",
@@ -35613,8 +35613,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DaB-gO6hvPX/",
       "gdrive_folder": "https://drive.google.com/open?id=13_XfCZ1WlHUI2E10MsvNS6UQ-75THvh5",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/MOk3zCj3y1w/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/MOk3zCj3y1w/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40tsangtastic_DaB-gO6hvPX_Tory_Burch_Summer_Unboxing/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40tsangtastic_DaB-gO6hvPX_Tory_Burch_Summer_Unboxing/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=18jvQr_-TorX0VD2gTJqVguNwLrmIrR_B&export=download",
         "video_url_original": "https://drive.google.com/uc?id=18jvQr_-TorX0VD2gTJqVguNwLrmIrR_B&export=download",
         "report_url": "reports/IG_@tsangtastic_DaB-gO6hvPX_Tory_Burch_Summer_Unboxing.html",
@@ -35695,8 +35695,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdCRQnBI4ny/",
       "gdrive_folder": "https://drive.google.com/open?id=1LcqCpSfJI4OSltUd_8SHkyUvJWsVL3b7",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/L1fF6DjIR4Q/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/L1fF6DjIR4Q/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40shogentle_DdCRQnBI4ny_Fast_Food_Outsells_Restaurant/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40shogentle_DdCRQnBI4ny_Fast_Food_Outsells_Restaurant/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Fast%20Food%20Outsells%20Restaurant%20-%20@shogentle.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Fast%20Food%20Outsells%20Restaurant%20-%20@shogentle.mp4",
         "report_url": "reports/IG_@shogentle_DdCRQnBI4ny_Fast_Food_Outsells_Restaurant.html",
@@ -35780,8 +35780,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcQy-eEOIHc/",
       "gdrive_folder": "https://drive.google.com/open?id=1EsMUc49uYY3H7kLSkqwiN4h8xWAMLT9y",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/ZwfjHjE4E5c/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/ZwfjHjE4E5c/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40aidana_adilkassym_DcQy-eEOIHc_Tornado_Kick_Martial_Arts_Kinetic_Hook/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40aidana_adilkassym_DcQy-eEOIHc_Tornado_Kick_Martial_Arts_Kinetic_Hook/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1KVv2CMmuZdADiZwFXXlku6SHy6aWcf5_&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1KVv2CMmuZdADiZwFXXlku6SHy6aWcf5_&export=download",
         "report_url": "reports/Tornado Kick Martial Arts Kinetic Hook - @aidana_adilkassym.html",
@@ -35864,8 +35864,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcxwKHYoBFv/",
       "gdrive_folder": "https://drive.google.com/open?id=1e9HUEN86EvCHqEC-9RG00x1ny6LxBIkD",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/dOAClsRWJdA/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/dOAClsRWJdA/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40critos_pro_DcxwKHYoBFv_The_Art_of_Consistency/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40critos_pro_DcxwKHYoBFv_The_Art_of_Consistency/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1qePWFj98qPZH6DvP8mHCWEQhFPizq_lW&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1qePWFj98qPZH6DvP8mHCWEQhFPizq_lW&export=download",
         "report_url": "reports/The Art of Consistency - @critos_pro.html",
@@ -35948,8 +35948,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DawDiT2M1p8/",
       "gdrive_folder": "https://drive.google.com/open?id=1WPj3Ds09SkUSZkRDZAcwS43omIEjte9Z",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/l7MBARAlhZI/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/l7MBARAlhZI/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40jamison.lange_DawDiT2M1p8_Coffee_Outfit_Match_Cut_Fashion/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40jamison.lange_DawDiT2M1p8_Coffee_Outfit_Match_Cut_Fashion/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1D9q-okkJWT7-s825z90q-bNGr1ivh5kG&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1D9q-okkJWT7-s825z90q-bNGr1ivh5kG&export=download",
         "report_url": "reports/Coffee + Outfit Match Cut Transition - @jamison.lange.html",
@@ -36031,8 +36031,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DaH7X34NTNX/",
       "gdrive_folder": "https://drive.google.com/open?id=1z1dc4ozpSK9m95GwFxr-LF0dh20R1-f8",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/PlLJL_WCLGE/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/PlLJL_WCLGE/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mako__go_DaH7X34NTNX_Palermo_Sicily/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mako__go_DaH7X34NTNX_Palermo_Sicily/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Palermo%20Sicily%20Static%20Shots%20-%20@mako__go.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Palermo%20Sicily%20Static%20Shots%20-%20@mako__go.mp4",
         "report_url": "reports/Palermo Sicily Static Shots - @mako__go.html",
@@ -36115,8 +36115,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdEshZtz9Rb/",
       "gdrive_folder": "https://drive.google.com/open?id=1Px04k5l7_xJAuv3BpaSd7LZLNz-9HjDT",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/dGZ-cPgXXEo/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/dGZ-cPgXXEo/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40joshdiazfilms_DdEshZtz9Rb_Lifestyle_Habit_Cinematic_Routine/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40joshdiazfilms_DdEshZtz9Rb_Lifestyle_Habit_Cinematic_Routine/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1q04wvmL7rGGdODQEqmGF_oxdvuin4YsZ&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1q04wvmL7rGGdODQEqmGF_oxdvuin4YsZ&export=download",
         "report_url": "reports/Lifestyle Habit & Cinematic Routine - @joshdiazfilms.html",
@@ -36200,8 +36200,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdF-qr0s4Kk/",
       "gdrive_folder": "https://drive.google.com/open?id=1G4OYFuArGebQVN5wHfIagrnpp_SMxkuB",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/0tRKUWW8hdU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/0tRKUWW8hdU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40neolumo.uralsk_DdF-qr0s4Kk_Spa_Y_Khoa/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40neolumo.uralsk_DdF-qr0s4Kk_Spa_Y_Khoa/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1wK3fwcyV1BuCOMObY-5thscrCtdnwOqn&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1wK3fwcyV1BuCOMObY-5thscrCtdnwOqn&export=download",
         "report_url": "reports/IG_@neolumo.uralsk_DdF-qr0s4Kk_Spa_Y_Khoa.html",
@@ -36283,8 +36283,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dc3immEILSE/",
       "gdrive_folder": "https://drive.google.com/open?id=1MsLWqdOZVm6QKJHV7b8b5QYtsEFsMgEC",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/dWprO8Lf7QE/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/dWprO8Lf7QE/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40watch.gabe_Dc3immEILSE_Build_B_Roll_Library_Year/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40watch.gabe_Dc3immEILSE_Build_B_Roll_Library_Year/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1J1ldw7-sIPUHDIL0SIRjvM-KGC2bcz2B&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1J1ldw7-sIPUHDIL0SIRjvM-KGC2bcz2B&export=download",
         "report_url": "reports/Xay_Dung_Kho_B_Roll_Dung_1_Nam_-_@watch.gabe.html",
@@ -36348,8 +36348,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/Gabe_Harris/",
       "gdrive_folder": "https://drive.google.com/open?id=1a0IDCkNY-ldnUxxfaTH5tn-q-M_U4E1v",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/MSKF05NeqLc/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/MSKF05NeqLc/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40Gabe_Harris_Dc3ih_5jlqz_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Gabe_Harris_Dc3ih_5jlqz_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@Gabe_Harris_Dc3ih_5jlqz_Carousel_Analysis.html",
@@ -36432,8 +36432,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdBDvZph1od/",
       "gdrive_folder": "https://drive.google.com/open?id=1kIvOxphPKOBP3TcOhGw50wmUAy1u0UPs",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/a8CBnpPL__c/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/a8CBnpPL__c/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40hey.lirules_DdBDvZph1od_Hoi_An_Natural_Mask_Transitions/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40hey.lirules_DdBDvZph1od_Hoi_An_Natural_Mask_Transitions/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Hoi%20An%20Natural%20Mask%20Transitions%20-%20@hey.lirules.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Hoi%20An%20Natural%20Mask%20Transitions%20-%20@hey.lirules.mp4",
         "report_url": "reports/Hoi An Natural Mask Transitions - @hey.lirules.html",
@@ -36516,8 +36516,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dc1w07upyNF/",
       "gdrive_folder": "https://drive.google.com/open?id=1BALvZL0ldFb4w1u6RblSleE3Ew0jPGLB",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/4PPt0Cg-6q8/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/4PPt0Cg-6q8/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40alena.feda_Dc1w07upyNF_Food_Filming_Mastery_From_Scratch/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40alena.feda_Dc1w07upyNF_Food_Filming_Mastery_From_Scratch/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1zR9CUwuztuob3HOX1RnhB4jADDXJiq3i&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1zR9CUwuztuob3HOX1RnhB4jADDXJiq3i&export=download",
         "report_url": "reports/Food Filming & Styling Mastery - @alena.feda.html",
@@ -36599,8 +36599,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcyS2KEm7-v/",
       "gdrive_folder": "https://drive.google.com/drive/folders/IG_@ulanzi.global_DcyS2KEm7-v_Ulanzi_LA30_RGB_Air_Tube_Light",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Xmdi89QepFs/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Xmdi89QepFs/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40ulanzi.global_DcyS2KEm7-v_Ulanzi_LA30_RGB_Air_Tube_Light/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40ulanzi.global_DcyS2KEm7-v_Ulanzi_LA30_RGB_Air_Tube_Light/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1jRNAcRduPQEH1IhdgQLF5vFtvtSGIQsT&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1jRNAcRduPQEH1IhdgQLF5vFtvtSGIQsT&export=download",
         "report_url": "reports/IG_@ulanzi.global_DcyS2KEm7-v_Ulanzi_LA30_RGB_Air_Tube_Light.html",
@@ -36683,8 +36683,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcoPBXdDPro/",
       "gdrive_folder": "https://drive.google.com/open?id=1fpyyC9R_VTSGbGweluV1L8q7xoPzr0Z_",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/XNih0j_1mRE/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/XNih0j_1mRE/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40inbex.id_DcoPBXdDPro_Lighting_Tripod_Setup_Guide/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40inbex.id_DcoPBXdDPro_Lighting_Tripod_Setup_Guide/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1bEFPaWfGz2rIq39mYhHQ3sRrVSPF75gb&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1bEFPaWfGz2rIq39mYhHQ3sRrVSPF75gb&export=download",
         "report_url": "reports/IG_@inbex.id_DcoPBXdDPro_Lighting_Tripod_Setup_Guide.html",
@@ -36767,8 +36767,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcyDbGmItDV/",
       "gdrive_folder": "https://drive.google.com/open?id=1K-HsLMQnyrJPtNaW71H0IQC6OtGybNrq",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/RuCS8INJQYs/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/RuCS8INJQYs/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40shogentle_DcyDbGmItDV_One_Lamp_Beats_Five/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40shogentle_DcyDbGmItDV_One_Lamp_Beats_Five/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/One%20Lamp%20Beats%20Five%20-%20@shogentle.mp4",
         "video_url_original": "https://media.fedu.vn/videos/One%20Lamp%20Beats%20Five%20-%20@shogentle.mp4",
         "report_url": "reports/IG_@shogentle_DcyDbGmItDV_One_Lamp_Beats_Five.html",
@@ -36851,8 +36851,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dca9-aWotLM/",
       "gdrive_folder": "https://drive.google.com/open?id=1VXI2neew872QlO8zaeUiW2uJhSufX_aQ",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/6m_o80edzoY/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/6m_o80edzoY/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40_mubeenart_Dca9-aWotLM_Unboxing_Ulanzi_LM01/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40_mubeenart_Dca9-aWotLM_Unboxing_Ulanzi_LM01/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1RZS2u3QQEbf5eGDRSFI4LBonlcugzIXL&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1RZS2u3QQEbf5eGDRSFI4LBonlcugzIXL&export=download",
         "report_url": "reports/IG_@_mubeenart_Dca9-aWotLM_Unboxing_Ulanzi_LM01.html",
@@ -36936,8 +36936,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DZXpNj_IveV/",
       "gdrive_folder": "https://drive.google.com/open?id=1_fhbSxPGnlm4uZbZ54mgD9qCg7sJ4Xo-",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/tEX8LMcMSPc/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/tEX8LMcMSPc/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40alexboissetgrowth_DZXpNj_IveV_Masterclass_Crecer_En_Redes/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40alexboissetgrowth_DZXpNj_IveV_Masterclass_Crecer_En_Redes/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1_QYS1Ow3NNP46_He_A93NML7WATIiBjv&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1_QYS1Ow3NNP46_He_A93NML7WATIiBjv&export=download",
         "report_url": "reports/IG_@alexboissetgrowth_DZXpNj_IveV_Masterclass_Crecer_En_Redes.html",
@@ -37021,8 +37021,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DbVhTUiznEp/",
       "gdrive_folder": "https://drive.google.com/open?id=1ezHBSOtXaYsct9HqWLsiJ_sPHHwGXGc1",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/JwbaPAVbByY/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/JwbaPAVbByY/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40cafe.pilgrim_DbVhTUiznEp_Cafe_Saan_Euljiro/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40cafe.pilgrim_DbVhTUiznEp_Cafe_Saan_Euljiro/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1Qim0RwweqzjFIRpOTdbh37ndlqf5E9ks&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1Qim0RwweqzjFIRpOTdbh37ndlqf5E9ks&export=download",
         "report_url": "reports/IG_@cafe.pilgrim_DbVhTUiznEp_Cafe_Saan_Euljiro.html",
@@ -37106,8 +37106,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DbJcoLdssK6/",
       "gdrive_folder": "https://drive.google.com/drive/folders/IG_@nicorauchenwald_DbJcoLdssK6_99_Laps_Prep_Day_In_The_Life",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/J8zmwkClpbo/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/J8zmwkClpbo/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40nicorauchenwald_DbJcoLdssK6_99_Laps_Prep_Day_In_The_Life/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40nicorauchenwald_DbJcoLdssK6_99_Laps_Prep_Day_In_The_Life/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1Ns71lXO-22gOPivFbA-irIc52c1B4qjw&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1Ns71lXO-22gOPivFbA-irIc52c1B4qjw&export=download",
         "report_url": "reports/IG_@nicorauchenwald_DbJcoLdssK6_99_Laps_Prep_Day_In_The_Life.html",
@@ -37190,8 +37190,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dc-6BFdi7bU/",
       "gdrive_folder": "https://drive.google.com/open?id=1skJy6ziPGvGdFFXdFSgaJGKKuVvZdhPq",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/NTdVCpdXFKU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/NTdVCpdXFKU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40yegor.sky_Dc-6BFdi7bU_Cinematic_Suitcase_Sequence/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40yegor.sky_Dc-6BFdi7bU_Cinematic_Suitcase_Sequence/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1oGjl97iy_prEZ8RIAKIyJnLucJO8J03p&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1oGjl97iy_prEZ8RIAKIyJnLucJO8J03p&export=download",
         "report_url": "reports/IG_@yegor.sky_Dc-6BFdi7bU_Cinematic_Suitcase_Sequence.html",
@@ -37276,8 +37276,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcgN1bsKUmi/",
       "gdrive_folder": "https://drive.google.com/open?id=17onmcIyjEG8W38B32ArnNk5EmNF2Ly2G",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Iy-dHg2AYio/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Iy-dHg2AYio/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40etaemin_DcgN1bsKUmi_Transition_Into_Running_Mode/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40etaemin_DcgN1bsKUmi_Transition_Into_Running_Mode/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1mLIj6JvUMgcacYgzVDCjKBgJ-rE7NOBE&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1mLIj6JvUMgcacYgzVDCjKBgJ-rE7NOBE&export=download",
         "report_url": "reports/IG_@etaemin_DcgN1bsKUmi_Transition_Into_Running_Mode.html",
@@ -37364,8 +37364,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dc9LUXLAHkc/",
       "gdrive_folder": "https://drive.google.com/open?id=1hIyEsw3ySne3E8YUD_xtyqcJFx1wROpF",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/DiQtHMces9M/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/DiQtHMces9M/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40jesussropero_Dc9LUXLAHkc_Getting_Ready_Faster_Than_Ever/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40jesussropero_Dc9LUXLAHkc_Getting_Ready_Faster_Than_Ever/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1qAPo7OkR19CftnE5L8_9-7OE8FDU3ky1&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1qAPo7OkR19CftnE5L8_9-7OE8FDU3ky1&export=download",
         "report_url": "reports/Getting Ready Faster Than Ever - @jesussropero.html",
@@ -37448,8 +37448,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DbILcfyxZot/",
       "gdrive_folder": "https://drive.google.com/open?id=1d6tpi3b5AWIY9Vpl0YQP_Dhh9BJv_ms-",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/v93J2Qy-Ap4/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/v93J2Qy-Ap4/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40layton_video_DbILcfyxZot_6_Shots_in_60_Seconds/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40layton_video_DbILcfyxZot_6_Shots_in_60_Seconds/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1SrDm0nCkv5Z3fjdn7KyNsCVzQeiiaFNj&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1SrDm0nCkv5Z3fjdn7KyNsCVzQeiiaFNj&export=download",
         "report_url": "reports/IG_@layton_video_DbILcfyxZot_6_Shots_in_60_Seconds.html",
@@ -37529,8 +37529,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Db_EEZtjJBI/",
       "gdrive_folder": "https://drive.google.com/open?id=1glu30c5zhOll3t45nH-G9RhILc02a7rE",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/VEu1k7Ck4dI/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/VEu1k7Ck4dI/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40wowshoebwow_Db_EEZtjJBI_Moving_Postcards_London_Trafalgar/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40wowshoebwow_Db_EEZtjJBI_Moving_Postcards_London_Trafalgar/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=16PC9R6EeatEA4RpO5f2vhqCAt3kic08P&export=download",
         "video_url_original": "https://drive.google.com/uc?id=16PC9R6EeatEA4RpO5f2vhqCAt3kic08P&export=download",
         "report_url": "reports/IG_@wowshoebwow_Db_EEZtjJBI_Moving_Postcards_London_Trafalgar.html",
@@ -37610,8 +37610,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Db5TrGYlKbD/",
       "gdrive_folder": "https://drive.google.com/open?id=1sjXi_rTTKJ4pXMdDy720bLTzbCl_WyXw",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/aqyMeAzl2ZU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/aqyMeAzl2ZU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40gogosapu_Db5TrGYlKbD_Still_vs_Moving_Frame_Story/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40gogosapu_Db5TrGYlKbD_Still_vs_Moving_Frame_Story/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1Z40dz-d3MDcWkgu4TenxKVnbJXO6pytY&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1Z40dz-d3MDcWkgu4TenxKVnbJXO6pytY&export=download",
         "report_url": "reports/IG_@gogosapu_Db5TrGYlKbD_Still_vs_Moving_Frame_Story.html",
@@ -37691,8 +37691,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcOUP2PsMsP/",
       "gdrive_folder": "https://drive.google.com/open?id=1SYMRNlx7b3TN8fQiWumiqkpePaJ3k__s",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/tTPzWV9Mn9Y/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/tTPzWV9Mn9Y/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40neolumo.uralsk_DcOUP2PsMsP_Medical_Commercial_Authority/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40neolumo.uralsk_DcOUP2PsMsP_Medical_Commercial_Authority/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1l379bqqjzcr2763cPlJLq5LvDaF49qij&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1l379bqqjzcr2763cPlJLq5LvDaF49qij&export=download",
         "report_url": "reports/IG_@neolumo.uralsk_DcOUP2PsMsP_Medical_Commercial_Authority.html",
@@ -37766,8 +37766,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcVzQCSP1MR/",
       "gdrive_folder": "https://drive.google.com/open?id=1DYkTfMHquImgLh_7TkxVt44o8KPoxvVz",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/rGys2gaB080/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/rGys2gaB080/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40hena_film_vlog_DcVzQCSP1MR_Healing_Homecoming_Daily_Vlog/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40hena_film_vlog_DcVzQCSP1MR_Healing_Homecoming_Daily_Vlog/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1gwXcUvDhLvYtmfcMkn1p-Er1y39drZHP&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1gwXcUvDhLvYtmfcMkn1p-Er1y39drZHP&export=download",
         "report_url": "reports/IG_@hena_film_vlog_DcVzQCSP1MR_Healing_Homecoming_Daily_Vlog.html",
@@ -37847,8 +37847,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcJIT4DzPhj/",
       "gdrive_folder": "https://drive.google.com/open?id=1UBG-KF3IOIDrj6Y-CfbV3pU2B-Iint5h",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/UOCcJPbUUzI/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/UOCcJPbUUzI/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40jackwebstter_DcJIT4DzPhj_Minimalist_Discipline_Chiaroscuro/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40jackwebstter_DcJIT4DzPhj_Minimalist_Discipline_Chiaroscuro/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1QikdPm6QHGPYLbXxbZTECXwfSgkq1Vhr&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1QikdPm6QHGPYLbXxbZTECXwfSgkq1Vhr&export=download",
         "report_url": "reports/IG_@jackwebstter_DcJIT4DzPhj_Minimalist_Discipline_Chiaroscuro.html",
@@ -37928,8 +37928,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcbJDDNi7h8/",
       "gdrive_folder": "https://drive.google.com/open?id=10qCN6xKJwbCxrgeEuLg37lvPMlZAWiI2",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/y0SEnI0K67k/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/y0SEnI0K67k/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40srdtrv_DcbJDDNi7h8_Behind_The_Scenes_Directing_Mastery/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40srdtrv_DcbJDDNi7h8_Behind_The_Scenes_Directing_Mastery/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1L4__ItnXK9Jfio2B3BRjpDsF6WU88J8S&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1L4__ItnXK9Jfio2B3BRjpDsF6WU88J8S&export=download",
         "report_url": "reports/IG_@srdtrv_DcbJDDNi7h8_Behind_The_Scenes_Directing_Mastery.html",
@@ -38009,8 +38009,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Db7_3rpgK5c/",
       "gdrive_folder": "https://drive.google.com/open?id=1rodEc-uWIFfruN6EVV7pqn6_l08dOmD-",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/4FvRvKZFlSk/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/4FvRvKZFlSk/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40withgeorgy_Db7_3rpgK5c_Cinematic_Travel_iPhone_Mastery/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40withgeorgy_Db7_3rpgK5c_Cinematic_Travel_iPhone_Mastery/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1JI_iY1PwEQHv3ls3IQnguX4QWSXhQlZf&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1JI_iY1PwEQHv3ls3IQnguX4QWSXhQlZf&export=download",
         "report_url": "reports/IG_@withgeorgy_Db7_3rpgK5c_Cinematic_Travel_iPhone_Mastery.html",
@@ -38090,8 +38090,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcYxC8wvt1z/",
       "gdrive_folder": "https://drive.google.com/open?id=1vsHh7QP4U8emuEuKuBUcUi4ELjlWQL4j",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/rkkBFSt5hG8/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/rkkBFSt5hG8/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40bewoom__DcYxC8wvt1z_Sasohan_Daejeon_Hanok_Serenity/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40bewoom__DcYxC8wvt1z_Sasohan_Daejeon_Hanok_Serenity/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1ubBDHEUI2-Rz-YYYFkm23mzs4QAxg41W&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1ubBDHEUI2-Rz-YYYFkm23mzs4QAxg41W&export=download",
         "report_url": "reports/IG_@bewoom__DcYxC8wvt1z_Sasohan_Daejeon_Hanok_Serenity.html",
@@ -38173,8 +38173,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcWEp8-swbB/",
       "gdrive_folder": "https://drive.google.com/open?id=1G2xabre631yRXxAs8hkEykoVvzCKauJg",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/JOB1EYy6Utc/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/JOB1EYy6Utc/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40onethebaha_DcWEp8-swbB_Seamless_Spin_Whip_Pan_Tutorial/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40onethebaha_DcWEp8-swbB_Seamless_Spin_Whip_Pan_Tutorial/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=15YEN2ogmuA_SU2GLrqbM36QgTewUDvR_&export=download",
         "video_url_original": "https://drive.google.com/uc?id=15YEN2ogmuA_SU2GLrqbM36QgTewUDvR_&export=download",
         "report_url": "reports/IG_@onethebaha_DcWEp8-swbB_Seamless_Spin_Whip_Pan_Tutorial.html",
@@ -38258,8 +38258,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/brandon.dtd/",
       "gdrive_folder": "https://drive.google.com/open?id=1TKQpa0f7lLSvOjz8zDax64P6tGjIF19q",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/-eGvjfDfbC8/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/-eGvjfDfbC8/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40brandon.dtd_DcTbD0MR-V__Discipline_Motivation_Obsession/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40brandon.dtd_DcTbD0MR-V__Discipline_Motivation_Obsession/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1FZoD4pk9LW_XefR8nptg3f7WUrG3Rfby&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1FZoD4pk9LW_XefR8nptg3f7WUrG3Rfby&export=download",
         "report_url": "reports/IG_@brandon.dtd_DcTbD0MR-V__Discipline_Motivation_Obsession.html",
@@ -38339,8 +38339,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcD30ThT7Zm/",
       "gdrive_folder": "https://drive.google.com/open?id=1cmZxru_yRZ0Apotda1GqOm_1l4NCv5Dx",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/arqXV8NhXuQ/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/arqXV8NhXuQ/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40photoknack.in_DcD30ThT7Zm_Small_Balcony_Big_Frame_Perspective/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40photoknack.in_DcD30ThT7Zm_Small_Balcony_Big_Frame_Perspective/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1TQNQz6ch94rb-ogzsBymROso192h0SF0&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1TQNQz6ch94rb-ogzsBymROso192h0SF0&export=download",
         "report_url": "reports/IG_@photoknack.in_DcD30ThT7Zm_Small_Balcony_Big_Frame_Perspective.html",
@@ -38420,8 +38420,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Db-jmp6TXNT/",
       "gdrive_folder": "https://drive.google.com/open?id=1AoQxfZ4SEOphLjmPFEt7Tz8BBtUl3kg_",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/p853deJJOKA/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/p853deJJOKA/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40nana_icroom_Db-jmp6TXNT_5_Japanese_Vlog_Compositions/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40nana_icroom_Db-jmp6TXNT_5_Japanese_Vlog_Compositions/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=14NQIVVpCL1syxcarhmJkHV43IpbhHwzN&export=download",
         "video_url_original": "https://drive.google.com/uc?id=14NQIVVpCL1syxcarhmJkHV43IpbhHwzN&export=download",
         "report_url": "reports/IG_@nana_icroom_Db-jmp6TXNT_5_Japanese_Vlog_Compositions.html",
@@ -38501,8 +38501,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DZWRDtqMNWq/",
       "gdrive_folder": "https://drive.google.com/open?id=15GH43kt8MEwQBvvnUslOWcO9uvsHf9Jj",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/5j-R1nuW6Io/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/5j-R1nuW6Io/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40lacapturevisuals_DZWRDtqMNWq_Coffee_Shop_Broll_Mastery/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40lacapturevisuals_DZWRDtqMNWq_Coffee_Shop_Broll_Mastery/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1h7djUywdQ40r5Q6V1B6HeLlGtIFDtjaq&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1h7djUywdQ40r5Q6V1B6HeLlGtIFDtjaq&export=download",
         "report_url": "reports/IG_@lacapturevisuals_DZWRDtqMNWq_Coffee_Shop_Broll_Mastery.html",
@@ -38582,8 +38582,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dcd2VeyNJQx/",
       "gdrive_folder": "https://drive.google.com/open?id=1pRYt2nK3WtrkJwoCeaVY6qYhnDJBp6xW",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/W4iJ4hIH1Aw/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/W4iJ4hIH1Aw/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40pascal_blaurock_Dcd2VeyNJQx_iPhone_Cinema_Settings_Mastery/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40pascal_blaurock_Dcd2VeyNJQx_iPhone_Cinema_Settings_Mastery/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1vbgowMp3iksKESJDArHgQwM9NjxqydVH&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1vbgowMp3iksKESJDArHgQwM9NjxqydVH&export=download",
         "report_url": "reports/IG_@pascal_blaurock_Dcd2VeyNJQx_iPhone_Cinema_Settings_Mastery.html",
@@ -38663,8 +38663,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcdthwaTM3J/",
       "gdrive_folder": "https://drive.google.com/open?id=1Oz7Q6yL1ql5Pv__UfAi_uEG_NaGwHkos",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/gHqm5GFA1_w/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/gHqm5GFA1_w/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40kortafilms_DcdthwaTM3J_Camera_Angles_Mastery/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40kortafilms_DcdthwaTM3J_Camera_Angles_Mastery/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1INt7OQ9RV7Li1bcTPWl0dNjDP0dwyKU0&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1INt7OQ9RV7Li1bcTPWl0dNjDP0dwyKU0&export=download",
         "report_url": "reports/IG_@kortafilms_DcdthwaTM3J_Camera_Angles_Mastery.html",
@@ -38744,8 +38744,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DY_0KNxvNJa/",
       "gdrive_folder": "https://drive.google.com/open?id=16KsPU6lUhohxcNDTAy-9GTEA-46PqIkQ",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/M9sFLuxvR4U/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/M9sFLuxvR4U/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40hena_film_vlog_DY_0KNxvNJa_Unboxing_Cinematic_Flow/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40hena_film_vlog_DY_0KNxvNJa_Unboxing_Cinematic_Flow/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1Rqu1l5435y-N6qNgtPfWUYz5nlVbXtth&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1Rqu1l5435y-N6qNgtPfWUYz5nlVbXtth&export=download",
         "report_url": "reports/5 Góc Quay Mở Hộp Unboxing Điện Ảnh - @hena_film_vlog.html",
@@ -38825,8 +38825,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DZFzj9YAAmG/",
       "gdrive_folder": "https://drive.google.com/open?id=1qxMig74H8BZUoaLp1yytes3bAcWeM4yg",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/FQlYe-gUxsw/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/FQlYe-gUxsw/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40firewood_klcc_DZFzj9YAAmG_Artisanal_Woodfire_Dining/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40firewood_klcc_DZFzj9YAAmG_Artisanal_Woodfire_Dining/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1ceYH8EvoPIoCBnyQK3NrMnooREp5Rj2K&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1ceYH8EvoPIoCBnyQK3NrMnooREp5Rj2K&export=download",
         "report_url": "reports/Artisanal Woodfire Dining - @firewood_klcc.html",
@@ -38900,8 +38900,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dct9JzWKVFo/",
       "gdrive_folder": "https://drive.google.com/open?id=1hqw6sy-TmJw8B-pEmOku5nrdNzsKxrSB",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/VdvzkJXSK-0/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/VdvzkJXSK-0/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40the.vantage.point_Dct9JzWKVFo_NYC_Morning_Light/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40the.vantage.point_Dct9JzWKVFo_NYC_Morning_Light/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=17_hNOuwrCeI_r3AQ8IOBYOfukbY8maDc&export=download",
         "video_url_original": "https://drive.google.com/uc?id=17_hNOuwrCeI_r3AQ8IOBYOfukbY8maDc&export=download",
         "report_url": "reports/IG_@the.vantage.point_Dct9JzWKVFo_NYC_Morning_Light.html",
@@ -38981,8 +38981,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dc0zzrWj8Vu/",
       "gdrive_folder": "https://drive.google.com/open?id=17CID39yrjDvmbpaiV1G3NLg6YcMOXwhU",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/cYftSXcvBVo/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/cYftSXcvBVo/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40beixin_Dc0zzrWj8Vu_Sony_Kando_2026_Camera_Gear/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40beixin_Dc0zzrWj8Vu_Sony_Kando_2026_Camera_Gear/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1_XqZpgDOl6OyumHQIobXIjtaIGOdY_IM&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1_XqZpgDOl6OyumHQIobXIjtaIGOdY_IM&export=download",
         "report_url": "reports/IG_@beixin_Dc0zzrWj8Vu_Sony_Kando_2026_Camera_Gear.html",
@@ -39056,8 +39056,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dcz7nniBEFe/",
       "gdrive_folder": "https://drive.google.com/open?id=1TKIoygqsb_wcoGb1vKeBHMoAJwmdO8po",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/VGNbCRfsizM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/VGNbCRfsizM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40jsnhow_Dcz7nniBEFe_Unwinding/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40jsnhow_Dcz7nniBEFe_Unwinding/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1Tsy_Sp3fBSxMBEcl9Og-uKoeijhQaeYC&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1Tsy_Sp3fBSxMBEcl9Og-uKoeijhQaeYC&export=download",
         "report_url": "reports/Unwinding - @jsnhow.html",
@@ -39137,8 +39137,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcBjIwPMMfa/",
       "gdrive_folder": "https://drive.google.com/open?id=1c86dD5xopNco9pBLP8sSjqrw_uGrzI4A",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/iDr2bO73qDc/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/iDr2bO73qDc/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40sajad_machu_DcBjIwPMMfa_Creative_Block_Loop/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40sajad_machu_DcBjIwPMMfa_Creative_Block_Loop/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1eTHgWp-fB1j6ErUu6zSAiEtIUuwLLq8j&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1eTHgWp-fB1j6ErUu6zSAiEtIUuwLLq8j&export=download",
         "report_url": "reports/Creative Block Loop - @sajad_machu.html",
@@ -39218,8 +39218,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcLblxOy3tN/",
       "gdrive_folder": "https://drive.google.com/open?id=1Ji5ous5WM4UrP8V5025RO1OtT7kGAzhJ",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/nhpbGFxin08/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/nhpbGFxin08/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40slaohuairen_DcLblxOy3tN_A_young_girl_in_linen/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40slaohuairen_DcLblxOy3tN_A_young_girl_in_linen/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=13TTePrAkjNYWwP4b7S14Jod7CPvmvq4j&export=download",
         "video_url_original": "https://drive.google.com/uc?id=13TTePrAkjNYWwP4b7S14Jod7CPvmvq4j&export=download",
         "report_url": "reports/IG_@slaohuairen_DcLblxOy3tN_A_young_girl_in_linen.html",
@@ -39299,8 +39299,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/gakuyen/",
       "gdrive_folder": "https://drive.google.com/open?id=1AA_oaJSpEyMktoRp2t6pvSwWkk3CbDKb",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/0ray3QbDV7E/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/0ray3QbDV7E/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40gakuyen_Dc0MQfeEwp4_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40gakuyen_Dc0MQfeEwp4_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1t5nbryifY8xH-orgRml1xv0n_fVkyl6T&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1t5nbryifY8xH-orgRml1xv0n_fVkyl6T&export=download",
         "report_url": "reports/IG_@gakuyen_Dc0MQfeEwp4_Carousel_Analysis.html",
@@ -39375,8 +39375,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DakY2EST-Tm/",
       "gdrive_folder": "https://drive.google.com/open?id=1f2HQgSjHIRxz4OpjfSqGVj9jwNifLMqh",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/t9dMk9RH2nc/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/t9dMk9RH2nc/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40kyung6film_DakY2EST-Tm_Split_City_Shanghai/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40kyung6film_DakY2EST-Tm_Split_City_Shanghai/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1SNVBn_BOQgDiylUAlzMfPFYISQTVMJBr&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1SNVBn_BOQgDiylUAlzMfPFYISQTVMJBr&export=download",
         "report_url": "reports/IG_@kyung6film_DakY2EST-Tm_Split_City_Shanghai.html",
@@ -39450,8 +39450,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dcvxba1OvrD/",
       "gdrive_folder": "https://drive.google.com/open?id=1sMxOJ4AhsaO6-qe-MJjtiH70J_Ov7z3e",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/vHg33Le8_m4/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/vHg33Le8_m4/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40by.bennnj_Dcvxba1OvrD_Koti_Sunset_Ambient_Lamp/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40by.bennnj_Dcvxba1OvrD_Koti_Sunset_Ambient_Lamp/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1w6WsfHi6Y1kXXIKyJIVNOvPYu9sqA7zi&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1w6WsfHi6Y1kXXIKyJIVNOvPYu9sqA7zi&export=download",
         "report_url": "reports/Koti Sunset Ambient Lamp - @by.bennnj.html",
@@ -39515,8 +39515,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/岳/",
       "gdrive_folder": "https://drive.google.com/open?id=1RQpnn8NAHw1h7Ny-pi4w6wTrJbTvJsmH",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/zpBnl38ze1A/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/zpBnl38ze1A/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40%E5%B2%B3_%F0%9F%8D%9C_GAKU_Dc0MHhTE9z0_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40%E5%B2%B3_%F0%9F%8D%9C_GAKU_Dc0MHhTE9z0_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@岳_🍜_GAKU_Dc0MHhTE9z0_Carousel_Analysis.html",
@@ -39596,8 +39596,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dctj7NfNimM/",
       "gdrive_folder": "https://drive.google.com/open?id=1owVk1KQgebjv4L-43GhpL8CPyukXmKKb",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/DF1xhe_g0Lc/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/DF1xhe_g0Lc/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40joshdiazfilms_Dctj7NfNimM_Life_Feel_Put_Together/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40joshdiazfilms_Dctj7NfNimM_Life_Feel_Put_Together/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1UK_EIfi3m0AaCI4vdkQazTFbI-d22JzX&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1UK_EIfi3m0AaCI4vdkQazTFbI-d22JzX&export=download",
         "report_url": "reports/Life Feel Put Together - @joshdiazfilms.html",
@@ -39677,8 +39677,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DceDPc2yVm0/",
       "gdrive_folder": "https://drive.google.com/open?id=17fy_ONjHfUVSByDhb7uWqCedDODvf629",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/8gbheJRqUFM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/8gbheJRqUFM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40joshdiazfilms_DceDPc2yVm0_Worst_Person_To_Text/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40joshdiazfilms_DceDPc2yVm0_Worst_Person_To_Text/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1jCy3rFWF25HlzxAdQbYWwrdgz7JgQYa0&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1jCy3rFWF25HlzxAdQbYWwrdgz7JgQYa0&export=download",
         "report_url": "reports/Worst Person to Text - @joshdiazfilms.html",
@@ -39758,8 +39758,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcJjGy1tG7d/",
       "gdrive_folder": "https://drive.google.com/open?id=1el1Tl2_SrEoGBtDBzlNlgOaMvi7pWjg5",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/CO3VGPfexZo/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/CO3VGPfexZo/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40joshdiazfilms_DcJjGy1tG7d_DJI_Drone_Unboxing/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40joshdiazfilms_DcJjGy1tG7d_DJI_Drone_Unboxing/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1vYHt0436tsO4ozJmp8Uxl1XXLSmS6p-n&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1vYHt0436tsO4ozJmp8Uxl1XXLSmS6p-n&export=download",
         "report_url": "reports/DJI Drone Unboxing - @joshdiazfilms.html",
@@ -39839,8 +39839,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Db1hf_vO67m/",
       "gdrive_folder": "https://drive.google.com/open?id=1SQM_3WlmEzb2Mp-sMqYzuJQi7RsjUjJw",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/8wH0UcdhQ7U/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/8wH0UcdhQ7U/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40joshdiazfilms_Db1hf_vO67m_Simple_Life_Routine/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40joshdiazfilms_Db1hf_vO67m_Simple_Life_Routine/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1sG3V-ymm7U8se6vJl6BtM9n1IuBvd9iH&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1sG3V-ymm7U8se6vJl6BtM9n1IuBvd9iH&export=download",
         "report_url": "reports/Simple Life Dinner Routine - @joshdiazfilms.html",
@@ -39920,8 +39920,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dbow9xKOCje/",
       "gdrive_folder": "https://drive.google.com/open?id=1_L61dn245-QWN-XM5nwj0jqIbllk9w7F",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/JNqOl5ZY_V4/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/JNqOl5ZY_V4/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40joshdiazfilms_Dbow9xKOCje_Falling_Behind_Mindset/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40joshdiazfilms_Dbow9xKOCje_Falling_Behind_Mindset/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1RReMPrkjbN0r076QzgKT486IzNz2LCT4&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1RReMPrkjbN0r076QzgKT486IzNz2LCT4&export=download",
         "report_url": "reports/Falling Behind Mindset - @joshdiazfilms.html",
@@ -40005,8 +40005,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcqzVfno5Al/",
       "gdrive_folder": "https://drive.google.com/open?id=11c_53qFBpRCcSdJI7ZN2KPZmZdDgV0T4",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/bB56SwRgTLs/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/bB56SwRgTLs/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40omgadrian_DcqzVfno5Al_Travel_Sequence_Formula/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40omgadrian_DcqzVfno5Al_Travel_Sequence_Formula/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1hC_Olw7-JJ2FfMQluqW7duuLdnRwfi5b&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1hC_Olw7-JJ2FfMQluqW7duuLdnRwfi5b&export=download",
         "report_url": "reports/Travel Sequence Formula - @omgadrian.html",
@@ -40080,8 +40080,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/Andrei_Kostromskikh/",
       "gdrive_folder": "https://drive.google.com/open?id=1c6b1gEwVqVbKkLqNnF9c4b7m",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/3uk2CNvQ9jU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/3uk2CNvQ9jU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40Andrei_Kostromskikh_DctRlh0jZlj_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Andrei_Kostromskikh_DctRlh0jZlj_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DctRykCjcp2.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DctRykCjcp2.mp4",
         "report_url": "reports/IG_@Andrei_Kostromskikh_DctRlh0jZlj_Carousel_Analysis.html",
@@ -40155,8 +40155,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcJDJjVJGy6/",
       "gdrive_folder": "https://drive.google.com/open?id=17oPx_x3vPJwqjkFHhYnICFaEqNGKaPHq",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Ox1R0vXHDYs/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Ox1R0vXHDYs/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40shogentle_DcJDJjVJGy6_The_Invisible_Prep_in_Video/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40shogentle_DcJDJjVJGy6_The_Invisible_Prep_in_Video/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1gsKwStfEAVj7qQP9CzBjDeq4sQ-JJfI7&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1gsKwStfEAVj7qQP9CzBjDeq4sQ-JJfI7&export=download",
         "report_url": "reports/IG_@shogentle_DcJDJjVJGy6_The_Invisible_Prep_in_Video.html",
@@ -40236,8 +40236,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcgTj56Atlc/",
       "gdrive_folder": "https://drive.google.com/open?id=1G7QjrcYgvD0iPrXGjANIkj1QREdxb7_R",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/iMlYR8v-g8Y/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/iMlYR8v-g8Y/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40thomasmathewt2_DcgTj56Atlc_7_Kitchen_Film_Shots/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40thomasmathewt2_DcgTj56Atlc_7_Kitchen_Film_Shots/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1O-ln1GJ_bL2UXdfgTcK_WnsYcG_zkidA&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1O-ln1GJ_bL2UXdfgTcK_WnsYcG_zkidA&export=download",
         "report_url": "reports/7 Shots For Your Next Kitchen Film - @thomasmathewt2.html",
@@ -40317,8 +40317,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dcil1WWiXOC/",
       "gdrive_folder": "https://drive.google.com/open?id=1CC76FHu-MM8sC3XQIV2khq9SdSAT-6bZ",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/E0w353IOFrA/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/E0w353IOFrA/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40yegor.sky_Dcil1WWiXOC_Cinematic_Unboxing/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40yegor.sky_Dcil1WWiXOC_Cinematic_Unboxing/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=19j6DPKYopzSCN_koR_Bk1EuZsTW3VHtf&export=download",
         "video_url_original": "https://drive.google.com/uc?id=19j6DPKYopzSCN_koR_Bk1EuZsTW3VHtf&export=download",
         "report_url": "reports/Cinematic Unboxing Mastery - @yegor.sky.html",
@@ -40398,8 +40398,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Db-ylimPqMu/",
       "gdrive_folder": "https://drive.google.com/open?id=1UxECyC7kDh3aEAFJCcyCtkVMvCreiHiD",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/fu-3nmcqCCM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/fu-3nmcqCCM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40rubyscafe_Db-ylimPqMu_Summer_in_the_Village/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40rubyscafe_Db-ylimPqMu_Summer_in_the_Village/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1cklevf2n4RhWcHCKcfRAGkGIN816VpL1&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1cklevf2n4RhWcHCKcfRAGkGIN816VpL1&export=download",
         "report_url": "reports/Summer in the Village - @rubyscafe.html",
@@ -40473,8 +40473,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DW_iQNYDjX7/",
       "gdrive_folder": "https://drive.google.com/drive/folders/1sZ_uVw1hB4X_Wp5Y-s_1mQcW42502Vwz?usp=drivesdk",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/sqkdRrIpQBU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/sqkdRrIpQBU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40ethanbarber.co_DW_iQNYDjX7_Summer_in_NYC/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40ethanbarber.co_DW_iQNYDjX7_Summer_in_NYC/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1zBgDUi3YBYP5EeZF_nkjfJ3odjFZw4LQ&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1zBgDUi3YBYP5EeZF_nkjfJ3odjFZw4LQ&export=download",
         "report_url": "reports/Summer in New York City - @ethanbarber.co.html",
@@ -40548,8 +40548,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcTjYUftCcv/",
       "gdrive_folder": "https://drive.google.com/open?id=1_f9kLEN3MjCneak0ntLFb9knGZRPzsuX",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/tPwIV3znYe8/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/tPwIV3znYe8/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40chowyhh_DcTjYUftCcv_Art_of_Composition_London/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40chowyhh_DcTjYUftCcv_Art_of_Composition_London/shot_02_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1TucTma9PPN_LTrTLnErtfb0UOJHjhAwv&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1TucTma9PPN_LTrTLnErtfb0UOJHjhAwv&export=download",
         "report_url": "reports/The Art of Composition in London - @chowyhh.html",
@@ -40633,8 +40633,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcL1W34I6lz/",
       "gdrive_folder": "https://drive.google.com/open?id=1g6_TcnrJySGNSInxNEJxndEr8mZbGv-k",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/GgD96cr8P5k/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/GgD96cr8P5k/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40valenti_k41_DcL1W34I6lz_DJI_Mic_3_ASMR/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40valenti_k41_DcL1W34I6lz_DJI_Mic_3_ASMR/shot_06_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1J5l1oQvDgNcXYDZE0zyOw3qBVEOcu5yN&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1J5l1oQvDgNcXYDZE0zyOw3qBVEOcu5yN&export=download",
         "report_url": "reports/DJI Mic 3 ASMR Cinematic - @valenti_k41.html",
@@ -40714,8 +40714,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcOQSCMqho0/",
       "gdrive_folder": "https://drive.google.com/open?id=1aauVQ80nFyj9KAl2e0OkOfk4DL7vq81f",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/jzsxzBLR4wA/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/jzsxzBLR4wA/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40arturbr_DcOQSCMqho0_Personal_Cinema_Viture/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40arturbr_DcOQSCMqho0_Personal_Cinema_Viture/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1oqmG1OfRFfuCcL6rN90MRz-mrekNv3MZ&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1oqmG1OfRFfuCcL6rN90MRz-mrekNv3MZ&export=download",
         "report_url": "reports/Personal Cinema - @arturbr.html",
@@ -40789,8 +40789,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/withyuee/",
       "gdrive_folder": "https://drive.google.com/open?id=1MuKg5h7d2w-hbxyV3ldPnKYBtjOJeVIn",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/-nDAnbKcR5A/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/-nDAnbKcR5A/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/Visual_Storytelling_Carousel_-_%40withyuee/img_001_f678a262.webp",
+        "thumb_key": "https://media.fedu.vn/images/Visual_Storytelling_Carousel_-_%40withyuee/img_003_ab7e9aa6.webp",
         "video_url": "",
         "video_url_original": "",
         "report_url": "reports/Visual_Storytelling_Carousel - @withyuee.html",
@@ -40872,8 +40872,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/withyuee/",
       "gdrive_folder": "https://drive.google.com/open?id=1MuKg5h7d2w-hbxyV3ldPnKYBtjOJeVIn",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/8zEef4Ibnh4/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/8zEef4Ibnh4/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/Hong_Kong_Urban_Transitions_-_%40withyuee/img_001_f338d92e.webp",
+        "thumb_key": "https://media.fedu.vn/images/Hong_Kong_Urban_Transitions_-_%40withyuee/img_003_5bd4e9f3.webp",
         "video_url": "https://drive.google.com/uc?id=1wBEpGE7cQIjEqp3T0GiXVRhpW-9zbUvx&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1wBEpGE7cQIjEqp3T0GiXVRhpW-9zbUvx&export=download",
         "report_url": "reports/Hong_Kong_Urban_Transitions - @withyuee.html",
@@ -40947,8 +40947,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/withyuee/",
       "gdrive_folder": "https://drive.google.com/open?id=1MuKg5h7d2w-hbxyV3ldPnKYBtjOJeVIn",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/u0lUXCZ4Nqk/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/u0lUXCZ4Nqk/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/Hong_Kong_Cinematography_Guide_-_%40withyuee/img_001_4c61efb5.webp",
+        "thumb_key": "https://media.fedu.vn/images/Hong_Kong_Cinematography_Guide_-_%40withyuee/img_003_469ee782.webp",
         "video_url": "https://drive.google.com/uc?id=12d3CZA_yekKhu3Ts5I3wEDurISYPGeD2&export=download",
         "video_url_original": "https://drive.google.com/uc?id=12d3CZA_yekKhu3Ts5I3wEDurISYPGeD2&export=download",
         "report_url": "reports/Hong_Kong_Cinematography_Guide - @withyuee.html",
@@ -41028,8 +41028,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/withyuee/",
       "gdrive_folder": "https://drive.google.com/open?id=1MuKg5h7d2w-hbxyV3ldPnKYBtjOJeVIn",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/diWxdyivWis/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/diWxdyivWis/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/Hong_Kong_Bamboo_Scaffolding_-_%40withyuee/img_001_84d02fa0.webp",
+        "thumb_key": "https://media.fedu.vn/images/Hong_Kong_Bamboo_Scaffolding_-_%40withyuee/img_003_02cc6fea.webp",
         "video_url": "https://drive.google.com/uc?id=1kYjXsBSPSPNDFBWo1A1uY3TEA3gXLvzl&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1kYjXsBSPSPNDFBWo1A1uY3TEA3gXLvzl&export=download",
         "report_url": "reports/Hong_Kong_Bamboo_Scaffolding - @withyuee.html",
@@ -41109,8 +41109,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcJiRCrTlG1/",
       "gdrive_folder": "https://drive.google.com/open?id=1MaFlfsSpjbXwTIQylI3AkU2Q1Fa-f3IH",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/GzJFV_M0C8c/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/GzJFV_M0C8c/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40colecoppolino_DcJiRCrTlG1/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40colecoppolino_DcJiRCrTlG1/shot_02_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Ky_Luat_Thep_Va_Buoc_Nhay_Luong_Tu_Doi_Doi%20-%20@colecoppolino.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Ky_Luat_Thep_Va_Buoc_Nhay_Luong_Tu_Doi_Doi%20-%20@colecoppolino.mp4",
         "report_url": "reports/Ky_Luat_Thep_Va_Buoc_Nhay_Luong_Tu_Doi_Doi - @colecoppolino.html",
@@ -41184,8 +41184,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcTk0RGgtBO/",
       "gdrive_folder": "https://drive.google.com/open?id=1_CLq42-dPSdma7BYkRY9PFf6Xf0ftv6P",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/ZdImigSIRZg/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/ZdImigSIRZg/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40withyuee_DcTk0RGgtBO_Hong_Kong_Cinematic_Cityscape/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40withyuee_DcTk0RGgtBO_Hong_Kong_Cinematic_Cityscape/shot_02_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Hong_Kong_Cinematic_Cityscape%20-%20@withyuee.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Hong_Kong_Cinematic_Cityscape%20-%20@withyuee.mp4",
         "report_url": "reports/Hong_Kong_Cinematic_Cityscape - @withyuee.html",
@@ -41259,8 +41259,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Db7zNC0jPwV/",
       "gdrive_folder": "https://drive.google.com/open?id=1BpA3qkvy1766YGz9rZ07X5HdRzl8vUsL",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/OFTea3AGveY/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/OFTea3AGveY/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40ioana_iftode_Db7zNC0jPwV_Tokyo_Slow_Life_Magic_Moments/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40ioana_iftode_Db7zNC0jPwV_Tokyo_Slow_Life_Magic_Moments/shot_02_mid.webp",
         "video_url": "",
         "video_url_original": "",
         "report_url": "reports/Tokyo_Slow_Life_Magic_Moments - @ioana_iftode.html",
@@ -41340,8 +41340,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DbRak0lsesY/",
       "gdrive_folder": "https://drive.google.com/open?id=16aDWoLvVc-oq0vLJmNVyi2Fj0z6ywm4q",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/dIBS545lSe4/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/dIBS545lSe4/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40willwfit_DbRak0lsesY_The_Goal_Is_Simple/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40willwfit_DbRak0lsesY_The_Goal_Is_Simple/shot_02_mid.webp",
         "video_url": "https://media.fedu.vn/videos/The_Goal_Is_Simple_Gym_Motivation%20-%20@willwfit.mp4",
         "video_url_original": "https://media.fedu.vn/videos/The_Goal_Is_Simple_Gym_Motivation%20-%20@willwfit.mp4",
         "report_url": "reports/The_Goal_Is_Simple_Gym_Motivation - @willwfit.html",
@@ -41415,8 +41415,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcYQVYJjHa-/",
       "gdrive_folder": "https://drive.google.com/open?id=1X5yR8iSuizx8DgNkzz0NaWH0boKZWx09",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/r98FmrbVUmg/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/r98FmrbVUmg/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40ioana_iftode_DcYQVYJjHa-_Tokyo_Slow_Life_Visual_Diaries/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40ioana_iftode_DcYQVYJjHa-_Tokyo_Slow_Life_Visual_Diaries/shot_02_mid.webp",
         "video_url": "",
         "video_url_original": "",
         "report_url": "reports/Tokyo_Slow_Life_Visual_Diaries - @ioana_iftode.html",
@@ -41496,8 +41496,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DbjCyKgxp8S/",
       "gdrive_folder": "https://drive.google.com/open?id=1FkvKU7WPw6YZqS_DtaM4AePYQk6V07XB",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/rv6lktq4cC0/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/rv6lktq4cC0/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40iamlukeluquire_DbjCyKgxp8S_Aesthetic_Routine/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40iamlukeluquire_DbjCyKgxp8S_Aesthetic_Routine/shot_02_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Aesthetic_Routine%20-%20@iamlukeluquire.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Aesthetic_Routine%20-%20@iamlukeluquire.mp4",
         "report_url": "reports/Aesthetic_Routine - @iamlukeluquire.html",
@@ -41577,8 +41577,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcTqPjitJl1/",
       "gdrive_folder": "https://drive.google.com/open?id=1h_b9iJQe5tSfKAidBFFVsSLtv9GhLj_q",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/0XuQcVdtfzo/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/0XuQcVdtfzo/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40lifeofriza_DcTqPjitJl1_Y_Tuong_Thanh_Hien_Thuc_Canva/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40lifeofriza_DcTqPjitJl1_Y_Tuong_Thanh_Hien_Thuc_Canva/shot_02_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Y_Tuong_Thanh_Hien_Thuc_Canva%20-%20@lifeofriza.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Y_Tuong_Thanh_Hien_Thuc_Canva%20-%20@lifeofriza.mp4",
         "report_url": "reports/Y_Tuong_Thanh_Hien_Thuc_Canva - @lifeofriza.html",
@@ -41652,8 +41652,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DUqQaPbkfcQ/",
       "gdrive_folder": "https://drive.google.com/open?id=10UqUp7x20sUi9nRGP8qYNNB9omq5FMIa",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/5xOoJfsn81A/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/5xOoJfsn81A/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/Chinese_New_Year_Hong_Kong_-_%40withyuee/img_001_cbc24138.webp",
+        "thumb_key": "https://media.fedu.vn/images/Chinese_New_Year_Hong_Kong_-_%40withyuee/img_003_bafbc8e0.webp",
         "video_url": "https://drive.google.com/uc?id=1t38w7kNqHxVVH78NdFVZjSRZ1k_lLwna&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1t38w7kNqHxVVH78NdFVZjSRZ1k_lLwna&export=download",
         "report_url": "reports/Chinese_New_Year_Hong_Kong - @withyuee.html",
@@ -41802,8 +41802,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DVQ3Gh6Efk1/",
       "gdrive_folder": "https://drive.google.com/open?id=1IvbwMbmFTwe3iEOtyu8kE560RPj_0uaf",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/pV_phUAq-mw/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/pV_phUAq-mw/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/Spring_in_Hong_Kong_-_%40withyuee/img_001_bac7352a.webp",
+        "thumb_key": "https://media.fedu.vn/images/Spring_in_Hong_Kong_-_%40withyuee/img_003_1d27bf11.webp",
         "video_url": "https://drive.google.com/uc?id=1heH4Sv3M9UII9w793LC6XEmTCrFye0kf&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1heH4Sv3M9UII9w793LC6XEmTCrFye0kf&export=download",
         "report_url": "reports/Spring_in_Hong_Kong - @withyuee.html",
@@ -41881,8 +41881,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Da0eP_msVrm/",
       "gdrive_folder": null,
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/0TVKVx3287Q/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/0TVKVx3287Q/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/Aesthetic_Routine_Fitness_-_%40samuelaitken/img_001_b0c92ce2.webp",
+        "thumb_key": "https://media.fedu.vn/images/Aesthetic_Routine_Fitness_-_%40samuelaitken/img_003_450cd1cb.webp",
         "video_url": "https://drive.google.com/uc?id=1jeh6b3dSTLV3onk-WHBtW0mvA_0M2xcW&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1jeh6b3dSTLV3onk-WHBtW0mvA_0M2xcW&export=download",
         "report_url": "reports/Aesthetic_Routine_Fitness - @samuelaitken_.html",
@@ -41958,8 +41958,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/by.bennnj/",
       "gdrive_folder": null,
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/6RG2QCCr9fY/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/6RG2QCCr9fY/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/Making_Beginner_Cameras_Look_Cinematic_-_%40by.bennnj/img_001_7dd798e3.webp",
+        "thumb_key": "https://media.fedu.vn/images/Making_Beginner_Cameras_Look_Cinematic_-_%40by.bennnj/img_003_0f92bae8.webp",
         "video_url": "https://drive.google.com/uc?id=1b0eCGK5yrCZRmjpDQseBBi4oEhhF4wj9&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1b0eCGK5yrCZRmjpDQseBBi4oEhhF4wj9&export=download",
         "report_url": "reports/Making_Beginner_Cameras_Look_Cinematic - @by.bennnj.html",
@@ -42043,8 +42043,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/jazziesillona/",
       "gdrive_folder": null,
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/SSMHA6HwJwo/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/SSMHA6HwJwo/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/Visual_Stopping_Power_Carousel_-_%40jazziesillona/img_001_3ed9942d.webp",
+        "thumb_key": "https://media.fedu.vn/images/Visual_Stopping_Power_Carousel_-_%40jazziesillona/img_003_8c9d0578.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/Visual_Stopping_Power_Carousel - @jazziesillona.html",
@@ -42118,8 +42118,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/jazziesillona/",
       "gdrive_folder": "https://drive.google.com/open?id=11L_hnSSKkQ0hSWHuQx74vzsQDnhVS5hN",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/d25oIFyuDmI/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/d25oIFyuDmI/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/Street_Photography_Carousel_-_%40jazziesillona/img_001_e7c4fa90.webp",
+        "thumb_key": "https://media.fedu.vn/images/Street_Photography_Carousel_-_%40jazziesillona/img_003_e0df5078.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/Street_Photography_Carousel - @jazziesillona.html",
@@ -42268,8 +42268,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/jazziesillona/",
       "gdrive_folder": null,
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/E7-TOA80nQg/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/E7-TOA80nQg/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/Mood_and_Tone_Carousel_-_%40jazziesillona/img_001_0dc61289.webp",
+        "thumb_key": "https://media.fedu.vn/images/Mood_and_Tone_Carousel_-_%40jazziesillona/img_011_b22e8cde.webp",
         "video_url": "https://media.fedu.vn/videos/slide_01_DWrDQgoj7Uw.mp4",
         "video_url_original": "https://media.fedu.vn/videos/slide_01_DWrDQgoj7Uw.mp4",
         "report_url": "reports/Mood_and_Tone_Carousel - @jazziesillona.html",
@@ -42349,8 +42349,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/mcjacoub/",
       "gdrive_folder": null,
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/pDhT4rL4Yxw/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/pDhT4rL4Yxw/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/Quy_Tac_Quay_Phim_Carousel_-_%40Jacoub_Anwar/img_001_35384a7a.webp",
+        "thumb_key": "https://media.fedu.vn/images/Quy_Tac_Quay_Phim_Carousel_-_%40Jacoub_Anwar/img_003_db4b14ed.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/Quy_Tac_Quay_Phim_Carousel - @Jacoub_Anwar.html",
@@ -42430,8 +42430,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/jazziesillona/",
       "gdrive_folder": null,
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/HPKhNPyG4gk/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/HPKhNPyG4gk/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/Urban_Texture_Carousel_-_%40jazziesillona/img_001_e012a6d8.webp",
+        "thumb_key": "https://media.fedu.vn/images/Urban_Texture_Carousel_-_%40jazziesillona/img_003_25d59c75.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/Urban_Texture_Carousel - @jazziesillona.html",
@@ -42505,8 +42505,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DbIA2jwPHCV/",
       "gdrive_folder": null,
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/qFeXb4v7F1w/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/qFeXb4v7F1w/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/Hong_Kong_Alleyways_Cinematic_-_%40jazziesillona/img_001_00ff8166.webp",
+        "thumb_key": "https://media.fedu.vn/images/Hong_Kong_Alleyways_Cinematic_-_%40jazziesillona/img_003_ef0401c7.webp",
         "video_url": "https://drive.google.com/uc?id=1S-6VroPxZgQj9SbAbBR0cQGYzpCoWB0Q&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1S-6VroPxZgQj9SbAbBR0cQGYzpCoWB0Q&export=download",
         "report_url": "reports/Hong_Kong_Alleyways_Cinematic - @jazziesillona.html",
@@ -42570,8 +42570,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dong_Ho_Bam/",
       "gdrive_folder": "https://drive.google.com/drive/folders/1e6_uF7W2m4R8Z8e8_remake_watch",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/aFPWoAIM6XI/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/aFPWoAIM6XI/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40byjxson_Dal3RFpA5nI_Project_100_Day_01/shot_01_start.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40byjxson_Dal3RFpA5nI_Project_100_Day_01/shot_01_end.webp",
         "video_url": "https://drive.google.com/uc?id=1Bo8fQcr9297_AsFEYjebV31NW7-YoCc_&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1Bo8fQcr9297_AsFEYjebV31NW7-YoCc_&export=download",
         "report_url": "reports/Quang_Cao_Dong_Ho_Bam_Gio_Byjxson.html",
@@ -42651,8 +42651,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dad0d3xtv9E/",
       "gdrive_folder": "https://drive.google.com/open?id=1JCmITyV4dgyNDNvRuNbhVF9M5U0ZVM7O",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/jNHXOvW2FXc/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/jNHXOvW2FXc/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40intothethailand_Dad0d3xtv9E_The_Beauty_of_Bangkok_in_Everyday_Life/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40intothethailand_Dad0d3xtv9E_The_Beauty_of_Bangkok_in_Everyday_Life/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1ox5R4MK5NuiIybHk57_0lcOB127RlW3U&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1ox5R4MK5NuiIybHk57_0lcOB127RlW3U&export=download",
         "report_url": "reports/IG_@intothethailand_Dad0d3xtv9E_The_Beauty_of_Bangkok_in_Everyday_Life.html",
@@ -42726,8 +42726,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/kosnio/",
       "gdrive_folder": "https://drive.google.com/open?id=1MuKg5h7d2w-hbxyV3ldPnKYBtjOJeVIn",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/4sUAWlghCZ4/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/4sUAWlghCZ4/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40Andrei_Kostromskikh_DcI-darjckz_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Andrei_Kostromskikh_DcI-darjckz_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@Andrei_Kostromskikh_DcI-darjckz_Carousel_Analysis.html",
@@ -42801,8 +42801,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DbqCYu4DAz2/",
       "gdrive_folder": "https://drive.google.com/open?id=1UqfFMAycOSALgcDuUjy-FdbQASyNrAux",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/7AJ08k3mjvY/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/7AJ08k3mjvY/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/Kyoto_Slow_Life_Visual_Diaries_-_%40ioana_iftode/img_056_2c7f6609.webp",
+        "thumb_key": "https://media.fedu.vn/images/Kyoto_Slow_Life_Visual_Diaries_-_%40ioana_iftode/img_006_b84c134c.webp",
         "video_url": "https://drive.google.com/uc?id=13fq9ADndQtUHJJDs3n3GVFQONaM4BCfZ&export=download",
         "video_url_original": "https://drive.google.com/uc?id=13fq9ADndQtUHJJDs3n3GVFQONaM4BCfZ&export=download",
         "report_url": "reports/Kyoto Slow Life Visual Diaries - @ioana_iftode.html",
@@ -42886,8 +42886,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dal3RFpA5nI/",
       "gdrive_folder": "https://drive.google.com/open?id=1PnG2yVaM0eXeHBPw0p1xk-mAPXRKlLC3",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/aFPWoAIM6XI/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/aFPWoAIM6XI/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/Project_100_Day_01_-_%40byjxson/img_002_311c68c6.webp",
+        "thumb_key": "https://media.fedu.vn/images/Project_100_Day_01_-_%40byjxson/img_006_b30f0d67.webp",
         "video_url": "https://drive.google.com/uc?id=1Bo8fQcr9297_AsFEYjebV31NW7-YoCc_&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1Bo8fQcr9297_AsFEYjebV31NW7-YoCc_&export=download",
         "report_url": "reports/Project 100 Day 01 - @byjxson.html",
@@ -42967,8 +42967,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DacaMHwzEm3/",
       "gdrive_folder": "https://drive.google.com/open?id=1MuKg5h7d2w-hbxyV3ldPnKYBtjOJeVIn",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/BuCo3xqmiEs/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/BuCo3xqmiEs/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/The_Art_of_Visual_Sequence_-_%40bryanhynes/img_080_ae283717.webp",
+        "thumb_key": "https://media.fedu.vn/images/The_Art_of_Visual_Sequence_-_%40bryanhynes/img_082_406f7de9.webp",
         "video_url": "https://drive.google.com/uc?id=1FDXuIuSh2w2qQ3l8YUTDk2xMIBjqvZG2&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1FDXuIuSh2w2qQ3l8YUTDk2xMIBjqvZG2&export=download",
         "report_url": "reports/The Art of Visual Sequence - @bryanhynes.html",
@@ -43048,8 +43048,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DZOzwweTc5a/",
       "gdrive_folder": "https://drive.google.com/open?id=134GOJHmvW-2gtshjGE6snVfWF-rIWE2J",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/6xw3QG-Y7Pc/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/6xw3QG-Y7Pc/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/The_Art_of_Static_Shot_-_%40kenshoji.visuals/img_002_66f52422.webp",
+        "thumb_key": "https://media.fedu.vn/images/The_Art_of_Static_Shot_-_%40kenshoji.visuals/img_006_6e867305.webp",
         "video_url": "https://drive.google.com/uc?id=1YvbZUZ-4f6pS7aYwLxw_LbLLNO9HjUzN&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1YvbZUZ-4f6pS7aYwLxw_LbLLNO9HjUzN&export=download",
         "report_url": "reports/The Art of Static Shot - @kenshoji.visuals.html",
@@ -43129,8 +43129,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Db22SIxAVtJ/",
       "gdrive_folder": "https://drive.google.com/open?id=17aNB4M2W3umg0zVdbHjWDg36X6lopAMl",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/BUELcNpusNc/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/BUELcNpusNc/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/Camera_Angles_Mastery_-_%40mcjacoub/img_028_b372b147.webp",
+        "thumb_key": "https://media.fedu.vn/images/Camera_Angles_Mastery_-_%40mcjacoub/img_030_d98291c4.webp",
         "video_url": "https://drive.google.com/uc?id=1qE9ytBxmopecZbdBEqZJW3DzZYEsEF24&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1qE9ytBxmopecZbdBEqZJW3DzZYEsEF24&export=download",
         "report_url": "reports/Camera Angles Mastery - @mcjacoub.html",
@@ -43214,8 +43214,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dah8zTnNgq5/",
       "gdrive_folder": "https://drive.google.com/open?id=1tnEjlaUS9cmIeWtV4KWumG20Hw8LGMHc",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/qkdPb4SWPYg/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/qkdPb4SWPYg/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/Ray-Ban_Meta_System_-_%40qfroost/img_002_7fa52771.webp",
+        "thumb_key": "https://media.fedu.vn/images/Ray-Ban_Meta_System_-_%40qfroost/img_006_c802aff9.webp",
         "video_url": "https://drive.google.com/uc?id=13zn2hQC_AOdnYOTqoVuB18luyqg0bjjz&export=download",
         "video_url_original": "https://drive.google.com/uc?id=13zn2hQC_AOdnYOTqoVuB18luyqg0bjjz&export=download",
         "report_url": "reports/Ray-Ban Meta System - @qfroost.html",
@@ -43295,8 +43295,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DbdG7v1tjrz/",
       "gdrive_folder": "https://drive.google.com/open?id=1ebKxcOP6OaPdlgaA3kXIOzAP3j4WKI_R",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/pvM9ULWVjfk/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/pvM9ULWVjfk/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/Quy_Trinh_Sang_Tao_Adobe_Firefly_-_%40qfroost/img_002_8f1351ef.webp",
+        "thumb_key": "https://media.fedu.vn/images/Quy_Trinh_Sang_Tao_Adobe_Firefly_-_%40qfroost/img_006_6e9310da.webp",
         "video_url": "https://drive.google.com/uc?id=12ZYv4xhLkvIf-h_cX-6t4IpUB_GhLzky&export=download",
         "video_url_original": "https://drive.google.com/uc?id=12ZYv4xhLkvIf-h_cX-6t4IpUB_GhLzky&export=download",
         "report_url": "reports/Quy_Trinh_Sang_Tao_Adobe_Firefly - @qfroost.html",
@@ -43376,8 +43376,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Db-zVchOXV7/",
       "gdrive_folder": "https://drive.google.com/open?id=1-IEEAxSYsWxoGWDbYlJYWE2JHDt1rGfU",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/NzTg7-1QFDQ/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/NzTg7-1QFDQ/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/People_of_Bhutan_-_%40jeromememe/img_002_c7376907.webp",
+        "thumb_key": "https://media.fedu.vn/images/People_of_Bhutan_-_%40jeromememe/img_006_f8001919.webp",
         "video_url": "https://drive.google.com/uc?id=18P5YtX6jKnoZTqmZIgZmA_tjU1Huunj-&export=download",
         "video_url_original": "https://drive.google.com/uc?id=18P5YtX6jKnoZTqmZIgZmA_tjU1Huunj-&export=download",
         "report_url": "reports/People of Bhutan - @jeromememe.html",
@@ -43457,8 +43457,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DQuEXMbj8fT/",
       "gdrive_folder": "https://drive.google.com/open?id=1Uooaf1OhLuXKTuY7sWBNkkicMWj6oRGE",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/B24bOpks42E/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/B24bOpks42E/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/People_of_Porto_-_%40jeromememe/img_002_c7376907.webp",
+        "thumb_key": "https://media.fedu.vn/images/People_of_Porto_-_%40jeromememe/img_006_f8001919.webp",
         "video_url": "https://drive.google.com/uc?id=1erAxsaiS3ouCcNMUUGyszDjHiuMbHKy1&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1erAxsaiS3ouCcNMUUGyszDjHiuMbHKy1&export=download",
         "report_url": "reports/People_of_Porto - @jeromememe.html",
@@ -43538,8 +43538,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DQmKgPDEWgJ/",
       "gdrive_folder": "https://drive.google.com/open?id=1NxAGAkjmvehCqXj5Hizp1Dax0xl0xwzR",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/B0r_civnFvA/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/B0r_civnFvA/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/Artisans_of_Venice_-_%40jeromememe/img_002_a927da23.webp",
+        "thumb_key": "https://media.fedu.vn/images/Artisans_of_Venice_-_%40jeromememe/img_006_50edaa56.webp",
         "video_url": "https://drive.google.com/uc?id=1Pn8g6LPPjbtE6Z-oa2z-pKsNeRV9LPrf&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1Pn8g6LPPjbtE6Z-oa2z-pKsNeRV9LPrf&export=download",
         "report_url": "reports/Artisans of Venice - @jeromememe.html",
@@ -43619,8 +43619,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DbGMt3oIaZm/",
       "gdrive_folder": "https://drive.google.com/open?id=1fcbzeZR63fm8KcKRmMieN5PJ-72UcKSS",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/iMm6kkQkLlY/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/iMm6kkQkLlY/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/People_of_Copenhagen_-_%40jeromememe/img_002_c4d4b5a4.webp",
+        "thumb_key": "https://media.fedu.vn/images/People_of_Copenhagen_-_%40jeromememe/img_006_b1f70076.webp",
         "video_url": "https://drive.google.com/uc?id=1_zeb1foHqbDQZ-1cFOA6a4UamvAUJRao&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1_zeb1foHqbDQZ-1cFOA6a4UamvAUJRao&export=download",
         "report_url": "reports/People of Copenhagen - @jeromememe.html",
@@ -43700,8 +43700,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdNq5CxszVl/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/nnkQyPOEmxw/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/nnkQyPOEmxw/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40saigonink_studio_DdNq5CxszVl_Bun_Bo_Hue_Tattoo/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40saigonink_studio_DdNq5CxszVl_Bun_Bo_Hue_Tattoo/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/studio.mp4",
         "video_url_original": "https://media.fedu.vn/videos/studio.mp4",
         "report_url": "reports/IG_@saigonink_studio_DdNq5CxszVl_Bun_Bo_Hue_Tattoo.html",
@@ -43779,8 +43779,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DbF_D2MB6BR/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/gSmooZDDV8s/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/gSmooZDDV8s/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40%E5%B0%BC%E8%8E%ABNemo_%E0%BD%B2%E0%BE%80_%E1%97%A6%E2%86%9E%E2%97%83_DbF_D2MB6BR_Video_by_nemo_ooo/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40%E5%B0%BC%E8%8E%ABNemo_%E0%BD%B2%E0%BE%80_%E1%97%A6%E2%86%9E%E2%97%83_DbF_D2MB6BR_Video_by_nemo_ooo/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/%E0%BD%B2%E0%BE%80.mp4",
         "video_url_original": "https://media.fedu.vn/videos/%E0%BD%B2%E0%BE%80.mp4",
         "report_url": "reports/IG_@尼莫Nemo_ིྀ_ᗦ↞◃_DbF_D2MB6BR_Video_by_nemo_ooo.html",
@@ -43854,8 +43854,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DgzMsIbI1Nt/",
       "gdrive_folder": "https://drive.google.com/open?id=1mFjqBuEq_E5RGF_bmVp8uyVzXCguPhYK",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/F86tx6hm3uI/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/F86tx6hm3uI/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DgzMsIbI1Nt_Good_editing_is_not_always_just_fast_cuts%2C_it/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DgzMsIbI1Nt_Good_editing_is_not_always_just_fast_cuts%2C_it/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/F86tx6hm3uI",
         "video_url_original": "https://media.fedu.vn/videos/F86tx6hm3uI",
         "report_url": "reports/IG_@mridupawasharma_DgzMsIbI1Nt_Good_editing_is_not_always_just_fast_cuts,_it.html",
@@ -43931,8 +43931,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DQ1DeeckxAZ/",
       "gdrive_folder": "https://drive.google.com/open?id=1tuYoWG8IKmY35RcBpA2N89ZiUB20CiBO",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/-xtpDo9JTDM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/-xtpDo9JTDM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DQ1DeeckxAZ_A_bag_that_feels_like_it_knows_where_you%E2%80%99re_h/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DQ1DeeckxAZ_A_bag_that_feels_like_it_knows_where_you%E2%80%99re_h/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DQ1DeeckxAZ.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DQ1DeeckxAZ.mp4",
         "report_url": "reports/IG_@mridupawasharma_DQ1DeeckxAZ_A_bag_that_feels_like_it_knows_where_you’re_h.html",
@@ -44006,8 +44006,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DPjD-CTE0iY/",
       "gdrive_folder": "https://drive.google.com/open?id=1K315XyoIkBwTX0OyYw_smgdpZrBGIx2C",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/ghrtq5V8MPk/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/ghrtq5V8MPk/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DPjD-CTE0iY_Build_an_app_in_minutes_with_%40emergentlabs/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DPjD-CTE0iY_Build_an_app_in_minutes_with_%40emergentlabs/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DPjD-CTE0iY.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DPjD-CTE0iY.mp4",
         "report_url": "reports/IG_@mridupawasharma_DPjD-CTE0iY_Build_an_app_in_minutes_with_@emergentlabs.html",
@@ -44079,8 +44079,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DO-oBZ4kzBA/",
       "gdrive_folder": "https://drive.google.com/open?id=1vD-vPjzz5U9xU3nRsE4YZ9NCzwKh5_Ld",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/IyA-FrkDmh8/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/IyA-FrkDmh8/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DO-oBZ4kzBA_From_a_simple_photo%E2%80%A6_to_a_figurine%E2%80%A6_to_a_vide/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DO-oBZ4kzBA_From_a_simple_photo%E2%80%A6_to_a_figurine%E2%80%A6_to_a_vide/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DO-oBZ4kzBA.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DO-oBZ4kzBA.mp4",
         "report_url": "reports/IG_@mridupawasharma_DO-oBZ4kzBA_From_a_simple_photo…_to_a_figurine…_to_a_vide.html",
@@ -44154,8 +44154,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DNQLGoAyuYM/",
       "gdrive_folder": "https://drive.google.com/open?id=16RlDQzSSDNI2ReO8VzK49bLe-uFpLFYq",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/jI-H8fqZcJk/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/jI-H8fqZcJk/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DNQLGoAyuYM_Comment_%E2%80%9CAPP%E2%80%9D_and_I%E2%80%99ll_send_the_link%21/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DNQLGoAyuYM_Comment_%E2%80%9CAPP%E2%80%9D_and_I%E2%80%99ll_send_the_link%21/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DNQLGoAyuYM.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DNQLGoAyuYM.mp4",
         "report_url": "reports/IG_@mridupawasharma_DNQLGoAyuYM_Comment_“APP”_and_I’ll_send_the_link!.html",
@@ -44225,8 +44225,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DaH_rTUTe14/",
       "gdrive_folder": "https://drive.google.com/open?id=1_urHA0rnETAYG0Wg8jTxh6AhH36Y_mNG",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Ta2ir3OBhCI/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Ta2ir3OBhCI/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DaH_rTUTe14_I%E2%80%99ve_always_been_someone_who_ends_up_taking_w/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DaH_rTUTe14_I%E2%80%99ve_always_been_someone_who_ends_up_taking_w/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=12aG2gXBhizvCoXa3tp1CdGOa-NX4WMDg&export=download",
         "video_url_original": "https://drive.google.com/uc?id=12aG2gXBhizvCoXa3tp1CdGOa-NX4WMDg&export=download",
         "report_url": "reports/IG_@mridupawasharma_DaH_rTUTe14_I’ve_always_been_someone_who_ends_up_taking_w.html",
@@ -44298,8 +44298,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DR3xJ1tE6mM/",
       "gdrive_folder": "https://drive.google.com/open?id=1_TOGsp9oZVATuWPHKvBtYaFEzJZQyfwp",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/ed5Htxw4Ttc/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/ed5Htxw4Ttc/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DR3xJ1tE6mM_One_menswear_brand_that_has_everything_under/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DR3xJ1tE6mM_One_menswear_brand_that_has_everything_under/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DR3xJ1tE6mM.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DR3xJ1tE6mM.mp4",
         "report_url": "reports/IG_@mridupawasharma_DR3xJ1tE6mM_One_menswear_brand_that_has_everything_under.html",
@@ -44371,8 +44371,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DXJvcyqEyoF/",
       "gdrive_folder": "https://drive.google.com/open?id=1rzuDIZCLKQZdpLxA60bCoT6Bt4VDHz2S",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/HCBFDPfizZU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/HCBFDPfizZU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DXJvcyqEyoF_Not_less._Just_better_%29/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DXJvcyqEyoF_Not_less._Just_better_%29/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DXJvcyqEyoF.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DXJvcyqEyoF.mp4",
         "report_url": "reports/IG_@mridupawasharma_DXJvcyqEyoF_Not_less._Just_better_).html",
@@ -44448,8 +44448,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DS17TKwE-Yg/",
       "gdrive_folder": "https://drive.google.com/open?id=1NKtkxNfVsutkcX2ZDvVkKn7ade8VZLQ1",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/Hi4RpQ1E2-g/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/Hi4RpQ1E2-g/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DS17TKwE-Yg_When_your_backpack_goes_from_gym_buddy_to_par/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DS17TKwE-Yg_When_your_backpack_goes_from_gym_buddy_to_par/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DS17TKwE-Yg.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DS17TKwE-Yg.mp4",
         "report_url": "reports/IG_@mridupawasharma_DS17TKwE-Yg_When_your_backpack_goes_from_gym_buddy_to_par.html",
@@ -44521,8 +44521,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DcGbEVFznin/",
       "gdrive_folder": "https://drive.google.com/open?id=1Wf8PPDBQek2_O9Bu8OhJ6sayysne0tja",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/OwXUkepRWyA/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/OwXUkepRWyA/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DcGbEVFznin_Everything_looks_better_in_closeup._Am_I_righ/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DcGbEVFznin_Everything_looks_better_in_closeup._Am_I_righ/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OcPF0zDiPHUkVZtr7ref6wu5cn2thygn&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OcPF0zDiPHUkVZtr7ref6wu5cn2thygn&export=download",
         "report_url": "reports/IG_@mridupawasharma_DcGbEVFznin_Everything_looks_better_in_closeup._Am_I_righ.html",
@@ -44586,8 +44586,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DU7mCyVE4EJ/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/oJKZR5hR4Gs/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/oJKZR5hR4Gs/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DU7mCyVE4EJ_Comment_%E2%80%9CLUTS%E2%80%9D_to_get_these_luts_in_your_DMs/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DU7mCyVE4EJ_Comment_%E2%80%9CLUTS%E2%80%9D_to_get_these_luts_in_your_DMs/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DU7mCyVE4EJ.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DU7mCyVE4EJ.mp4",
         "report_url": "reports/IG_@mridupawasharma_DU7mCyVE4EJ_Comment_“LUTS”_to_get_these_luts_in_your_DMs.html",
@@ -44651,8 +44651,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DaXdrAVzGcc/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/jl3OgHjcn00/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/jl3OgHjcn00/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DaXdrAVzGcc_Some_days_you_don%E2%80%99t_need_more_motivation%2C_you/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DaXdrAVzGcc_Some_days_you_don%E2%80%99t_need_more_motivation%2C_you/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1bZma0YOJB-tb5TUa8-z9Xby4uBmgHH-R&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1bZma0YOJB-tb5TUa8-z9Xby4uBmgHH-R&export=download",
         "report_url": "reports/IG_@mridupawasharma_DaXdrAVzGcc_Some_days_you_don’t_need_more_motivation,_you.html",
@@ -44716,8 +44716,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DbnlAB5Twrw/",
       "gdrive_folder": "",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/c_UQkjulVj8/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/c_UQkjulVj8/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DbnlAB5Twrw_Stop_ruining_your_videos_with_these_3_mistake/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DbnlAB5Twrw_Stop_ruining_your_videos_with_these_3_mistake/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1y0jcaTvJaTCr8eh1roH2K5GXblNolZc7&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1y0jcaTvJaTCr8eh1roH2K5GXblNolZc7&export=download",
         "report_url": "reports/IG_@mridupawasharma_DbnlAB5Twrw_Stop_ruining_your_videos_with_these_3_mistake.html",
@@ -44791,8 +44791,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DV73FCHk1Ej/",
       "gdrive_folder": "https://drive.google.com/open?id=1b8S5DN5qn61KizPDqQ_BR15f2lXQGtT3",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/-GVbbAHSGMA/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/-GVbbAHSGMA/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DV73FCHk1Ej_Some_days_feel_lighter/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DV73FCHk1Ej_Some_days_feel_lighter/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DV73FCHk1Ej.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DV73FCHk1Ej.mp4",
         "report_url": "reports/IG_@mridupawasharma_DV73FCHk1Ej_Some_days_feel_lighter.html",
@@ -44856,8 +44856,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DZcSt_xzqBB/",
       "gdrive_folder": "https://drive.google.com/open?id=1lFaE0N5dKsoWbxQ9oBfeBmYzpFAb_MKo",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/ZKohA2pWW8U/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/ZKohA2pWW8U/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DZcSt_xzqBB_You_just_need_these_3_friends_in_your_life%21/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DZcSt_xzqBB_You_just_need_these_3_friends_in_your_life%21/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DZcSt_xzqBB.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DZcSt_xzqBB.mp4",
         "report_url": "reports/IG_@mridupawasharma_DZcSt_xzqBB_You_just_need_these_3_friends_in_your_life!.html",
@@ -44931,8 +44931,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DYpArQyzs3G/",
       "gdrive_folder": "https://drive.google.com/open?id=19or5wP7UxmRbx8izQBlwFrfymioEmu_A",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/8gI-a_g4sBc/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/8gI-a_g4sBc/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DYpArQyzs3G_Your_phone_videos_are_MEH%E2%80%A6/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DYpArQyzs3G_Your_phone_videos_are_MEH%E2%80%A6/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DYpArQyzs3G.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DYpArQyzs3G.mp4",
         "report_url": "reports/IG_@mridupawasharma_DYpArQyzs3G_Your_phone_videos_are_MEH….html",
@@ -44996,8 +44996,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DW8w1XNE-Ya/",
       "gdrive_folder": "https://drive.google.com/open?id=1oZe_zJJaAZfAfwulGBIISOhBB3tHSpbd",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/A0EVSvW0GyU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/A0EVSvW0GyU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DW8w1XNE-Ya_Important_meeting%E2%80%A6_but_the_match_matters_more/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DW8w1XNE-Ya_Important_meeting%E2%80%A6_but_the_match_matters_more/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DW8w1XNE-Ya.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DW8w1XNE-Ya.mp4",
         "report_url": "reports/IG_@mridupawasharma_DW8w1XNE-Ya_Important_meeting…_but_the_match_matters_more.html",
@@ -45069,8 +45069,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DUaii-skyis/",
       "gdrive_folder": "https://drive.google.com/open?id=1DOx-JdqOrRqjx9qpmziciKKrnvAcjZxT",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/ID3jhWUqm2U/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/ID3jhWUqm2U/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DUaii-skyis_Graded_with_my_Signature_LUTs-_LINK_IN_BIO/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DUaii-skyis_Graded_with_my_Signature_LUTs-_LINK_IN_BIO/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DUaii-skyis.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DUaii-skyis.mp4",
         "report_url": "reports/IG_@mridupawasharma_DUaii-skyis_Graded_with_my_Signature_LUTs-_LINK_IN_BIO.html",
@@ -45140,8 +45140,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DSe7DfDEz9L/",
       "gdrive_folder": "https://drive.google.com/open?id=1b3VNum8ruLHQjRu4jv9yOUjFvbJgvXQK",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/ZguSYQZt-AU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/ZguSYQZt-AU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DSe7DfDEz9L_Everything%E2%80%99s_perfect/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DSe7DfDEz9L_Everything%E2%80%99s_perfect/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DSe7DfDEz9L.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DSe7DfDEz9L.mp4",
         "report_url": "reports/IG_@mridupawasharma_DSe7DfDEz9L_Everything’s_perfect.html",
@@ -45215,8 +45215,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DYEyL_OT1_s/",
       "gdrive_folder": "https://drive.google.com/open?id=1eOJl4nHCycLGQEDA6P7YupehUVWAPnyX",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/I4idKmF6FXY/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/I4idKmF6FXY/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DYEyL_OT1_s_Make_boring_videos_Interesting_%F0%9F%A7%90/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DYEyL_OT1_s_Make_boring_videos_Interesting_%F0%9F%A7%90/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DYEyL_OT1_s.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DYEyL_OT1_s.mp4",
         "report_url": "reports/IG_@mridupawasharma_DYEyL_OT1_s_Make_boring_videos_Interesting_🧐.html",
@@ -45290,8 +45290,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DVYdxPpE7Ji/",
       "gdrive_folder": "https://drive.google.com/open?id=1_jNSF7LWFBhcaSmetM-nXQE6Bms_OSUq",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/IRrUSGTwPks/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/IRrUSGTwPks/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DVYdxPpE7Ji_Make_BORING_videos_INTERESTING%21/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DVYdxPpE7Ji_Make_BORING_videos_INTERESTING%21/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DVYdxPpE7Ji.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DVYdxPpE7Ji.mp4",
         "report_url": "reports/IG_@mridupawasharma_DVYdxPpE7Ji_Make_BORING_videos_INTERESTING!.html",
@@ -45363,8 +45363,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DQbUum4E5Pu/",
       "gdrive_folder": "https://drive.google.com/open?id=1Ciip8DbtuVW-O3KN-JYBPKavFLcRwrRS",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/gjrWNxNMa_4/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/gjrWNxNMa_4/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DQbUum4E5Pu_Don%E2%80%99t_let_storage_limits_stop_your_creativity/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DQbUum4E5Pu_Don%E2%80%99t_let_storage_limits_stop_your_creativity/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DQbUum4E5Pu.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DQbUum4E5Pu.mp4",
         "report_url": "reports/IG_@mridupawasharma_DQbUum4E5Pu_Don’t_let_storage_limits_stop_your_creativity.html",
@@ -45438,8 +45438,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DBDkvXPyeSN/",
       "gdrive_folder": "https://drive.google.com/open?id=1gZH6xx_LYI-wtUhVR2sRLksikMgC4FKi",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/cINojGWTo8k/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/cINojGWTo8k/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DBDkvXPyeSN_If_you_videos_are_boring%2C_try_these_3_sound_d/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DBDkvXPyeSN_If_you_videos_are_boring%2C_try_these_3_sound_d/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DBDkvXPyeSN.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DBDkvXPyeSN.mp4",
         "report_url": "reports/IG_@mridupawasharma_DBDkvXPyeSN_If_you_videos_are_boring,_try_these_3_sound_d.html",
@@ -45511,8 +45511,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DBl0O1RSMtU/",
       "gdrive_folder": "https://drive.google.com/open?id=1T85PjfxU_khZyudbDjlovKzfLfhQLGLd",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/f3UGUevHKHA/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/f3UGUevHKHA/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DBl0O1RSMtU_Stop_thinking_and_start_creating%21/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DBl0O1RSMtU_Stop_thinking_and_start_creating%21/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DBl0O1RSMtU.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DBl0O1RSMtU.mp4",
         "report_url": "reports/IG_@mridupawasharma_DBl0O1RSMtU_Stop_thinking_and_start_creating!.html",
@@ -45586,8 +45586,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DEcQIYAyLRq/",
       "gdrive_folder": "https://drive.google.com/open?id=1PPCFwA7uPl45TtmX6cSo0qaRHDlIAurw",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/LRWRwf_A65U/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/LRWRwf_A65U/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DEcQIYAyLRq_Master_Cinematography_with_just_one_light%21/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DEcQIYAyLRq_Master_Cinematography_with_just_one_light%21/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DEcQIYAyLRq.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DEcQIYAyLRq.mp4",
         "report_url": "reports/IG_@mridupawasharma_DEcQIYAyLRq_Master_Cinematography_with_just_one_light!.html",
@@ -45659,8 +45659,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DHnKt0nxr3E/",
       "gdrive_folder": "https://drive.google.com/open?id=1PE0ZbXNZqD6g0lUiE09u71qef4eEYg_M",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/bSoV6V2O-eU/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/bSoV6V2O-eU/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DHnKt0nxr3E_Get_studio_quality_voiceovers_without_a_mic%21/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DHnKt0nxr3E_Get_studio_quality_voiceovers_without_a_mic%21/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DHnKt0nxr3E.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DHnKt0nxr3E.mp4",
         "report_url": "reports/IG_@mridupawasharma_DHnKt0nxr3E_Get_studio_quality_voiceovers_without_a_mic!.html",
@@ -45734,8 +45734,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DK_9B30RrSD/",
       "gdrive_folder": "https://drive.google.com/open?id=1ID9mpLR-o6EGurype_Hla75duXdq0KjG",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/tV57uMzCTpc/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/tV57uMzCTpc/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DK_9B30RrSD_Three_devices_walk_into_a_bar%E2%80%A6_none_of_them_h/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DK_9B30RrSD_Three_devices_walk_into_a_bar%E2%80%A6_none_of_them_h/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DK_9B30RrSD.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DK_9B30RrSD.mp4",
         "report_url": "reports/IG_@mridupawasharma_DK_9B30RrSD_Three_devices_walk_into_a_bar…_none_of_them_h.html",
@@ -45807,8 +45807,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DEBzJUZyofd/",
       "gdrive_folder": "https://drive.google.com/open?id=19ubqZQqAftPTDOWh5CAPviC-rkvDhcPz",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/GxZq-bJxhJg/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/GxZq-bJxhJg/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DEBzJUZyofd_Get_studio_quality_audio_on_your_phone_with_%40/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DEBzJUZyofd_Get_studio_quality_audio_on_your_phone_with_%40/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DEBzJUZyofd.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DEBzJUZyofd.mp4",
         "report_url": "reports/IG_@mridupawasharma_DEBzJUZyofd_Get_studio_quality_audio_on_your_phone_with_@.html",
@@ -45880,8 +45880,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/C_ZzqHXS914/",
       "gdrive_folder": "https://drive.google.com/open?id=1iyzIhdB5PkqCFvOGGu0XM9iUDye0yYDS",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/0ik2l4FPA8A/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/0ik2l4FPA8A/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_C_ZzqHXS914_How_to_Master_cinematography_alone/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_C_ZzqHXS914_How_to_Master_cinematography_alone/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/C_ZzqHXS914.mp4",
         "video_url_original": "https://media.fedu.vn/videos/C_ZzqHXS914.mp4",
         "report_url": "reports/IG_@mridupawasharma_C_ZzqHXS914_How_to_Master_cinematography_alone.html",
@@ -45957,8 +45957,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DJqXz8pxEh6/",
       "gdrive_folder": "https://drive.google.com/open?id=1cNLO4ZhweJscBbde4nPzAtYfQbvEqnLe",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/WYoeJ4tKtBM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/WYoeJ4tKtBM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DJqXz8pxEh6_%E2%80%9CNo_words._Just_fear%2C_silence%E2%80%A6_and_a_phone_ca/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DJqXz8pxEh6_%E2%80%9CNo_words._Just_fear%2C_silence%E2%80%A6_and_a_phone_ca/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DJqXz8pxEh6.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DJqXz8pxEh6.mp4",
         "report_url": "reports/IG_@mridupawasharma_DJqXz8pxEh6_“No_words._Just_fear,_silence…_and_a_phone_ca.html",
@@ -46032,8 +46032,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/mridupawasharma/",
       "gdrive_folder": "https://drive.google.com/open?id=1hXUDTfqAmwJ3lGlnXb-fISElBM6nV9wK",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/mJ_a7Y0D3RI/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/mJ_a7Y0D3RI/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DLW8fdfRG6w_Carousel_Analysis/slide_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DLW8fdfRG6w_Carousel_Analysis/slide_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1OdaG7XZYuiDZHiQBJFjv_2UGX72heP3c&export=download",
         "report_url": "reports/IG_@mridupawasharma_DLW8fdfRG6w_Carousel_Analysis.html",
@@ -46107,8 +46107,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dd6G0lnI0zj/",
       "gdrive_folder": "https://drive.google.com/open?id=1M2cAoQGHOjfeuB19hg1PobW2kIHwxvSr",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/AYK45S4m7lo/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/AYK45S4m7lo/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_Dd6G0lnI0zj_Shot_my_little_moments_differently_this_time%2C/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_Dd6G0lnI0zj_Shot_my_little_moments_differently_this_time%2C/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/Dd6G0lnI0zj.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Dd6G0lnI0zj.mp4",
         "report_url": "reports/IG_@mridupawasharma_Dd6G0lnI0zj_Shot_my_little_moments_differently_this_time,.html",
@@ -46180,8 +46180,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/local_creator/",
       "gdrive_folder": "https://drive.google.com/open?id=1OgT8n8xTSdX1qfvLNylxJd9YNLKDUrm1",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/xW_7amOXoXM/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/xW_7amOXoXM/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40local_creator_fb_ad_fb_ad/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40local_creator_fb_ad_fb_ad/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/fb_ad.mp4",
         "video_url_original": "https://media.fedu.vn/videos/fb_ad.mp4",
         "report_url": "reports/IG_@local_creator_fb_ad_fb_ad.html",
@@ -46265,8 +46265,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dc0tEcOIdwy/",
       "gdrive_folder": "https://drive.google.com/open?id=1DZ035PNlqRm99CsvIu7yTN6Ci-YRJm38",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/KetLXEHPVZ8/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/KetLXEHPVZ8/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_Dc0tEcOIdwy_4_Cuts_Mastery/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_Dc0tEcOIdwy_4_Cuts_Mastery/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1mX4_oeBi1qkVfnpXCgfCiFSDODtzQI9t&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1mX4_oeBi1qkVfnpXCgfCiFSDODtzQI9t&export=download",
         "report_url": "reports/4 Cuts Mastery - @mridupawasharma.html",
@@ -46342,8 +46342,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DZwO5X6N_MS/",
       "gdrive_folder": "https://drive.google.com/open?id=1LYPp5c8V2Fiz8JEoPaLi9OvAvDSfr8sd",
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40Jade_Sheng_DZwO5X6N_MS_Video_by_jade.got.curious/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Jade_Sheng_DZwO5X6N_MS_Video_by_jade.got.curious/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1Weis8NRnI35HqjxJECvr3wVUgE4HhmHd&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1Weis8NRnI35HqjxJECvr3wVUgE4HhmHd&export=download",
         "report_url": "reports/IG_@Jade_Sheng_DZwO5X6N_MS_Video_by_jade.got.curious.html",
@@ -46495,8 +46495,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dcbn7Bix-X-/",
       "gdrive_folder": "https://drive.google.com/open?id=1bOFljT1EkLxdEgnFAxbosiScsunWa0G4",
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40Caleb_Natale_Dcbn7Bix-X-_Video_by_calebnatale/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Caleb_Natale_Dcbn7Bix-X-_Video_by_calebnatale/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1LmL0QQ0T2R_WeToQTX5Eo6G2j5CJV6wk&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1LmL0QQ0T2R_WeToQTX5Eo6G2j5CJV6wk&export=download",
         "report_url": "reports/IG_@Caleb_Natale_Dcbn7Bix-X-_Video_by_calebnatale.html",
@@ -46579,8 +46579,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Dc-LDGRsCDN/",
       "gdrive_folder": "https://drive.google.com/open?id=1O1c5DsjpV8TGTlSOB-tUalHEfOkSJIcc",
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40allinbcoffee_Dc-LDGRsCDN_allinB_Coffee_Khong_Gian_Quan_Vibe_Thu_Thai_Sai_Gon/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40allinbcoffee_Dc-LDGRsCDN_allinB_Coffee_Khong_Gian_Quan_Vibe_Thu_Thai_Sai_Gon/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=10sk7NNamDYtyjPkby97hZHftu_yode55&export=download",
         "video_url_original": "https://drive.google.com/uc?id=10sk7NNamDYtyjPkby97hZHftu_yode55&export=download",
         "report_url": "reports/allinB_Coffee_Khong_Gian_Quan_Vibe_Thu_Thai_Sai_Gon_-_@allinbcoffee.html",
@@ -46660,8 +46660,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DbgtGKjNcH9/",
       "gdrive_folder": "https://drive.google.com/open?id=1BsfPgoxHhoAQaYe5XCzdciwuCYvJmUSL",
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40jade.got.curious_DbgtGKjNcH9_10_Weeks_Challenge_Storytelling/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40jade.got.curious_DbgtGKjNcH9_10_Weeks_Challenge_Storytelling/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=135oZAIYjwYe-tu-qdUSuqIbB9-FRvxbG&export=download",
         "video_url_original": "https://drive.google.com/uc?id=135oZAIYjwYe-tu-qdUSuqIbB9-FRvxbG&export=download",
         "report_url": "reports/IG_@jade.got.curious_DbgtGKjNcH9_10_Weeks_Challenge_Storytelling.html",
@@ -46735,8 +46735,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/vietmac/",
       "gdrive_folder": "https://drive.google.com/open?id=1LMBSOrcjvikn7AnULasSatqjHtxvgdOJ",
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/Practice_Cinematic_Chay_0904_%40vietmac/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/Practice_Cinematic_Chay_0904_%40vietmac/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1fJ2urdhT_A3ITHrTrDVX5g4JOXJfOCqh&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1fJ2urdhT_A3ITHrTrDVX5g4JOXJfOCqh&export=download",
         "report_url": "reports/Practice_Cinematic_Chay_0904 - @vietmac.html",
@@ -46810,8 +46810,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/vietmac/",
       "gdrive_folder": "https://drive.google.com/open?id=128pX0sxQ_M9JihcI-tS6cK9FVccUPfW-",
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/Practice_Cinematic_Chay_0903_2_%40vietmac/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/Practice_Cinematic_Chay_0903_2_%40vietmac/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1G5zdghHlbDJ_uHU5j7LaNd_Dn8nSWse8&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1G5zdghHlbDJ_uHU5j7LaNd_Dn8nSWse8&export=download",
         "report_url": "reports/Practice_Cinematic_Chay_0903_2 - @vietmac.html",
@@ -46891,8 +46891,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/AnhSacAnh/",
       "gdrive_folder": "https://drive.google.com/open?id=1_ioDKkqC_oJ1-jjBLa8xDZM3e7TDcUky",
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/FB_%40AnhSacAnh_1964049564715249_Thuong_Hieu_Ca_Nhan_Sinh_Loi/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/FB_%40AnhSacAnh_1964049564715249_Thuong_Hieu_Ca_Nhan_Sinh_Loi/shot_17_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1ELH6ltQzTVLb6n8ejxGnHKRU2cgz4kC4&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1ELH6ltQzTVLb6n8ejxGnHKRU2cgz4kC4&export=download",
         "report_url": "reports/Thuong_Hieu_Ca_Nhan_Sinh_Loi_Anh_Sac_Anh.html",
@@ -46966,8 +46966,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/vietmac/",
       "gdrive_folder": "https://drive.google.com/open?id=128pX0sxQ_M9JihcI-tS6cK9FVccUPfW-",
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/Practice_Cinematic_Chay_0903_%40vietmac/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/Practice_Cinematic_Chay_0903_%40vietmac/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1_hsoWbM2PCvOdrJSMOWjGe5rY_-cwB3R&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1_hsoWbM2PCvOdrJSMOWjGe5rY_-cwB3R&export=download",
         "report_url": "reports/Practice_Cinematic_Chay_0903 - @vietmac.html",
@@ -47047,8 +47047,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DF2sOsNyNlY/",
       "gdrive_folder": "https://drive.google.com/open?id=1UGTHreQpGU9sb3DKsn23W_-t6c8bT-Ir",
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DF2sOsNyNlY_3_Hooks_Mastery/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DF2sOsNyNlY_3_Hooks_Mastery/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1U6_gEyq1byLTZN4zO52UY93PQ5gXQLTc&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1U6_gEyq1byLTZN4zO52UY93PQ5gXQLTc&export=download",
         "report_url": "reports/3 Hooks Mastery - @mridupawasharma.html",
@@ -47197,8 +47197,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DWD7Lv4E8N8/",
       "gdrive_folder": "https://drive.google.com/open?id=1sHPE-gdpGbwr-MIpKgIALBzJGPfkJykq",
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40mridupawasharma_DWD7Lv4E8N8_SanDisk_Creator_SSD/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40mridupawasharma_DWD7Lv4E8N8_SanDisk_Creator_SSD/shot_17_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1NPrR3b6eN2TIQzM8MEjFKV2p9WDhACSt&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1NPrR3b6eN2TIQzM8MEjFKV2p9WDhACSt&export=download",
         "report_url": "reports/SanDisk Creator Phone SSD - @mridupawasharma.html",
@@ -47347,8 +47347,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/xnAU8Pazc6A/",
       "gdrive_folder": "https://drive.google.com/open?id=1N0GdLmp9DsYoM70nStwHtkxxs3eopLmc",
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40Startup_TM_xnAU8Pazc6A_Joe_Rogan_Elon_Musk_Podcast/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Startup_TM_xnAU8Pazc6A_Joe_Rogan_Elon_Musk_Podcast/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/xnAU8Pazc6A.mp4",
         "video_url_original": "https://media.fedu.vn/videos/xnAU8Pazc6A.mp4",
         "report_url": "reports/IG_@Startup_TM_xnAU8Pazc6A_Joe_Rogan_Elon_Musk_Podcast.html",
@@ -47422,8 +47422,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/vietmac/",
       "gdrive_folder": "https://drive.google.com/open?id=1rOCjNE-NO57Ohp6MwZKOA51lZZAUbtXM",
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/Practice_Cinematic_2508_%40vietmac/shot_04_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/Practice_Cinematic_2508_%40vietmac/shot_01_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1m13KCL2Fve8tLH2VNjfPogsACSbNuwHQ&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1m13KCL2Fve8tLH2VNjfPogsACSbNuwHQ&export=download",
         "report_url": "reports/Practice_Cinematic_2508 - @vietmac.html",
@@ -47497,8 +47497,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/vietmac/",
       "gdrive_folder": "https://drive.google.com/open?id=17NkfVMp0UTPw2wHC26Bo3Bu9g3LPIyI_",
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/Practice_Cinematic_01_%40vietmac/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/Practice_Cinematic_01_%40vietmac/shot_12_mid.webp",
         "video_url": "https://drive.google.com/uc?id=15synRi3FtHVt9q3tWmFlt6xdxbMHVKaO&export=download",
         "video_url_original": "https://drive.google.com/uc?id=15synRi3FtHVt9q3tWmFlt6xdxbMHVKaO&export=download",
         "report_url": "reports/Practice_Cinematic_01 - @vietmac.html",
@@ -47653,8 +47653,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/Self_Practice/",
       "gdrive_folder": "https://drive.google.com/open?id=1MuKg5h7d2w-hbxyV3ldPnKYBtjOJeVIn",
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/Chay_Bo_Times_City_-_%40Self_Practice/img_001_d3929600.webp",
+        "thumb_key": "https://media.fedu.vn/images/Chay_Bo_Times_City_-_%40Self_Practice/img_003_f4a21091.webp",
         "video_url": "",
         "video_url_original": "",
         "report_url": "reports/Chay_Bo_Times_City - @Self_Practice.html",
@@ -47734,8 +47734,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/thodiahaiduongne/",
       "gdrive_folder": "https://drive.google.com/open?id=1MuKg5h7d2w-hbxyV3ldPnKYBtjOJeVIn",
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/TikTok_%40thodiahaiduongne_7350657143906913544_Mua_Sua_Do_Hai_Duong/shot_01_start.webp",
+        "thumb_key": "https://media.fedu.vn/images/TikTok_%40thodiahaiduongne_7350657143906913544_Mua_Sua_Do_Hai_Duong/shot_01_end.webp",
         "video_url": "https://drive.google.com/uc?id=1HKuUdVsokHvqexx8_nUpxmA6apqh14jl&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1HKuUdVsokHvqexx8_nUpxmA6apqh14jl&export=download",
         "report_url": "reports/Mua Sua Do Hai Duong - @thodiahaiduongne.html",
@@ -47818,8 +47818,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Day_luon_la/",
       "gdrive_folder": "https://drive.google.com/open?id=1MuKg5h7d2w-hbxyV3ldPnKYBtjOJeVIn",
       "media": {
-        "thumb_hook": "https://img.youtube.com/vi/pMB-E7b-Rbg/hqdefault.jpg",
-        "thumb_key": "https://img.youtube.com/vi/pMB-E7b-Rbg/hqdefault.jpg",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40tinanguyen2004_7673468312290037012_Double_Day_lu%C3%B4n_l%C3%A0_d%E1%BB%8Bp_%C4%91%E1%BB%83_kh%C3%A1ch_h%C3%A0ng_l%E1%BB%B1a_%C4%91%C6%B0%E1%BB%A3c/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40tinanguyen2004_7673468312290037012_Double_Day_lu%C3%B4n_l%C3%A0_d%E1%BB%8Bp_%C4%91%E1%BB%83_kh%C3%A1ch_h%C3%A0ng_l%E1%BB%B1a_%C4%91%C6%B0%E1%BB%A3c/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1Hj0neaC578HiiSiI3SwV3Scw7I0VJZJ6&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1Hj0neaC578HiiSiI3SwV3Scw7I0VJZJ6&export=download",
         "report_url": "reports/IG_@tinanguyen2004_7673468312290037012_Double_Day_luôn_là_dịp_để_khách_hàng_lựa_được.html",
@@ -47892,8 +47892,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Da7V4egSQxv/",
       "gdrive_folder": "https://drive.google.com/open?id=1O7r_FX-_nMvpRbYxKWjKyD__lLreBVWp",
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40madisonkjan_Da7V4egSQxv_Vietnam_Travel_Cinematic/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40madisonkjan_Da7V4egSQxv_Vietnam_Travel_Cinematic/shot_02_mid.webp",
         "video_url": "https://media.fedu.vn/videos/The_Next_Station_Is_Vietnam%20-%20@madisonkjan.mp4",
         "video_url_original": "https://media.fedu.vn/videos/The_Next_Station_Is_Vietnam%20-%20@madisonkjan.mp4",
         "report_url": "reports/The_Next_Station_Is_Vietnam - @madisonkjan.html",
@@ -47967,8 +47967,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/kopdinh/",
       "gdrive_folder": "https://drive.google.com/open?id=1G1Lt_WAF1GSuXD4ccXprArfdeovz3Poa",
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/Lat_Cat_Cam_Xuc_-_%40KopDinh/img_001_63c5522e.webp",
+        "thumb_key": "https://media.fedu.vn/images/Lat_Cat_Cam_Xuc_-_%40KopDinh/img_003_b0b34390.webp",
         "video_url": "https://drive.google.com/uc?id=1QxyZkwjUqTMylCT1lVn_LlM8_RfoEr7n&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1QxyZkwjUqTMylCT1lVn_LlM8_RfoEr7n&export=download",
         "report_url": "reports/Lat_Cat_Cam_Xuc - @KopDinh.html",
@@ -48042,8 +48042,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/creator/",
       "gdrive_folder": null,
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/Making_Beginner_Cameras_Look_Cinematic_-_%40by.bennnj/img_001_7dd798e3.webp",
+        "thumb_key": "https://media.fedu.vn/images/Making_Beginner_Cameras_Look_Cinematic_-_%40by.bennnj/img_003_0f92bae8.webp",
         "video_url": "",
         "video_url_original": "",
         "report_url": "reports/Making_Beginner_Cameras_Look_Cinematic - @by.bennnj.html",
@@ -48117,8 +48117,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/local/",
       "gdrive_folder": "https://drive.google.com/open?id=1MuKg5h7d2w-hbxyV3ldPnKYBtjOJeVIn",
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40local_creator_video_video/img_001_64380ecb.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40local_creator_video_video/img_003_0fe2b694.webp",
         "video_url": "https://drive.google.com/uc?id=11TkvYJ21CDe4XyonbPS1SkrqDeB1_cBO&export=download",
         "video_url_original": "https://drive.google.com/uc?id=11TkvYJ21CDe4XyonbPS1SkrqDeB1_cBO&export=download",
         "report_url": "reports/IG_@local_creator_video_video.html",
@@ -48192,8 +48192,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/local/",
       "gdrive_folder": "https://drive.google.com/open?id=1MuKg5h7d2w-hbxyV3ldPnKYBtjOJeVIn",
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40local_creator_video_ig_video_ig/img_001_3c289bad.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40local_creator_video_ig_video_ig/img_003_7c3a7180.webp",
         "video_url": "https://drive.google.com/uc?id=1cLqOrvOeI3h1C-po7nLLggKi9lBVGEvV&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1cLqOrvOeI3h1C-po7nLLggKi9lBVGEvV&export=download",
         "report_url": "reports/IG_@local_creator_video_ig_video_ig.html",
@@ -48273,8 +48273,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/Db0Sn3zvuHP/",
       "gdrive_folder": "https://drive.google.com/open?id=1CwqT1mDdbFvOydj_JaswZ-AOmbJdd_OP",
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/The_Power_of_Composition_-_%40minhmigoi/img_002_4ee0b6c4.webp",
+        "thumb_key": "https://media.fedu.vn/images/The_Power_of_Composition_-_%40minhmigoi/img_006_df195b94.webp",
         "video_url": "https://drive.google.com/uc?id=1m_2U6WEoktEiM4RUoEoKUPUR-apj5kfQ&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1m_2U6WEoktEiM4RUoEoKUPUR-apj5kfQ&export=download",
         "report_url": "reports/The Power of Composition - @minhmigoi.html",
@@ -48354,8 +48354,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DXWKIztktTN/",
       "gdrive_folder": "https://drive.google.com/open?id=1SA3Wev1zigwae5uDoF_a6nzqXa0WpLOj",
       "media": {
-        "thumb_hook": "",
-        "thumb_key": "",
+        "thumb_hook": "https://media.fedu.vn/images/Saigon%2C_Vietnam_-_%40qfroost/img_002_d655a123.webp",
+        "thumb_key": "https://media.fedu.vn/images/Saigon%2C_Vietnam_-_%40qfroost/img_006_43d6f3a5.webp",
         "video_url": "https://drive.google.com/uc?id=12NJ_X2dPgJtbvCnzteCeWBTWh9iBYGsQ&export=download",
         "video_url_original": "https://drive.google.com/uc?id=12NJ_X2dPgJtbvCnzteCeWBTWh9iBYGsQ&export=download",
         "report_url": "reports/Saigon, Vietnam - @qfroost.html",
