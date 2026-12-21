@@ -907,7 +907,8 @@
         allItems = data.items || [];
 
         // Cập nhật số lượng trên các badge tab
-        document.getElementById('badge-all').textContent = allItems.length;
+        // Podcast nằm ở thẻ riêng: thẻ "Tất Cả" chỉ đếm và hiện phần còn lại (gõ tìm thì vẫn ra cả podcast)
+        document.getElementById('badge-all').textContent = allItems.filter(it => it.category !== 'podcasts').length;
         const stats = data.stats || {};
         for (const [k, v] of Object.entries(stats)) {
           const el = document.getElementById(`badge-${k}`);
@@ -966,7 +967,9 @@
         if (currentStatus === 'latest' && (nowSec - (item.mtime || 0) > thirtyDaysSec)) return false;
 
         // Lọc category tab
-        if (currentCategory !== 'all') {
+        if (currentCategory === 'all') {
+          if (!qNorm && item.category === 'podcasts') return false;
+        } else {
           if (currentCategory === 'megaprompts') {
             const isMega = item.category === 'megaprompts' ||
               (item.tags && item.tags.some(t => {
