@@ -297,6 +297,7 @@
     .badge-apps { background: rgba(0, 102, 204, 0.15); color: #0066cc; }
     .badge-landings { background: rgba(245, 158, 11, 0.15); color: #ff9500; }
     .badge-courses { background: rgba(16, 185, 129, 0.15); color: #34c759; }
+    .badge-lamviec { background: rgba(14, 116, 144, 0.15); color: #0e7490; }
     .badge-podcasts { background: rgba(168, 85, 247, 0.15); color: #af52de; }
     .badge-skills { background: rgba(244, 63, 94, 0.15); color: #ff3b30; }
     .badge-storyboards { background: rgba(251, 146, 60, 0.15); color: #ff9500; }
@@ -475,8 +476,8 @@
       .brand-domain { display: none; }
       .nav-hints { display: none; }
       .hero h1 { font-size: 24px; }
-      .pinned-grid { grid-template-columns: 1fr; }
-      .cards-grid { grid-template-columns: 1fr; }
+      .pinned-grid { grid-template-columns: minmax(0, 1fr); }
+      .cards-grid { grid-template-columns: minmax(0, 1fr); }
       .drawer-panel { width: 100vw; }
       
       .status-filter-bar {
@@ -546,7 +547,7 @@
     <section class="hero">
       <div class="hero-badge">⚡ Trung Tâm Điều Hành & Kho Tri Thức Số</div>
       <h1>Cổng Tra Cứu Toàn Bộ Tài Nguyên Số</h1>
-      <p>Gom toàn bộ Web Apps, Landing Pages, Kho Khóa Học, 580+ Podcast Tri Thức, Kịch Bản và AI Skills về một mối duy nhất.</p>
+      <p>Chỉ giữ những trang đang dùng: công cụ, trang bán hàng, bài đang làm và bài giảng. Bài phân tích cũ tra ở <a href="https://kho.fedu.vn" target="_blank" rel="noopener" style="color:var(--cyan)">kho tri thức</a>.</p>
       
 
       <!-- SEARCH BOX -->
@@ -593,16 +594,15 @@
     <!-- CATEGORY TABS -->
     <nav class="tabs-bar" id="tabsBar">
       <div class="tabs-row">
-        <button class="tab-btn active" data-cat="all">🌟 Tất Cả <span class="tab-badge" id="badge-all">0</span></button>
-        <button class="tab-btn" data-cat="megaprompts">📋 Mega Prompts <span class="tab-badge" id="badge-megaprompts">0</span></button>
-        <button class="tab-btn" data-cat="apps">⚡ Web Apps & Tools <span class="tab-badge" id="badge-apps">0</span></button>
-        <button class="tab-btn" data-cat="landings">🚀 Landing Pages & SPAs <span class="tab-badge" id="badge-landings">0</span></button>
+        <button class="tab-btn active" data-cat="all">🌟 Tất cả <span class="tab-badge" id="badge-all">0</span></button>
+        <button class="tab-btn" data-cat="apps">⚡ Công cụ <span class="tab-badge" id="badge-apps">0</span></button>
+        <button class="tab-btn" data-cat="landings">🚀 Trang bán hàng <span class="tab-badge" id="badge-landings">0</span></button>
+        <button class="tab-btn" data-cat="lamviec">🛠️ Đang làm <span class="tab-badge" id="badge-lamviec">0</span></button>
       </div>
       <div class="tabs-row">
-        <button class="tab-btn" data-cat="courses">🎓 Kho Khóa Học <span class="tab-badge" id="badge-courses">0</span></button>
-        <button class="tab-btn" data-cat="podcasts">🎙️ Podcasts K <span class="tab-badge" id="badge-podcasts">0</span></button>
-        <button class="tab-btn" data-cat="skills">🧠 AI Skills Master <span class="tab-badge" id="badge-skills">0</span></button>
-        <button class="tab-btn" data-cat="storyboards">📝 Kịch Bản Storyboards <span class="tab-badge" id="badge-storyboards">0</span></button>
+        <button class="tab-btn" data-cat="courses">🎓 Bài giảng <span class="tab-badge" id="badge-courses">0</span></button>
+        <button class="tab-btn" data-cat="megaprompts">📋 Prompt & kỹ năng <span class="tab-badge" id="badge-megaprompts">0</span></button>
+        <button class="tab-btn" data-cat="podcasts">🎙️ Chưa vào kho <span class="tab-badge" id="badge-podcasts">0</span></button>
       </div>
     </nav>
 
@@ -621,7 +621,7 @@
     <div id="emptyState" class="empty-state" style="display: none;">
       <div class="empty-icon">🔍</div>
       <h3>Không tìm thấy tài nguyên nào phù hợp</h3>
-      <p>Thử tìm với từ khóa khác hoặc bấm nút xóa tìm kiếm.</p>
+      <p>Bài phân tích, podcast cũ đã chuyển hết sang <a href="https://kho.fedu.vn" target="_blank" rel="noopener" style="color:var(--cyan)">kho tri thức</a>, anh tìm bên đó nhé.</p>
     </div>
 
     <!-- LOAD MORE -->
@@ -705,19 +705,13 @@
     }
 
     const DEFAULT_PINNED_IDS = [
-      'app-mau-thiet-ke',
-      'megaprompt-4tang',
-      'app-smarthome',
-      'app-cms',
-      'app-k-hub',
-      'app-course-archive',
-      'app-ytuong',
-      'app-font',
-      'app-scene',
-      'app-brollbank',
-      'landing-ai-hedieuhanh',
-      'landing-typography',
-      'app-hocvien'
+      'app-kho', 'app-kenh', 'app-stu', 'app-kichban', 'app-tim', 'landing-k5',
+      'app-ytuong', 'app-font', 'app-scene', 'app-brollbank', 'app-cms', 'app-hocvien'
+    ];
+    // Danh sách đính mặc định của bản cũ: chỉ dùng để nhận ra mục anh tự đính thêm
+    const OLD_DEFAULT_PINNED_IDS = [
+      'app-mau-thiet-ke', 'megaprompt-4tang', 'app-smarthome', 'app-cms', 'app-k-hub', 'app-course-archive',
+      'app-ytuong', 'app-font', 'app-scene', 'app-brollbank', 'landing-ai-hedieuhanh', 'landing-typography', 'app-hocvien'
     ];
 
     let allItems = [];
@@ -730,19 +724,17 @@
     let currentFilteredList = [];
 
     // LocalStorage Keys
-    const STORAGE_PINNED = 'video_omni_pinned_ids';
+    const STORAGE_PINNED = 'video_omni_pinned_ids_v2';
+    const STORAGE_PINNED_OLD = 'video_omni_pinned_ids';
     const STORAGE_RECENTS = 'video_omni_recent_items';
 
     function getPinnedIds() {
       try {
         const raw = localStorage.getItem(STORAGE_PINNED);
-        if (raw) {
-          const parsed = JSON.parse(raw);
-          if (!parsed.includes('app-mau-thiet-ke')) {
-            parsed.unshift('app-mau-thiet-ke');
-          }
-          return parsed;
-        }
+        if (raw) return JSON.parse(raw);
+        const old = JSON.parse(localStorage.getItem(STORAGE_PINNED_OLD) || '[]');
+        const tuDinh = old.filter(id => !OLD_DEFAULT_PINNED_IDS.includes(id) && !DEFAULT_PINNED_IDS.includes(id));
+        return [...DEFAULT_PINNED_IDS, ...tuDinh];
       } catch (e) {}
       return [...DEFAULT_PINNED_IDS];
     }
@@ -850,14 +842,16 @@
     }
 
     function updateStatusFilterCounts() {
-      const pinnedCount = getPinnedIds().length;
-      const recentCount = getRecentItems().length;
+      const con = new Set(allItems.map(x => x.id));
+      const pinnedCount = getPinnedIds().filter(id => con.has(id)).length;
+      const recentCount = getRecentItems().filter(x => con.has(x.id)).length;
       document.getElementById('count-status-pinned').textContent = pinnedCount;
       document.getElementById('count-status-recent').textContent = recentCount;
     }
 
     function renderRecentSection() {
-      const recents = getRecentItems();
+      const con = new Set(allItems.map(x => x.id));
+      const recents = getRecentItems().filter(x => con.has(x.id));
       if (!recents || recents.length === 0) {
         recentSection.style.display = 'none';
         return;
@@ -954,7 +948,9 @@
     }
 
     function filterItems() {
-      const qNorm = removeVietnameseTones(searchQuery);
+      // Bỏ dấu, coi gạch nối như dấu cách để "voice over" khớp "Voice-Over"
+      const goc = t => removeVietnameseTones(t || '').replace(/[-_\u2010-\u2015]+/g, ' ').replace(/\s+/g, ' ').trim();
+      const qNorm = goc(searchQuery);
       const pinnedIds = new Set(getPinnedIds());
       const recentIds = new Set(getRecentItems().map(x => x.id));
       const nowSec = Date.now() / 1000;
@@ -974,7 +970,7 @@
             const isMega = item.category === 'megaprompts' ||
               (item.tags && item.tags.some(t => {
                 const tn = removeVietnameseTones(t).toLowerCase();
-                return tn.includes('megaprompt') || tn.includes('prompt');
+                return tn.includes('megaprompt');
               }));
             if (!isMega) return false;
           } else if (item.category !== currentCategory) {
@@ -984,10 +980,10 @@
 
         // Lọc search
         if (qNorm) {
-          const titleNorm = removeVietnameseTones(item.title || '');
-          const descNorm = removeVietnameseTones(item.desc || '');
-          const tagsNorm = removeVietnameseTones((item.tags || []).join(' '));
-          const urlNorm = removeVietnameseTones(item.url || '');
+          const titleNorm = goc(item.title || '');
+          const descNorm = goc(item.desc || '');
+          const tagsNorm = goc((item.tags || []).join(' '));
+          const urlNorm = goc(item.url || '');
           if (!titleNorm.includes(qNorm) && !descNorm.includes(qNorm) && !tagsNorm.includes(qNorm) && !urlNorm.includes(qNorm)) {
             return false;
           }
@@ -1018,8 +1014,32 @@
         });
       }
 
+      // Khi gõ tìm: trúng nguyên từ trong tên lên trước, rồi trúng một phần tên, sau cùng mới tới mô tả và nhãn
+      if (qNorm && currentStatus !== 'latest') {
+        const diem = x => {
+          const t = ' ' + goc(x.title).replace(/[^a-z0-9]+/g, ' ') + ' ';
+          return (t.includes(' ' + qNorm + ' ') ? 4 : t.includes(qNorm) ? 2 : 0) + (pinnedIds.has(x.id) ? 1 : 0);
+        };
+        const d = new Map(list.map(x => [x.id, diem(x)]));
+        const thuTu = new Map([...pinnedIds].map((id, i) => [id, i]));
+        const vt = x => thuTu.has(x.id) ? thuTu.get(x.id) : 999;
+        list.sort((a, b) => d.get(b.id) - d.get(a.id) || vt(a) - vt(b) || (b.mtime || 0) - (a.mtime || 0));
+      }
+
       if (window.algoliaResults && window.algoliaResults.length > 0) {
-        list = [...window.algoliaResults, ...list];
+        // Chỉ mục toàn văn còn chứa cả bài cũ: chỉ lấy kết quả có trong danh mục đang dùng,
+        // đưa mục tìm thấy trong nội dung xuống sau mục khớp tên và không lặp lại.
+        const chuan = u => { try { return decodeURIComponent(u || '').replace(/^https?:\/\/(www\.)?/, '').replace(/^vietndj\.github\.io/, 'fedu.vn').replace(/[?#].*$/, '').replace(/\/$/, ''); } catch (e) { return u || ''; } };
+        const theoUrl = new Map(allItems.map(x => [chuan(x.url), x]));
+        const daCo = new Set(list.map(x => x.id));
+        window.algoliaResults.forEach(h => {
+          const x = theoUrl.get(chuan(h.url));
+          if (!x || daCo.has(x.id)) return;
+          if (currentCategory !== 'all' && x.category !== currentCategory) return;
+          if (currentStatus !== 'all') return;
+          daCo.add(x.id);
+          list.push({ ...x, title: h.title, desc: h.desc, isAlgolia: true });
+        });
       }
       return list;
     }
@@ -1151,8 +1171,7 @@
         
         // Xóa khỏi UI
         allItems = allItems.filter(x => x.id !== id);
-        if (window.algoliaResults) window.algoliaResults = window.algoliaResults.filter(x => x.id !== id);
-        render();
+                render();
         
       } catch (err) {
         console.error(err);
@@ -1253,7 +1272,7 @@
           if(!window.algoliaIndex) window.algoliaIndex = window.searchClient.initIndex('omni_hub_index');
           
           window.algoliaIndex.search(searchQuery, { 
-            hitsPerPage: 16, 
+            hitsPerPage: 100, 
             highlightPreTag: '<mark>', 
             highlightPostTag: '</mark>' 
           }).then(({hits}) => {
@@ -1290,6 +1309,7 @@
     clearSearchBtn.addEventListener('click', () => {
       searchInput.value = '';
       searchQuery = '';
+      window.algoliaResults = [];
       clearSearchBtn.style.display = 'none';
       document.body.classList.remove('zen-mode');
       visibleCount = PAGE_CHUNK;
@@ -1327,7 +1347,7 @@
 
     // RESET PINNED DEFAULTS
     resetPinnedBtn.addEventListener('click', () => {
-      if (confirm('Khôi phục 12 công cụ đính mặc định ban đầu?')) {
+      if (confirm('Khôi phục danh sách công cụ đính mặc định?')) {
         savePinnedIds([...DEFAULT_PINNED_IDS]);
         renderPinnedSection();
         updateStatusFilterCounts();
@@ -1375,6 +1395,7 @@
         if (document.activeElement === searchInput) {
           searchInput.value = '';
           searchQuery = '';
+          window.algoliaResults = [];
           document.body.classList.remove('zen-mode');
           clearSearchBtn.style.display = 'none';
           updateUrlParams();
