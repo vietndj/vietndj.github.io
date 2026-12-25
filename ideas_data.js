@@ -3,12 +3,12 @@
  * Do not edit manually. Re-run build_ideas_bank.py to update.
  */
 var FEDU_IDEAS_DATABASE = {
-  "generated_at": "2026-12-19T18:03:01+07:00",
+  "generated_at": "2026-12-25T21:15:12+07:00",
   "total_scene_items": 580,
   "total_unique_ideas": 561,
   "total_active_ideas": 497,
   "total_excluded_ideas": 64,
-  "total_creators": 328,
+  "total_creators": 329,
   "shooting_styles": [
     {
       "id": "walk-and-talk",
@@ -80,8 +80,8 @@ var FEDU_IDEAS_DATABASE = {
     "voice-over": 25,
     "talking-head": 53,
     "storytelling": 54,
-    "dien-anh": 279,
-    "chuyen-canh": 72,
+    "dien-anh": 278,
+    "chuyen-canh": 73,
     "theo-nhip-nhac": 0,
     "bts": 2
   },
@@ -173,10 +173,10 @@ var FEDU_IDEAS_DATABASE = {
     "thoi-trang": 30,
     "am-thuc": 46,
     "du-lich": 72,
-    "cong-nghe": 30,
+    "cong-nghe": 29,
     "kien-truc": 27,
     "the-thao": 6,
-    "ky-thuat-quay": 207,
+    "ky-thuat-quay": 208,
     "ugc": 7
   },
   "x_factors": [
@@ -246,11 +246,11 @@ var FEDU_IDEAS_DATABASE = {
     }
   ],
   "country_stats": {
-    "us_eu": 402,
+    "us_eu": 400,
     "korea": 11,
     "india": 3,
     "japan": 7,
-    "vietnam": 6,
+    "vietnam": 8,
     "asia_other": 28
   },
   "transition_stats": {
@@ -259,8 +259,8 @@ var FEDU_IDEAS_DATABASE = {
     "ad_bot_count": 5
   },
   "deleted_ids": [
-    "IG_@creator_video_Video_video",
-    "video"
+    "video",
+    "IG_@creator_video_Video_video"
   ],
   "creators_hub": [
     {
@@ -690,19 +690,6 @@ var FEDU_IDEAS_DATABASE = {
       ]
     },
     {
-      "handle": "@61580845559993",
-      "name": "61580845559993",
-      "profile_url": "https://www.instagram.com/61580845559993/",
-      "video_count": 3,
-      "top_industry": "Bố cục",
-      "sample_thumb": "https://media.fedu.vn/images/IG_%4061580845559993_1118425904213366_3.7K_views_%C2%B7_26_reactions_C%E1%BA%A7m_s%E1%BA%A3n_ph%E1%BA%A9m_l%C3%AAn_kh/shot_01_mid.webp",
-      "video_ids": [
-        "IG_@61580845559993_1118425904213366_3.7K_views_·_26_reactions_Cầm_sản_phẩm_lên_kh",
-        "IG_@61580845559993_1122709573644424_Facebook",
-        "IG_@61580845559993_2128206841114053_Facebook"
-      ]
-    },
-    {
       "handle": "@aangelazunigaa",
       "name": "Aangelazunigaa",
       "profile_url": "https://www.instagram.com/aangelazunigaa/",
@@ -869,6 +856,18 @@ var FEDU_IDEAS_DATABASE = {
         "IG_@mario.prawira_DcgEuvwx47P_How_to_do_a_before_after_with_a_prop_and_your",
         "IG_@mario.prawira_Ddga_xPq9fE_Jutsu_Transition_Shisha_Version",
         "IG_@mario.prawira_DdXdf-aBCMu_How_to_film_your_solo_travels_in_a_hotel_room"
+      ]
+    },
+    {
+      "handle": "@nguyenducviet",
+      "name": "Nguyễn Đức Việt",
+      "profile_url": "https://www.instagram.com/nguyenducviet/",
+      "video_count": 2,
+      "top_industry": "Bố cục",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%4061580845559993_1118425904213366_3.7K_views_%C2%B7_26_reactions_C%E1%BA%A7m_s%E1%BA%A3n_ph%E1%BA%A9m_l%C3%AAn_kh/shot_01_mid.webp",
+      "video_ids": [
+        "IG_@61580845559993_1118425904213366_3.7K_views_·_26_reactions_Cầm_sản_phẩm_lên_kh",
+        "IG_@61580845559993_2128206841114053_Facebook"
       ]
     },
     {
@@ -2078,6 +2077,17 @@ var FEDU_IDEAS_DATABASE = {
       "sample_thumb": "https://media.fedu.vn/images/IG_%40so.wonish_DfOm26EOI-2_%EC%B9%B4%ED%8E%98_%EC%82%AC%EC%9E%A5_%EC%9D%BC%EC%A3%BC%EC%9D%BC_%EC%B0%A9%EC%9E%A5_%EB%AA%A8%EC%9D%8C.zip/shot_01_mid.webp",
       "video_ids": [
         "IG_@so.wonish_DfOm26EOI-2_카페_사장_일주일_착장_모음.zip"
+      ]
+    },
+    {
+      "handle": "@61580845559993",
+      "name": "61580845559993",
+      "profile_url": "https://www.instagram.com/61580845559993/",
+      "video_count": 1,
+      "top_industry": "Bố cục",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%4061580845559993_1122709573644424_Facebook/shot_01_mid.webp",
+      "video_ids": [
+        "IG_@61580845559993_1122709573644424_Facebook"
       ]
     },
     {
@@ -4098,9 +4108,9 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@61580845559993_1118425904213366_3.7K_views_·_26_reactions_Cầm_sản_phẩm_lên_kh",
       "shortcode": "1118425904213366",
-      "title_vi": "3.7K views · 26 reactions cầm sản phẩm lên kh",
-      "quick_takeaway": "⚡ Sử dụng quy tắc 2s đầu (Visual Hook) để định hình nhịp điệu và không gian trước khi đi vào chi tiết. ➔ Dùng góc cận xen kẽ góc toàn để tạo nhịp co giãn thị giác (Breathe In - Breathe Out) cho người xem.",
-      "key_tech": "Establishing Hook Shot • Close-Up / Macro Detail Shot • Low-key Lighting • High-key Lighting",
+      "title_vi": "Chuyển cảnh cấp cơ bản 70/30: cắt 44 nhịp quay đèn thanh đúng lúc tay đang chuyển động",
+      "quick_takeaway": "Bài mẫu thực hành chuyển cảnh cấp cơ bản (quy tắc 70/30) của Nguyễn Đức Việt với 44 vết cắt trên 45 cảnh quay đèn thanh Ulanzi UA20: vào cảnh ở mốc 30% khi tay đã chuyển động và cắt ra ở mốc 70% trước khi dừng.",
+      "key_tech": "chuyển cảnh, 70/30, cấp cơ bản, Nguyễn Đức Việt",
       "shooting_style": {
         "id": "chuyen-canh",
         "name": "Chuyển Cảnh",
@@ -4110,46 +4120,48 @@ var FEDU_IDEAS_DATABASE = {
       },
       "industries": [
         {
-          "id": "cong-nghe",
-          "name": "Đồ công nghệ",
-          "en_name": "Tech & Gear",
-          "icon": "📱",
-          "badge_color": "purple",
-          "desc": "5 nhịp mở hộp unboxing, review gear máy ảnh & phụ kiện, công nghệ AR/AI Spatial."
+          "id": "ky-thuat-quay",
+          "name": "Bố cục",
+          "en_name": "Filmmaking Mastery",
+          "icon": "🎯",
+          "badge_color": "blue",
+          "desc": "Bóc tách 4 cuts, góc máy điện ảnh, bố cục khung hình, kỹ thuật đánh đèn studio 3 điểm."
         }
       ],
       "x_factors": [],
       "tags": [
-        "Establishing Hook Shot",
-        "Close-Up / Macro Detail Shot",
-        "Low-key Lighting",
-        "High-key Lighting"
+        "chuyển cảnh",
+        "70/30",
+        "cấp cơ bản",
+        "Nguyễn Đức Việt",
+        "Match Cut (cắt nối khớp chuyển động)"
       ],
       "country": {
-        "id": "us_eu",
-        "name": "Âu Mỹ",
-        "en_name": "US & Europe",
-        "flag": "🇺🇸/🇪🇺",
-        "badge_color": "purple"
+        "id": "vietnam",
+        "name": "Việt Nam",
+        "en_name": "Vietnam",
+        "flag": "🇻🇳",
+        "badge_color": "red"
       },
-      "purpose": "Phân tích chuyên sâu ngôn ngữ điện ảnh và nghệ thuật thị giác cho @61580845559993",
+      "purpose": "Mẫu thực hành chuyển cảnh cấp cơ bản (quy tắc 70/30) của Nguyễn Đức Việt",
       "tech_tags": [
-        "Establishing Hook Shot",
-        "Close-Up / Macro Detail Shot",
-        "Low-key Lighting",
-        "High-key Lighting"
+        "chuyển cảnh",
+        "70/30",
+        "cấp cơ bản",
+        "Nguyễn Đức Việt",
+        "Match Cut (cắt nối khớp chuyển động)"
       ],
       "transition_level": null,
       "is_ad_bot": false,
       "fedu_optimization": {},
       "logic_explanation": "Tự động phân loại cấu trúc Chuyển Cảnh (Transition) ngành Công Nghệ & Thiết Bị.",
       "creator": {
-        "raw": "@61580845559993",
-        "name": "61580845559993",
-        "handle": "@61580845559993",
-        "profile_url": "https://www.instagram.com/61580845559993/"
+        "raw": "@nguyenducviet (Nguyễn Đức Việt)",
+        "name": "Nguyễn Đức Việt",
+        "handle": "@nguyenducviet",
+        "profile_url": "https://www.instagram.com/nguyenducviet/"
       },
-      "ig_url": "https://www.instagram.com/61580845559993/",
+      "ig_url": "https://www.instagram.com/nguyenducviet/",
       "gdrive_folder": "https://drive.google.com/open?id=1wx9arJTlpamxKIRz2HIo98p4cJdiK2AQ",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%4061580845559993_1118425904213366_3.7K_views_%C2%B7_26_reactions_C%E1%BA%A7m_s%E1%BA%A3n_ph%E1%BA%A9m_l%C3%AAn_kh/shot_01_mid.webp",
@@ -11156,7 +11168,7 @@ var FEDU_IDEAS_DATABASE = {
       "gdrive_folder": "https://drive.google.com/open?id=11vu3OpH9_OhpFSQw7pG30sKqsN_mjXTA",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%40maxgoldberg_DfAbG-rkch0_maxgoldbergSKYLAR_-_Fated_Flame%40skylarvp_of_c/shot_01_mid.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40maxgoldberg_DfAbG-rkch0_maxgoldbergSKYLAR_-_Fated_Flame%40skylarvp_of_c/shot_01_mid_thumb.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40maxgoldberg_DfAbG-rkch0_maxgoldbergSKYLAR_-_Fated_Flame%40skylarvp_of_c/shot_01_mid.webp",
         "video_url": "https://media.fedu.vn/videos/swec_CEijzE",
         "video_url_original": "https://media.fedu.vn/videos/swec_CEijzE",
         "report_url": "reports/IG_@maxgoldberg_DfAbG-rkch0_maxgoldbergSKYLAR_-_Fated_Flame@skylarvp_of_c.html",
@@ -17167,14 +17179,14 @@ var FEDU_IDEAS_DATABASE = {
       "id": "IG_@61580845559993_2128206841114053_Facebook",
       "shortcode": "2128206841114053",
       "title_vi": "Quay buổi chạy bộ bình minh ngược nắng kết hợp khóa máy tĩnh sau lá",
-      "quick_takeaway": "Chuỗi 13 phân cảnh thực chiến chạy bộ và dạo công viên lúc bình minh của Nguyễn Đức Việt: vào thẳng cảnh lúc đang chạy (mốc 30%), khóa máy tĩnh sau tán cây bắt dòng người lướt qua, ngược nắng bình minh 135° và hạ -0,7 EV tách nền.",
-      "key_tech": "Establishing Hook Shot • Close-Up / Macro Detail Shot • Wide Establishing Shot • Low-key Lighting • Medium Tracking Shot",
+      "quick_takeaway": "Chuỗi 13 phân cảnh chuyển cảnh cấp cơ bản (quy tắc 70/30) chạy bộ và dạo công viên lúc bình minh của Nguyễn Đức Việt: vào thẳng cảnh lúc đang chạy (mốc 30%), cắt ra ở mốc 70% đà bước, khóa máy tĩnh sau tán cây và ngược nắng bình minh.",
+      "key_tech": "chuyển cảnh, 70/30, cấp cơ bản, Nguyễn Đức Việt",
       "shooting_style": {
-        "id": "dien-anh",
-        "name": "Chỉn Chu",
-        "en_name": "Cinematic Mastery",
-        "icon": "🎬",
-        "badge_color": "sky"
+        "id": "chuyen-canh",
+        "name": "Chuyển Cảnh",
+        "en_name": "Transitions & Flow",
+        "icon": "⚡",
+        "badge_color": "rose"
       },
       "industries": [
         {
@@ -17188,46 +17200,38 @@ var FEDU_IDEAS_DATABASE = {
       ],
       "x_factors": [],
       "tags": [
-        "Toàn cảnh (WS: lấy trọn không gian)",
-        "Cận cảnh (CU: quay sát chi tiết)",
-        "Key Light 45° (đèn chính đặt chéo 45 độ)",
-        "Trung cảnh (MS: lấy từ thắt lưng trở lên)",
-        "Bố cục 1/3 & Đường dẫn mắt",
-        "Ánh sáng tự nhiên cửa sổ",
-        "Tiêu Cự 2x 3x",
-        "Khóa Máy Tĩnh",
-        "Tiền Cảnh 3 Lớp"
+        "chuyển cảnh",
+        "70/30",
+        "cấp cơ bản",
+        "Nguyễn Đức Việt",
+        "Match Cut (cắt nối khớp chuyển động)"
       ],
       "country": {
-        "id": "us_eu",
-        "name": "Âu Mỹ",
-        "en_name": "US & Europe",
-        "flag": "🇺🇸/🇪🇺",
-        "badge_color": "purple"
+        "id": "vietnam",
+        "name": "Việt Nam",
+        "en_name": "Vietnam",
+        "flag": "🇻🇳",
+        "badge_color": "red"
       },
-      "purpose": "Phân tích chuyên sâu ngôn ngữ điện ảnh và nghệ thuật thị giác cho @61580845559993",
+      "purpose": "Mẫu thực hành chuyển cảnh cấp cơ bản (quy tắc 70/30) của Nguyễn Đức Việt",
       "tech_tags": [
-        "Bố cục 1/3 & Đường dẫn mắt",
-        "Ánh sáng tự nhiên cửa sổ",
-        "Tiêu Cự 2x 3x",
-        "Khóa Máy Tĩnh",
-        "Tiền Cảnh 3 Lớp",
-        "Toàn cảnh (WS: lấy trọn không gian)",
-        "Cận cảnh (CU: quay sát chi tiết)",
-        "Key Light 45° (đèn chính đặt chéo 45 độ)",
-        "Trung cảnh (MS: lấy từ thắt lưng trở lên)"
+        "chuyển cảnh",
+        "70/30",
+        "cấp cơ bản",
+        "Nguyễn Đức Việt",
+        "Match Cut (cắt nối khớp chuyển động)"
       ],
       "transition_level": null,
       "is_ad_bot": false,
       "fedu_optimization": {},
       "logic_explanation": "Tự động phân loại cấu trúc Chỉn Chu ngành Kỹ Thuật Quay Dựng & Điện Ảnh.",
       "creator": {
-        "raw": "@61580845559993",
-        "name": "61580845559993",
-        "handle": "@61580845559993",
-        "profile_url": "https://www.instagram.com/61580845559993/"
+        "raw": "@nguyenducviet (Nguyễn Đức Việt)",
+        "name": "Nguyễn Đức Việt",
+        "handle": "@nguyenducviet",
+        "profile_url": "https://www.instagram.com/nguyenducviet/"
       },
-      "ig_url": "https://www.instagram.com/61580845559993/",
+      "ig_url": "https://www.instagram.com/nguyenducviet/",
       "gdrive_folder": "https://drive.google.com/open?id=1Zclj2NIjuWcxu0Xt4F2_iKMnnYSUjcEG",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%4061580845559993_2128206841114053_Facebook/shot_01_mid.webp",
@@ -25140,7 +25144,7 @@ var FEDU_IDEAS_DATABASE = {
       "gdrive_folder": "https://drive.google.com/open?id=1jpYV1rRzpuPRMXcYkd1oVjIxfm7pBZFo",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%40ELENA_%F0%9D%97%94%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%81%F0%9D%97%B5%F0%9D%97%B2%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%B0_%F0%9D%97%9C%F0%9D%97%BB%F0%9D%98%80%F0%9D%97%BD%F0%9D%97%B6%F0%9D%97%BF%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%BC%F0%9D%97%BB_%F0%9D%97%9F%F0%9D%97%B6%F0%9D%97%B3%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%81%F0%9D%98%86%F0%9D%97%B9%F0%9D%97%B2_Ddb6rA7NwQd_Video_by_elenabuntushak/shot_01_mid.jpg",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40ELENA_%F0%9D%97%94%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%81%F0%9D%97%B5%F0%9D%97%B2%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%B0_%F0%9D%97%9C%F0%9D%97%BB%F0%9D%98%80%F0%9D%97%BD%F0%9D%97%B6%F0%9D%97%BF%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%BC%F0%9D%97%BB_%F0%9D%97%9F%F0%9D%97%B6%F0%9D%97%B3%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%81%F0%9D%98%86%F0%9D%97%B9%F0%9D%97%B2_Ddb6rA7NwQd_Video_by_elenabuntushak/shot_01_mid.jpg",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40ELENA_%F0%9D%97%94%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%81%F0%9D%97%B5%F0%9D%97%B2%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%B0_%F0%9D%97%9C%F0%9D%97%BB%F0%9D%98%80%F0%9D%97%BD%F0%9D%97%B6%F0%9D%97%BF%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%BC%F0%9D%97%BB_%F0%9D%97%9F%F0%9D%97%B6%F0%9D%97%B3%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%81%F0%9D%98%86%F0%9D%97%B9%F0%9D%97%B2_Ddb6rA7NwQd_Video_by_elenabuntushak/shot_02_mid.jpg",
         "video_url": "https://media.fedu.vn/videos/Ddb6rA7NwQd.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Ddb6rA7NwQd.mp4",
         "report_url": "reports/IG_@ELENA_𝗔𝗲𝘀𝘁𝗵𝗲𝘁𝗶𝗰_𝗜𝗻𝘀𝗽𝗶𝗿𝗮𝘁𝗶𝗼𝗻_𝗟𝗶𝗳𝗲𝘀𝘁𝘆𝗹𝗲_Ddb6rA7NwQd_Video_by_elenabuntushak.html",
@@ -27141,7 +27145,7 @@ var FEDU_IDEAS_DATABASE = {
       "gdrive_folder": "https://drive.google.com/open?id=1W18YrkZwvxirTC_zyeVWOHDyvSWfJzKu",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%40etaemin_DdoooYmq-cd_Get_ready_for_the_shoot/shot_01_mid.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40etaemin_DdoooYmq-cd_Get_ready_for_the_shoot/shot_02_mid_thumb.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40etaemin_DdoooYmq-cd_Get_ready_for_the_shoot/shot_02_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdoooYmq-cd.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdoooYmq-cd.mp4",
         "report_url": "reports/IG_@etaemin_DdoooYmq-cd_Get_ready_for_the_shoot.html",
@@ -28697,8 +28701,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdbCdHFKZsP/",
       "gdrive_folder": "https://drive.google.com/open?id=1TrKEslz5f0-vToucfldVqxVIuHSb19Wp",
       "media": {
-        "thumb_hook": "https://media.fedu.vn/images/IG_%40hena_film_vlog_DcVzQCSP1MR_Healing_Homecoming_Daily_Vlog/shot_01_mid.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40hena_film_vlog_Db-mZWEKECo_4_Cu_May_Sieu_Thi_Ulanzi_MA38_MT85/extracted_shots/shot_03_mid.webp",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40hena_film_vlog_DcVzQCSP1MR_Healing_Homecoming_Daily_Vlog/shot_01_mid_thumb.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40hena_film_vlog_Db-mZWEKECo_4_Cu_May_Sieu_Thi_Ulanzi_MA38_MT85/extracted_shots/shot_03_mid_thumb.webp",
         "video_url": "https://media.fedu.vn/videos/DdbCdHFKZsP.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdbCdHFKZsP.mp4",
         "report_url": "reports/IG_@hena_film_vlog_DdbCdHFKZsP_햇빛_없는_집,_음식_촬영_가능함🤔_제품제공.html",
@@ -29637,7 +29641,7 @@ var FEDU_IDEAS_DATABASE = {
       "gdrive_folder": "https://drive.google.com/open?id=1brLILpFYjHRn6bKUZbfgAS3fxVbdER6D",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%40JAEHYUNG_DdWa3o2zc0w_Video_by__hyungs/shot_01_mid.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40JAEHYUNG_DdWa3o2zc0w_Video_by__hyungs/shot_01_mid_thumb.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40JAEHYUNG_DdWa3o2zc0w_Video_by__hyungs/shot_01_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1cLJn5nqj8aZCrJsYOeoHVv40BGsPzCOl&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1cLJn5nqj8aZCrJsYOeoHVv40BGsPzCOl&export=download",
         "report_url": "reports/IG_@JAEHYUNG_DdWa3o2zc0w_Video_by__hyungs.html",
@@ -29876,7 +29880,7 @@ var FEDU_IDEAS_DATABASE = {
       "gdrive_folder": "https://drive.google.com/open?id=1cnS_6mtlO52naIU-DIE-pRJoiEN8nys8",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%40Five_Oars_Coffee_Roasters_DcxcVGtxjNl_Video_by_focr.sg/shot_01_mid.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40Five_Oars_Coffee_Roasters_DcxcVGtxjNl_Video_by_focr.sg/shot_01_mid_thumb.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Five_Oars_Coffee_Roasters_DcxcVGtxjNl_Video_by_focr.sg/shot_02_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1QpXLSybzXgrShstQexi8sX3JS9oYgQR0&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1QpXLSybzXgrShstQexi8sX3JS9oYgQR0&export=download",
         "report_url": "reports/IG_@Five_Oars_Coffee_Roasters_DcxcVGtxjNl_Video_by_focr.sg.html",
@@ -30858,7 +30862,7 @@ var FEDU_IDEAS_DATABASE = {
       "gdrive_folder": "https://drive.google.com/open?id=1gkuAgqETeupD5LAnmo3D_fF1Vrs6OuVi",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%40%EC%8B%A0_%E1%84%8B%E1%85%B2%E1%84%8B%E1%85%B3%E1%86%AB_yueun_shin_DdQwL3Ahci1_Video_by_yuuxeun/shot_01_mid.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40%EC%8B%A0_%E1%84%8B%E1%85%B2%E1%84%8B%E1%85%B3%E1%86%AB_yueun_shin_DdQwL3Ahci1_Video_by_yuuxeun/shot_03_mid_thumb.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40%EC%8B%A0_%E1%84%8B%E1%85%B2%E1%84%8B%E1%85%B3%E1%86%AB_yueun_shin_DdQwL3Ahci1_Video_by_yuuxeun/shot_03_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1lGJO0xQWVDaI52hP2-Xd1r6tePvGJBOF&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1lGJO0xQWVDaI52hP2-Xd1r6tePvGJBOF&export=download",
         "report_url": "reports/IG_@신_유은_yueun_shin_DdQwL3Ahci1_Video_by_yuuxeun.html",
@@ -30936,7 +30940,7 @@ var FEDU_IDEAS_DATABASE = {
       "gdrive_folder": "https://drive.google.com/open?id=1EK51Jedrou_VlxABkztbqV8V68B_HxKI",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%403413882081_Dcx7pQpS6zs_Video_by_syooaann/shot_01_mid.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%403413882081_Dcx7pQpS6zs_Video_by_syooaann/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%403413882081_Dcx7pQpS6zs_Video_by_syooaann/shot_01_mid_thumb.webp",
         "video_url": "https://drive.google.com/uc?id=1KCkjopt5p3xJCJPcxbeRSBts83Bu56g4&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1KCkjopt5p3xJCJPcxbeRSBts83Bu56g4&export=download",
         "report_url": "reports/IG_@3413882081_Dcx7pQpS6zs_Video_by_syooaann.html",
@@ -43878,9 +43882,9 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@local_creator_1X5yfA11Zug3Hl21qCnHFUbidJ3WB7a3g_1X5yfA11Zug3Hl21qCnHFUbidJ3WB7a3g",
       "shortcode": "IG_@local_creator_1X5yfA11Zug3Hl21qCnHFUbidJ3WB7a3g_1X5yfA11Zug3Hl21qCnHFUbidJ3WB7a3g",
-      "title_vi": "1X5yfa11zug3hl21qcnhfubidj3wb7a3g",
-      "quick_takeaway": "⚡ Sử dụng quy tắc 2s đầu (Visual Hook) để định hình nhịp điệu và không gian trước khi đi vào chi tiết. ➔ Dùng góc cận xen kẽ góc toàn để tạo nhịp co giãn thị giác (Breathe In - Breathe Out) cho người xem.",
-      "key_tech": "Establishing Hook Shot • Close-Up / Macro Detail Shot • Low-key Lighting • Medium Tracking Shot • High-key Lighting",
+      "title_vi": "Chuyển cảnh cấp cơ bản 70/30: cắt 31 nhịp mở chân máy đúng lúc khớp nối đang chuyển động",
+      "quick_takeaway": "Bài mẫu thực hành chuyển cảnh cấp cơ bản (quy tắc 70/30) của Nguyễn Đức Việt với 31 vết cắt trên 32 cảnh quay chân máy Ulanzi MT 44M: nối cảnh toàn hạ chân máy chạm đất với cảnh cận 3 chân đang bung xòe không có frame đứng chờ.",
+      "key_tech": "chuyển cảnh, 70/30, cấp cơ bản, Nguyễn Đức Việt",
       "shooting_style": {
         "id": "chuyen-canh",
         "name": "Chuyển Cảnh",
@@ -43890,48 +43894,48 @@ var FEDU_IDEAS_DATABASE = {
       },
       "industries": [
         {
-          "id": "thuong-hieu",
-          "name": "Xây kênh",
-          "en_name": "Personal Brand",
-          "icon": "💼",
-          "badge_color": "indigo",
-          "desc": "Kịch bản bán khóa học, tâm lý creator trước camera, tư duy làm kênh Solo Creator, coaching."
+          "id": "ky-thuat-quay",
+          "name": "Bố cục",
+          "en_name": "Filmmaking Mastery",
+          "icon": "🎯",
+          "badge_color": "blue",
+          "desc": "Bóc tách 4 cuts, góc máy điện ảnh, bố cục khung hình, kỹ thuật đánh đèn studio 3 điểm."
         }
       ],
       "x_factors": [],
       "tags": [
-        "Establishing Hook Shot",
-        "Close-Up / Macro Detail Shot",
-        "Low-key Lighting",
-        "Medium Tracking Shot",
-        "High-key Lighting"
+        "chuyển cảnh",
+        "70/30",
+        "cấp cơ bản",
+        "Nguyễn Đức Việt",
+        "Match Cut (cắt nối khớp chuyển động)"
       ],
       "country": {
-        "id": "us_eu",
-        "name": "Âu Mỹ",
-        "en_name": "US & Europe",
-        "flag": "🇺🇸/🇪🇺",
-        "badge_color": "purple"
+        "id": "vietnam",
+        "name": "Việt Nam",
+        "en_name": "Vietnam",
+        "flag": "🇻🇳",
+        "badge_color": "red"
       },
-      "purpose": "Phân tích chuyên sâu ngôn ngữ điện ảnh và nghệ thuật thị giác cho @local_creator",
+      "purpose": "Mẫu thực hành chuyển cảnh cấp cơ bản (quy tắc 70/30) của Nguyễn Đức Việt",
       "tech_tags": [
-        "Establishing Hook Shot",
-        "Close-Up / Macro Detail Shot",
-        "Low-key Lighting",
-        "Medium Tracking Shot",
-        "High-key Lighting"
+        "chuyển cảnh",
+        "70/30",
+        "cấp cơ bản",
+        "Nguyễn Đức Việt",
+        "Match Cut (cắt nối khớp chuyển động)"
       ],
       "transition_level": null,
       "is_ad_bot": false,
       "fedu_optimization": {},
       "logic_explanation": "Tự động phân loại cấu trúc Chuyển Cảnh (Transition) ngành Thương Hiệu Cá Nhân & Dịch Vụ.",
       "creator": {
-        "raw": "@local_creator",
-        "name": "Local_Creator",
-        "handle": "@local_creator",
-        "profile_url": "https://www.instagram.com/local_creator/"
+        "raw": "@nguyenducviet (Nguyễn Đức Việt)",
+        "name": "Nguyễn Đức Việt",
+        "handle": "@nguyenducviet",
+        "profile_url": "https://www.instagram.com/nguyenducviet/"
       },
-      "ig_url": "https://www.instagram.com/local_creator/",
+      "ig_url": "https://www.instagram.com/nguyenducviet/",
       "gdrive_folder": "https://drive.google.com/open?id=1tZemqcsyRbiEFRvct4PEf12MnveAwLMl",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%40local_creator_1X5yfA11Zug3Hl21qCnHFUbidJ3WB7a3g_1X5yfA11Zug3Hl21qCnHFUbidJ3WB7a3g/shot_01_mid.webp",

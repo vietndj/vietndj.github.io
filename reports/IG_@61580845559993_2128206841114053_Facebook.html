@@ -1232,7 +1232,7 @@
                 <a href="https://www.facebook.com/reel/2128206841114053" target="_blank" rel="noopener">Quay buổi chạy bộ bình minh ngược nắng kết hợp khóa máy tĩnh sau lá</a>
             </h1>
             <div class="header-meta">
-                <span>Nguồn: <a href="https://www.instagram.com/61580845559993/" target="_blank" class="creator-link">@61580845559993 ↗</a></span>
+                <span>Nguồn: <a href="https://www.facebook.com/profile.php?id=61580845559993" target="_blank" class="creator-link">Nguyễn Đức Việt ↗</a></span>
                 <span class="meta-dot">•</span>
                 <span class="meta-stat">14 cảnh</span>
                 <span class="meta-dot">•</span>
@@ -1957,7 +1957,7 @@
 </div>
 
 <!-- Edit Inline Feature -->
-<button class="edit-fab" onclick="openEditModal()" title="Sửa phân loại">✎</button>
+<button class="edit-fab" id="adminEditFab" style="display:none" onclick="openEditModal()" title="Sửa phân loại">✎</button>
 
 <div id="editModalBackdrop" class="edit-modal-backdrop" onclick="closeEditModal()">
     <div class="edit-modal" onclick="event.stopPropagation()">
@@ -2019,7 +2019,7 @@
 
             <div class="edit-field edit-pw-field">
                 <label>Mật khẩu</label>
-                <input type="password" id="editPassword" value="0070" placeholder="••••" autocomplete="off">
+                <input type="password" id="editPassword" value="" placeholder="••••" autocomplete="off">
             </div>
         </div>
         <div class="edit-modal-footer">
@@ -2320,7 +2320,7 @@ function openEditModal() {
     document.getElementById('editPurpose').value = d.purpose || d.logic_explanation || '';
     document.getElementById('editTakeaway').value = d.quick_takeaway || '';
     var pwEl = document.getElementById('editPassword');
-    if (pwEl && !pwEl.value) pwEl.value = '0070';
+    if (pwEl) pwEl.value = '';
 
     // Reset status
     var st = document.getElementById('editStatus');
@@ -2336,10 +2336,32 @@ function closeEditModal() {
     document.getElementById('editModalBackdrop').classList.remove('open');
 }
 
+function _getReportAdminToken() {
+    try {
+        var kt = JSON.parse(localStorage.getItem('kho_anh_token') || '""') || '';
+        return localStorage.getItem('fedu_admin_token') || kt || '';
+    } catch (_) { return ''; }
+}
+(function _initReportAdminFab() {
+    try {
+        var p = new URLSearchParams(location.search);
+        var isAdm = !!_getReportAdminToken() || localStorage.getItem('fedu_admin_auth') === '1' || p.get('anh') === '1' || p.get('edit') === '1';
+        var fab = document.getElementById('adminEditFab') || document.querySelector('.edit-fab');
+        if (fab) fab.style.display = isAdm ? '' : 'none';
+    } catch (_) {}
+})();
+
 function saveEdit() {
     var btn = document.getElementById('editSaveBtn');
     var st = document.getElementById('editStatus');
-    var pw = document.getElementById('editPassword').value || '0070';
+    var pw = (document.getElementById('editPassword').value || '').trim();
+    var admTok = typeof _getReportAdminToken === 'function' ? _getReportAdminToken() : '';
+    if (!pw && !admTok) {
+        st.className = 'edit-status error';
+        st.textContent = 'Vui lòng nhập mật khẩu quản trị.';
+        st.style.display = 'block';
+        return;
+    }
 
     // Collect values
     var indSel = document.getElementById('editIndustry').value;
@@ -2398,9 +2420,11 @@ function saveEdit() {
         }
     }
 
+    var reqHeaders = { 'Content-Type': 'application/json' };
+    if (typeof admTok !== 'undefined' && admTok) reqHeaders['X-Admin-Token'] = admTok;
     fetch('/api/edit', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: reqHeaders,
         body: payload
     })
     .then(function(res) { return res.json().then(function(data) { return { ok: res.ok, data: data }; }); })
