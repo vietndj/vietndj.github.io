@@ -3,12 +3,12 @@
  * Do not edit manually. Re-run build_ideas_bank.py to update.
  */
 var FEDU_IDEAS_DATABASE = {
-  "generated_at": "2026-12-31T22:21:31+07:00",
-  "total_scene_items": 587,
-  "total_unique_ideas": 568,
-  "total_active_ideas": 504,
+  "generated_at": "2027-01-01T10:16:55+07:00",
+  "total_scene_items": 588,
+  "total_unique_ideas": 569,
+  "total_active_ideas": 505,
   "total_excluded_ideas": 64,
-  "total_creators": 332,
+  "total_creators": 333,
   "shooting_styles": [
     {
       "id": "walk-and-talk",
@@ -83,7 +83,7 @@ var FEDU_IDEAS_DATABASE = {
     "dien-anh": 285,
     "chuyen-canh": 73,
     "theo-nhip-nhac": 0,
-    "bts": 2
+    "bts": 3
   },
   "industries": [
     {
@@ -170,7 +170,7 @@ var FEDU_IDEAS_DATABASE = {
   "industry_stats": {
     "spa-lam-dep": 11,
     "thuong-hieu": 62,
-    "thoi-trang": 30,
+    "thoi-trang": 31,
     "am-thuc": 46,
     "du-lich": 72,
     "cong-nghe": 29,
@@ -246,7 +246,7 @@ var FEDU_IDEAS_DATABASE = {
     }
   ],
   "country_stats": {
-    "us_eu": 407,
+    "us_eu": 408,
     "korea": 11,
     "india": 3,
     "japan": 7,
@@ -1278,6 +1278,17 @@ var FEDU_IDEAS_DATABASE = {
       "video_ids": [
         "IG_@steven.vuu_DaBLA-QJcrk_How_I_Wake_Up_Skit",
         "IG_@steven.vuu_DdM7gO4yD-c_Meta_RayBan_Hero_Cosmetics_Skit"
+      ]
+    },
+    {
+      "handle": "@andyu.official",
+      "name": "Andyu Official",
+      "profile_url": "https://www.instagram.com/andyu.official/",
+      "video_count": 1,
+      "top_industry": "Thời trang",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40andyu.official_DhhwPTWMYGL_%E7%A9%BF%E6%90%AD%E6%98%AF%E8%AA%8D%E7%9C%9F%E7%9A%84%EF%BC%8C%E6%8B%8D%E6%94%9D%E6%98%AF%E5%A5%BD%E7%8E%A9%E7%9A%84%E3%80%82/shot_01_mid.webp",
+      "video_ids": [
+        "IG_@andyu.official_DhhwPTWMYGL_穿搭是認真的，拍攝是好玩的。"
       ]
     },
     {
@@ -4142,6 +4153,85 @@ var FEDU_IDEAS_DATABASE = {
     }
   ],
   "ideas": [
+    {
+      "id": "IG_@andyu.official_DhhwPTWMYGL_穿搭是認真的，拍攝是好玩的。",
+      "shortcode": "DhhwPTWMYGL",
+      "title_vi": "Bài tập chạy máy vòng 360 độ khoe đồ đi bộ",
+      "quick_takeaway": "Video gồm 1 cảnh liền mạch dạng Split-screen (chia đôi màn hình trên dưới), đối chiếu trực tiếp thao tác người quay chạy vòng 360 độ nâng điện thoại từ sát đất lên ngang ngực rồi đi lùi theo mẫu đang bước đi tạo dáng.",
+      "key_tech": "Establishing Hook Shot",
+      "shooting_style": {
+        "id": "bts",
+        "name": "BTS / Setup",
+        "en_name": "Behind The Scenes",
+        "icon": "🎥",
+        "badge_color": "zinc"
+      },
+      "industries": [
+        {
+          "id": "thoi-trang",
+          "name": "Thời trang",
+          "en_name": "Fashion & Style",
+          "icon": "👔",
+          "badge_color": "pink",
+          "desc": "Lookbook biến hóa outfit, mỏ neo món đồ, chuyển động bước chân đổi cảnh, phong cách đường phố."
+        }
+      ],
+      "x_factors": [],
+      "tags": [
+        "Toàn cảnh (WS: lấy trọn không gian)",
+        "khoe phối đồ",
+        "hậu trường quay",
+        "chạy máy vòng tròn",
+        "một cú máy",
+        "chia đôi màn hình"
+      ],
+      "country": {
+        "id": "us_eu",
+        "name": "Âu Mỹ",
+        "en_name": "US & Europe",
+        "flag": "🇺🇸/🇪🇺",
+        "badge_color": "purple"
+      },
+      "purpose": "Chủ shop thời trang học được cách phối hợp 2 người cầm điện thoại quay trọn bộ trang phục từ giày lên áo chỉ trong một lần bấm máy mà không cần cắt ghép nhiều cảnh.",
+      "tech_tags": [
+        "khoe phối đồ",
+        "hậu trường quay",
+        "chạy máy vòng tròn",
+        "một cú máy",
+        "chia đôi màn hình",
+        "Toàn cảnh (WS: lấy trọn không gian)"
+      ],
+      "transition_level": null,
+      "is_ad_bot": false,
+      "fedu_optimization": {},
+      "logic_explanation": "Tự động phân loại cấu trúc Talking Head ngành Kỹ Thuật Quay Dựng & Điện Ảnh.",
+      "creator": {
+        "raw": "@andyu.official",
+        "name": "Andyu Official",
+        "handle": "@andyu.official",
+        "profile_url": "https://www.instagram.com/andyu.official/"
+      },
+      "ig_url": "https://www.instagram.com/reel/DhhwPTWMYGL/",
+      "gdrive_folder": "https://drive.google.com/open?id=1mKB4X7nEnyezMII8wq3mOj3tWv5dNECA",
+      "media": {
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40andyu.official_DhhwPTWMYGL_%E7%A9%BF%E6%90%AD%E6%98%AF%E8%AA%8D%E7%9C%9F%E7%9A%84%EF%BC%8C%E6%8B%8D%E6%94%9D%E6%98%AF%E5%A5%BD%E7%8E%A9%E7%9A%84%E3%80%82/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40andyu.official_DhhwPTWMYGL_%E7%A9%BF%E6%90%AD%E6%98%AF%E8%AA%8D%E7%9C%9F%E7%9A%84%EF%BC%8C%E6%8B%8D%E6%94%9D%E6%98%AF%E5%A5%BD%E7%8E%A9%E7%9A%84%E3%80%82/shot_01_mid.webp",
+        "video_url": "https://media.fedu.vn/videos/NnDdHnDZ2YQ",
+        "video_url_original": "https://media.fedu.vn/videos/NnDdHnDZ2YQ",
+        "report_url": "reports/IG_@andyu.official_DhhwPTWMYGL_穿搭是認真的，拍攝是好玩的。.html",
+        "shots_count": 1,
+        "duration": "12.3s",
+        "youtube_id": "NnDdHnDZ2YQ",
+        "youtube_embed": "https://www.youtube.com/embed/NnDdHnDZ2YQ",
+        "youtube_url": "https://youtu.be/NnDdHnDZ2YQ"
+      },
+      "complexity": {
+        "id": "de",
+        "label": "🟢 Dễ làm theo (3-8 shots)"
+      },
+      "is_personal": false,
+      "is_excluded": false
+    },
     {
       "id": "IG_@joshdiazfilms_Dhi0TBEPphx_A_little_reset_before_2027._Same_me,_just_a_c",
       "shortcode": "Dhi0TBEPphx",
@@ -21098,7 +21188,7 @@ var FEDU_IDEAS_DATABASE = {
       "gdrive_folder": "",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%40medium.lady_DeNRxHJPgse_No_shade_no_shame%2C_please_put_down_your_phone/shot_01_mid.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40medium.lady_DeNRxHJPgse_No_shade_no_shame%2C_please_put_down_your_phone/shot_02_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40medium.lady_DeNRxHJPgse_No_shade_no_shame%2C_please_put_down_your_phone/shot_01_mid.webp",
         "video_url": "https://media.fedu.vn/videos/8oIelIZi_4c",
         "video_url_original": "https://media.fedu.vn/videos/8oIelIZi_4c",
         "report_url": "reports/IG_@medium.lady_DeNRxHJPgse_No_shade_no_shame,_please_put_down_your_phone.html",
@@ -25750,7 +25840,7 @@ var FEDU_IDEAS_DATABASE = {
       "gdrive_folder": "https://drive.google.com/open?id=1jpYV1rRzpuPRMXcYkd1oVjIxfm7pBZFo",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%40ELENA_%F0%9D%97%94%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%81%F0%9D%97%B5%F0%9D%97%B2%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%B0_%F0%9D%97%9C%F0%9D%97%BB%F0%9D%98%80%F0%9D%97%BD%F0%9D%97%B6%F0%9D%97%BF%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%BC%F0%9D%97%BB_%F0%9D%97%9F%F0%9D%97%B6%F0%9D%97%B3%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%81%F0%9D%98%86%F0%9D%97%B9%F0%9D%97%B2_Ddb6rA7NwQd_Video_by_elenabuntushak/shot_01_mid.jpg",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40ELENA_%F0%9D%97%94%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%81%F0%9D%97%B5%F0%9D%97%B2%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%B0_%F0%9D%97%9C%F0%9D%97%BB%F0%9D%98%80%F0%9D%97%BD%F0%9D%97%B6%F0%9D%97%BF%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%BC%F0%9D%97%BB_%F0%9D%97%9F%F0%9D%97%B6%F0%9D%97%B3%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%81%F0%9D%98%86%F0%9D%97%B9%F0%9D%97%B2_Ddb6rA7NwQd_Video_by_elenabuntushak/shot_02_mid.jpg",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40ELENA_%F0%9D%97%94%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%81%F0%9D%97%B5%F0%9D%97%B2%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%B0_%F0%9D%97%9C%F0%9D%97%BB%F0%9D%98%80%F0%9D%97%BD%F0%9D%97%B6%F0%9D%97%BF%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%BC%F0%9D%97%BB_%F0%9D%97%9F%F0%9D%97%B6%F0%9D%97%B3%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%81%F0%9D%98%86%F0%9D%97%B9%F0%9D%97%B2_Ddb6rA7NwQd_Video_by_elenabuntushak/shot_01_mid.jpg",
         "video_url": "https://media.fedu.vn/videos/Ddb6rA7NwQd.mp4",
         "video_url_original": "https://media.fedu.vn/videos/Ddb6rA7NwQd.mp4",
         "report_url": "reports/IG_@ELENA_𝗔𝗲𝘀𝘁𝗵𝗲𝘁𝗶𝗰_𝗜𝗻𝘀𝗽𝗶𝗿𝗮𝘁𝗶𝗼𝗻_𝗟𝗶𝗳𝗲𝘀𝘁𝘆𝗹𝗲_Ddb6rA7NwQd_Video_by_elenabuntushak.html",
@@ -27751,7 +27841,7 @@ var FEDU_IDEAS_DATABASE = {
       "gdrive_folder": "https://drive.google.com/open?id=1W18YrkZwvxirTC_zyeVWOHDyvSWfJzKu",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%40etaemin_DdoooYmq-cd_Get_ready_for_the_shoot/shot_01_mid.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40etaemin_DdoooYmq-cd_Get_ready_for_the_shoot/shot_02_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40etaemin_DdoooYmq-cd_Get_ready_for_the_shoot/shot_01_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdoooYmq-cd.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdoooYmq-cd.mp4",
         "report_url": "reports/IG_@etaemin_DdoooYmq-cd_Get_ready_for_the_shoot.html",
@@ -29307,8 +29397,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdbCdHFKZsP/",
       "gdrive_folder": "https://drive.google.com/open?id=1TrKEslz5f0-vToucfldVqxVIuHSb19Wp",
       "media": {
-        "thumb_hook": "https://media.fedu.vn/images/IG_%40hena_film_vlog_DdlmZczPsCE_%ED%98%BC%EC%9E%90_%EB%A7%8C%EB%93%9C%EB%8A%94%EB%8D%B0_%EC%B4%AC%EC%98%81%EC%9D%80_%EB%88%84%EA%B0%80_%ED%95%98%EB%83%90%EA%B3%A0%EC%9A%94%F0%9F%A4%B7%F0%9F%8F%BB%E2%80%8D%E2%99%80%EF%B8%8F_%EC%A0%9C%ED%92%88%EC%A0%9C%EA%B3%B5/shot_01_mid_thumb.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40hena_film_vlog_DdlmZczPsCE_%ED%98%BC%EC%9E%90_%EB%A7%8C%EB%93%9C%EB%8A%94%EB%8D%B0_%EC%B4%AC%EC%98%81%EC%9D%80_%EB%88%84%EA%B0%80_%ED%95%98%EB%83%90%EA%B3%A0%EC%9A%94%F0%9F%A4%B7%F0%9F%8F%BB%E2%80%8D%E2%99%80%EF%B8%8F_%EC%A0%9C%ED%92%88%EC%A0%9C%EA%B3%B5/shot_03_mid_thumb.webp",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40hena_film_vlog_DcVzQCSP1MR_Healing_Homecoming_Daily_Vlog/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40hena_film_vlog_Db-mZWEKECo_4_Cu_May_Sieu_Thi_Ulanzi_MA38_MT85/extracted_shots/shot_03_mid_thumb.webp",
         "video_url": "https://media.fedu.vn/videos/DdbCdHFKZsP.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdbCdHFKZsP.mp4",
         "report_url": "reports/IG_@hena_film_vlog_DdbCdHFKZsP_햇빛_없는_집,_음식_촬영_가능함🤔_제품제공.html",
@@ -30247,7 +30337,7 @@ var FEDU_IDEAS_DATABASE = {
       "gdrive_folder": "https://drive.google.com/open?id=1brLILpFYjHRn6bKUZbfgAS3fxVbdER6D",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%40JAEHYUNG_DdWa3o2zc0w_Video_by__hyungs/shot_01_mid.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40JAEHYUNG_DdWa3o2zc0w_Video_by__hyungs/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40JAEHYUNG_DdWa3o2zc0w_Video_by__hyungs/shot_01_mid_thumb.webp",
         "video_url": "https://drive.google.com/uc?id=1cLJn5nqj8aZCrJsYOeoHVv40BGsPzCOl&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1cLJn5nqj8aZCrJsYOeoHVv40BGsPzCOl&export=download",
         "report_url": "reports/IG_@JAEHYUNG_DdWa3o2zc0w_Video_by__hyungs.html",
@@ -30486,7 +30576,7 @@ var FEDU_IDEAS_DATABASE = {
       "gdrive_folder": "https://drive.google.com/open?id=1cnS_6mtlO52naIU-DIE-pRJoiEN8nys8",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%40Five_Oars_Coffee_Roasters_DcxcVGtxjNl_Video_by_focr.sg/shot_01_mid.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40Five_Oars_Coffee_Roasters_DcxcVGtxjNl_Video_by_focr.sg/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Five_Oars_Coffee_Roasters_DcxcVGtxjNl_Video_by_focr.sg/shot_02_mid_thumb.webp",
         "video_url": "https://drive.google.com/uc?id=1QpXLSybzXgrShstQexi8sX3JS9oYgQR0&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1QpXLSybzXgrShstQexi8sX3JS9oYgQR0&export=download",
         "report_url": "reports/IG_@Five_Oars_Coffee_Roasters_DcxcVGtxjNl_Video_by_focr.sg.html",
