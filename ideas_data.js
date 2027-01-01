@@ -3,7 +3,7 @@
  * Do not edit manually. Re-run build_ideas_bank.py to update.
  */
 var FEDU_IDEAS_DATABASE = {
-  "generated_at": "2027-01-01T10:37:58+07:00",
+  "generated_at": "2027-01-01T10:42:29+07:00",
   "total_scene_items": 589,
   "total_unique_ideas": 570,
   "total_active_ideas": 506,
@@ -79,9 +79,9 @@ var FEDU_IDEAS_DATABASE = {
     "walk-and-talk": 12,
     "voice-over": 25,
     "talking-head": 53,
-    "storytelling": 54,
+    "storytelling": 55,
     "dien-anh": 286,
-    "chuyen-canh": 73,
+    "chuyen-canh": 72,
     "theo-nhip-nhac": 0,
     "bts": 3
   },
@@ -169,14 +169,14 @@ var FEDU_IDEAS_DATABASE = {
   ],
   "industry_stats": {
     "spa-lam-dep": 11,
-    "thuong-hieu": 62,
+    "thuong-hieu": 63,
     "thoi-trang": 31,
-    "am-thuc": 46,
-    "du-lich": 74,
+    "am-thuc": 47,
+    "du-lich": 75,
     "cong-nghe": 29,
     "kien-truc": 27,
     "the-thao": 6,
-    "ky-thuat-quay": 213,
+    "ky-thuat-quay": 210,
     "ugc": 7
   },
   "x_factors": [
@@ -259,8 +259,8 @@ var FEDU_IDEAS_DATABASE = {
     "ad_bot_count": 5
   },
   "deleted_ids": [
-    "IG_@creator_video_Video_video",
-    "video"
+    "video",
+    "IG_@creator_video_Video_video"
   ],
   "creators_hub": [
     {
@@ -1285,7 +1285,7 @@ var FEDU_IDEAS_DATABASE = {
       "name": "Way2Moon",
       "profile_url": "https://www.instagram.com/way2moon/",
       "video_count": 1,
-      "top_industry": "Bố cục",
+      "top_industry": "Xây kênh",
       "sample_thumb": "https://media.fedu.vn/images/IG_%40way2moon_DhmLD-Rgxz1_Hi_my_name_is_Moon%2C_and_this_is_my_last_video/shot_01_mid.webp",
       "video_ids": [
         "IG_@way2moon_DhmLD-Rgxz1_Hi_my_name_is_Moon,_and_this_is_my_last_video"
@@ -1461,7 +1461,7 @@ var FEDU_IDEAS_DATABASE = {
       "name": "Olioandterra Pastalab",
       "profile_url": "https://www.instagram.com/olioandterra.pastalab/",
       "video_count": 1,
-      "top_industry": "Bố cục",
+      "top_industry": "F&B",
       "sample_thumb": "https://media.fedu.vn/images/IG_%40olioandterra.pastalab_Dea8RxQMHVv_Video_by_olioandterra.pastalab/shot_01_mid.webp",
       "video_ids": [
         "IG_@olioandterra.pastalab_Dea8RxQMHVv_Video_by_olioandterra.pastalab"
@@ -1472,7 +1472,7 @@ var FEDU_IDEAS_DATABASE = {
       "name": "Meliaserenity Camranh",
       "profile_url": "https://www.instagram.com/meliaserenity.camranh/",
       "video_count": 1,
-      "top_industry": "Bố cục",
+      "top_industry": "Du lịch",
       "sample_thumb": "https://media.fedu.vn/images/IG_%40meliaserenity.camranh_DfZoMP3sPhw_Video_by_meliaserenity.camranh/shot_01_mid.webp",
       "video_ids": [
         "IG_@meliaserenity.camranh_DfZoMP3sPhw_Video_by_meliaserenity.camranh"
@@ -4167,29 +4167,33 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@way2moon_DhmLD-Rgxz1_Hi_my_name_is_Moon,_and_this_is_my_last_video",
       "shortcode": "DhmLD-Rgxz1",
-      "title_vi": "Hi my name is moon, and this is my last video",
-      "quick_takeaway": "⚡ Visual Hook Mở Màn: Giữ chân người xem ngay 2 giây đầu bằng nhịp chuyển động mạnh ➔ Cận Cảnh Chi Tiết Cảm Xúc (Close-Up Detail): Tập trung tối đa vào điểm chạm thị giác tinh tế",
+      "title_vi": "Ngồi một góc bàn kể lại hành trình làm kênh",
+      "quick_takeaway": "Video 44 cảnh giữ một góc bàn cố định làm mạch kể, rồi chèn cảnh cũ đúng lúc từng chữ nhắc tới năm, con số và nơi chốn.",
       "key_tech": "Cinematic Lighting, Composition Mastery, Storyboard Rhythm",
       "shooting_style": {
-        "id": "dien-anh",
-        "name": "Chỉn Chu",
-        "en_name": "Cinematic Mastery",
-        "icon": "🎬",
-        "badge_color": "sky"
+        "id": "storytelling",
+        "name": "Kể Chuyện",
+        "en_name": "Storytelling",
+        "icon": "📖",
+        "badge_color": "amber"
       },
       "industries": [
         {
-          "id": "ky-thuat-quay",
-          "name": "Bố cục",
-          "en_name": "Filmmaking Mastery",
-          "icon": "🎯",
-          "badge_color": "blue",
-          "desc": "Bóc tách 4 cuts, góc máy điện ảnh, bố cục khung hình, kỹ thuật đánh đèn studio 3 điểm."
+          "id": "thuong-hieu",
+          "name": "Xây kênh",
+          "en_name": "Personal Brand",
+          "icon": "💼",
+          "badge_color": "indigo",
+          "desc": "Kịch bản bán khóa học, tâm lý creator trước camera, tư duy làm kênh Solo Creator, coaching."
         }
       ],
       "x_factors": [],
       "tags": [
-        "Cinematic Lighting, Composition Mastery, Storyboard Rhythm"
+        "giới thiệu bản thân",
+        "kể hành trình",
+        "chữ hiện từng từ",
+        "chèn cảnh cũ",
+        "nhìn lại một năm"
       ],
       "country": {
         "id": "us_eu",
@@ -4198,9 +4202,13 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Showcase thị giác & Thẩm mỹ",
+      "purpose": "Học viên biết cách quay một góc nói cố định rồi tận dụng clip cũ trong máy để giới thiệu bản thân và chặng đường làm nghề.",
       "tech_tags": [
-        "Cinematic Lighting, Composition Mastery, Storyboard Rhythm"
+        "giới thiệu bản thân",
+        "kể hành trình",
+        "chữ hiện từng từ",
+        "chèn cảnh cũ",
+        "nhìn lại một năm"
       ],
       "transition_level": null,
       "is_ad_bot": false,
@@ -4295,7 +4303,7 @@ var FEDU_IDEAS_DATABASE = {
       "gdrive_folder": "https://drive.google.com/open?id=1mKB4X7nEnyezMII8wq3mOj3tWv5dNECA",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%40andyu.official_DhhwPTWMYGL_%E7%A9%BF%E6%90%AD%E6%98%AF%E8%AA%8D%E7%9C%9F%E7%9A%84%EF%BC%8C%E6%8B%8D%E6%94%9D%E6%98%AF%E5%A5%BD%E7%8E%A9%E7%9A%84%E3%80%82/shot_01_mid.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40andyu.official_DhhwPTWMYGL_%E7%A9%BF%E6%90%AD%E6%98%AF%E8%AA%8D%E7%9C%9F%E7%9A%84%EF%BC%8C%E6%8B%8D%E6%94%9D%E6%98%AF%E5%A5%BD%E7%8E%A9%E7%9A%84%E3%80%82/shot_01_mid_thumb.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40andyu.official_DhhwPTWMYGL_%E7%A9%BF%E6%90%AD%E6%98%AF%E8%AA%8D%E7%9C%9F%E7%9A%84%EF%BC%8C%E6%8B%8D%E6%94%9D%E6%98%AF%E5%A5%BD%E7%8E%A9%E7%9A%84%E3%80%82/shot_01_mid.webp",
         "video_url": "https://media.fedu.vn/videos/NnDdHnDZ2YQ",
         "video_url_original": "https://media.fedu.vn/videos/NnDdHnDZ2YQ",
         "report_url": "reports/IG_@andyu.official_DhhwPTWMYGL_穿搭是認真的，拍攝是好玩的。.html",
@@ -6368,8 +6376,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@100085400665469_3881847855300699_439K_views_·_402_reactions_POV_you_edit_an_en",
       "shortcode": "3881847855300699",
-      "title_vi": "Cách quay giới thiệu app AI kết hợp chia đôi màn hình",
-      "quick_takeaway": "Mẫu video giới thiệu phần mềm AI dựng phim dài 46 giây, dùng khung điện thoại lồng chữ ở 3 giây đầu, chia đôi màn hình demo tính năng và cảnh ghép phân thân minh họa hiệu suất.",
+      "title_vi": "Giới thiệu phần mềm bằng một vấn đề quen thuộc",
+      "quick_takeaway": "Video 21 cảnh nêu nỗi mệt vì dựng phim trước, rồi mới đưa phần mềm ra như lời giải.",
       "key_tech": "Establishing Hook Shot • Low-key Lighting • Close-Up / Macro Detail Shot",
       "shooting_style": {
         "id": "talking-head",
@@ -6398,7 +6406,12 @@ var FEDU_IDEAS_DATABASE = {
         "Nói trực diện (Talking Head)",
         "Hook 2s đầu (cảnh mở màn giữ chân người xem)",
         "Quay màn hình (Screen Record)",
-        "Ghép phân thân (Clone)"
+        "Ghép phân thân (Clone)",
+        "giới thiệu phần mềm",
+        "nói trước máy",
+        "đổi trang phục",
+        "chữ sau đầu",
+        "dựng video"
       ],
       "country": {
         "id": "us_eu",
@@ -6407,8 +6420,13 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Giới thiệu sản phẩm",
+      "purpose": "Học cách giới thiệu sản phẩm theo thứ tự câu gây tò mò, vấn đề của khách, rồi lời giải có hình minh họa.",
       "tech_tags": [
+        "giới thiệu phần mềm",
+        "nói trước máy",
+        "đổi trang phục",
+        "chữ sau đầu",
+        "dựng video",
         "Khung trong khung (Frame in frame)",
         "Chia đôi màn hình (Split-screen)",
         "Nói trực diện (Talking Head)",
@@ -6702,8 +6720,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@olioandterra.pastalab_Dea8RxQMHVv_Video_by_olioandterra.pastalab",
       "shortcode": "Dea8RxQMHVv",
-      "title_vi": "Video by olioandterra.pastalab",
-      "quick_takeaway": "⚡ Sử dụng quy tắc 2s đầu (Visual Hook) để định hình nhịp điệu và không gian trước khi đi vào chi tiết. ➔ Dùng góc cận xen kẽ góc toàn để tạo nhịp co giãn thị giác (Breathe In - Breathe Out) cho người xem.",
+      "title_vi": "Giới thiệu nhà hàng bằng cảnh ngắn và chữ trên hình",
+      "quick_takeaway": "Video 27 cảnh giới thiệu nhà hàng Ý bằng cảnh ngắn, đi từ bàn ăn, không gian quán đến người làm pizza, chữ trên hình thay lời đọc.",
       "key_tech": "Establishing Hook Shot • Close-Up / Macro Detail Shot • Medium Tracking Shot • Low-key Lighting",
       "shooting_style": {
         "id": "dien-anh",
@@ -6714,20 +6732,25 @@ var FEDU_IDEAS_DATABASE = {
       },
       "industries": [
         {
-          "id": "ky-thuat-quay",
-          "name": "Bố cục",
-          "en_name": "Filmmaking Mastery",
-          "icon": "🎯",
-          "badge_color": "blue",
-          "desc": "Bóc tách 4 cuts, góc máy điện ảnh, bố cục khung hình, kỹ thuật đánh đèn studio 3 điểm."
+          "id": "am-thuc",
+          "name": "F&B",
+          "en_name": "Food & Beverage",
+          "icon": "🍜",
+          "badge_color": "amber",
+          "desc": "Nghệ thuật bếp củi, quán cafe hè, hẻm ẩm thực đêm Yokocho, ASMR nấu nướng, đồ uống."
         }
       ],
       "x_factors": [],
       "tags": [
-        "Establishing Hook Shot",
-        "Close-Up / Macro Detail Shot",
-        "Medium Tracking Shot",
-        "Low-key Lighting"
+        "Toàn cảnh (WS: lấy trọn không gian)",
+        "Cận cảnh (CU: quay sát chi tiết)",
+        "Trung cảnh (MS: lấy từ thắt lưng trở lên)",
+        "Key Light 45° (đèn chính đặt chéo 45 độ)",
+        "nhà hàng Ý",
+        "pizza",
+        "không gian quán",
+        "bếp mở",
+        "chữ trên hình"
       ],
       "country": {
         "id": "us_eu",
@@ -6736,12 +6759,17 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Phân tích chuyên sâu ngôn ngữ điện ảnh và nghệ thuật thị giác cho @olioandterra.pastalab",
+      "purpose": "Học viên biết cách chia cảnh giới thiệu quán theo từng ý, mỗi dòng chữ đi cùng vài cảnh chứng minh đúng ý đó.",
       "tech_tags": [
-        "Establishing Hook Shot",
-        "Close-Up / Macro Detail Shot",
-        "Medium Tracking Shot",
-        "Low-key Lighting"
+        "nhà hàng Ý",
+        "pizza",
+        "không gian quán",
+        "bếp mở",
+        "chữ trên hình",
+        "Toàn cảnh (WS: lấy trọn không gian)",
+        "Cận cảnh (CU: quay sát chi tiết)",
+        "Trung cảnh (MS: lấy từ thắt lưng trở lên)",
+        "Key Light 45° (đèn chính đặt chéo 45 độ)"
       ],
       "transition_level": null,
       "is_ad_bot": false,
@@ -6777,31 +6805,36 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@meliaserenity.camranh_DfZoMP3sPhw_Video_by_meliaserenity.camranh",
       "shortcode": "DfZoMP3sPhw",
-      "title_vi": "Video by meliaserenity.camranh",
-      "quick_takeaway": "⚡ Sử dụng quy tắc 2s đầu (Visual Hook) để định hình nhịp điệu và không gian trước khi đi vào chi tiết. ➔ Góc trung là xương sống kể chuyện, hãy thêm chuyển động camera nhẹ để tạo cảm giác điện ảnh sống động.",
+      "title_vi": "Giới thiệu khu nghỉ bằng chuỗi cảnh cắt nhanh",
+      "quick_takeaway": "Video 21 cảnh mở bằng 7 cảnh cắt rất nhanh dưới cùng một dòng chữ, rồi chậm lại để giới thiệu phòng nghỉ.",
       "key_tech": "Establishing Hook Shot • Medium Tracking Shot • Close-Up / Macro Detail Shot",
       "shooting_style": {
-        "id": "chuyen-canh",
-        "name": "Chuyển Cảnh",
-        "en_name": "Transitions & Flow",
-        "icon": "⚡",
-        "badge_color": "rose"
+        "id": "dien-anh",
+        "name": "Chỉn Chu",
+        "en_name": "Cinematic Mastery",
+        "icon": "🎬",
+        "badge_color": "sky"
       },
       "industries": [
         {
-          "id": "ky-thuat-quay",
-          "name": "Bố cục",
-          "en_name": "Filmmaking Mastery",
-          "icon": "🎯",
-          "badge_color": "blue",
-          "desc": "Bóc tách 4 cuts, góc máy điện ảnh, bố cục khung hình, kỹ thuật đánh đèn studio 3 điểm."
+          "id": "du-lich",
+          "name": "Du lịch",
+          "en_name": "Travel & Culture",
+          "icon": "✈️",
+          "badge_color": "sky",
+          "desc": "Du ký khám phá, phong cảnh đại ngàn, chân dung bản địa, ánh sáng tự nhiên phố cổ."
         }
       ],
       "x_factors": [],
       "tags": [
-        "Establishing Hook Shot",
-        "Medium Tracking Shot",
-        "Close-Up / Macro Detail Shot"
+        "Toàn cảnh (WS: lấy trọn không gian)",
+        "Trung cảnh (MS: lấy từ thắt lưng trở lên)",
+        "Cận cảnh (CU: quay sát chi tiết)",
+        "khu nghỉ dưỡng",
+        "cắt nhanh",
+        "cảnh biển",
+        "phòng nghỉ",
+        "chữ trên hình"
       ],
       "country": {
         "id": "us_eu",
@@ -6810,11 +6843,16 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Phân tích chuyên sâu ngôn ngữ điện ảnh và nghệ thuật thị giác cho @meliaserenity.camranh",
+      "purpose": "Học viên biết gom nhiều góc của một địa điểm thành đoạn mở nhanh, rồi dùng chữ ngắn dẫn vào từng phần.",
       "tech_tags": [
-        "Establishing Hook Shot",
-        "Medium Tracking Shot",
-        "Close-Up / Macro Detail Shot"
+        "khu nghỉ dưỡng",
+        "cắt nhanh",
+        "cảnh biển",
+        "phòng nghỉ",
+        "chữ trên hình",
+        "Toàn cảnh (WS: lấy trọn không gian)",
+        "Trung cảnh (MS: lấy từ thắt lưng trở lên)",
+        "Cận cảnh (CU: quay sát chi tiết)"
       ],
       "transition_level": null,
       "is_ad_bot": false,
@@ -29495,8 +29533,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdbCdHFKZsP/",
       "gdrive_folder": "https://drive.google.com/open?id=1TrKEslz5f0-vToucfldVqxVIuHSb19Wp",
       "media": {
-        "thumb_hook": "https://media.fedu.vn/images/IG_%40hena_film_vlog_DdlmZczPsCE_%ED%98%BC%EC%9E%90_%EB%A7%8C%EB%93%9C%EB%8A%94%EB%8D%B0_%EC%B4%AC%EC%98%81%EC%9D%80_%EB%88%84%EA%B0%80_%ED%95%98%EB%83%90%EA%B3%A0%EC%9A%94%F0%9F%A4%B7%F0%9F%8F%BB%E2%80%8D%E2%99%80%EF%B8%8F_%EC%A0%9C%ED%92%88%EC%A0%9C%EA%B3%B5/shot_01_mid_thumb.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40hena_film_vlog_Db-mZWEKECo_4_Cu_May_Sieu_Thi_Ulanzi_MA38_MT85/extracted_shots/shot_03_mid_thumb.webp",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40hena_film_vlog_DY_0KNxvNJa_Unboxing_Cinematic_Flow/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40hena_film_vlog_DcVzQCSP1MR_Healing_Homecoming_Daily_Vlog/shot_03_mid_thumb.webp",
         "video_url": "https://media.fedu.vn/videos/DdbCdHFKZsP.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdbCdHFKZsP.mp4",
         "report_url": "reports/IG_@hena_film_vlog_DdbCdHFKZsP_햇빛_없는_집,_음식_촬영_가능함🤔_제품제공.html",
@@ -30674,7 +30712,7 @@ var FEDU_IDEAS_DATABASE = {
       "gdrive_folder": "https://drive.google.com/open?id=1cnS_6mtlO52naIU-DIE-pRJoiEN8nys8",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%40Five_Oars_Coffee_Roasters_DcxcVGtxjNl_Video_by_focr.sg/shot_01_mid.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40Five_Oars_Coffee_Roasters_DcxcVGtxjNl_Video_by_focr.sg/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Five_Oars_Coffee_Roasters_DcxcVGtxjNl_Video_by_focr.sg/shot_02_mid_thumb.webp",
         "video_url": "https://drive.google.com/uc?id=1QpXLSybzXgrShstQexi8sX3JS9oYgQR0&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1QpXLSybzXgrShstQexi8sX3JS9oYgQR0&export=download",
         "report_url": "reports/IG_@Five_Oars_Coffee_Roasters_DcxcVGtxjNl_Video_by_focr.sg.html",
@@ -30752,7 +30790,7 @@ var FEDU_IDEAS_DATABASE = {
       "gdrive_folder": "https://drive.google.com/open?id=11ygVMIp2N-AbkDYAQ-nfVkRVAqmtcXq0",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%40%EA%B1%B0%EB%B6%81%EC%9D%B4_%EC%86%8C%EC%98%81_Db0tHr8Bs7x_Video_by_slowkoreanvlog/shot_01_mid.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40%EA%B1%B0%EB%B6%81%EC%9D%B4_%EC%86%8C%EC%98%81_Db0tHr8Bs7x_Video_by_slowkoreanvlog/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40%EA%B1%B0%EB%B6%81%EC%9D%B4_%EC%86%8C%EC%98%81_Db0tHr8Bs7x_Video_by_slowkoreanvlog/shot_01_mid_thumb.webp",
         "video_url": "https://drive.google.com/uc?id=1o9gqk252zhKePStPv_M_t6CKvsTGJtXy&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1o9gqk252zhKePStPv_M_t6CKvsTGJtXy&export=download",
         "report_url": "reports/IG_@거북이_소영_Db0tHr8Bs7x_Video_by_slowkoreanvlog.html",
@@ -31734,7 +31772,7 @@ var FEDU_IDEAS_DATABASE = {
       "gdrive_folder": "https://drive.google.com/open?id=1EK51Jedrou_VlxABkztbqV8V68B_HxKI",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%403413882081_Dcx7pQpS6zs_Video_by_syooaann/shot_01_mid.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%403413882081_Dcx7pQpS6zs_Video_by_syooaann/shot_01_mid_thumb.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%403413882081_Dcx7pQpS6zs_Video_by_syooaann/shot_01_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1KCkjopt5p3xJCJPcxbeRSBts83Bu56g4&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1KCkjopt5p3xJCJPcxbeRSBts83Bu56g4&export=download",
         "report_url": "reports/IG_@3413882081_Dcx7pQpS6zs_Video_by_syooaann.html",
