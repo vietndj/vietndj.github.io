@@ -3,7 +3,7 @@
  * Do not edit manually. Re-run build_ideas_bank.py to update.
  */
 var FEDU_IDEAS_DATABASE = {
-  "generated_at": "2027-01-01T10:59:47+07:00",
+  "generated_at": "2027-01-01T11:06:54+07:00",
   "total_scene_items": 590,
   "total_unique_ideas": 571,
   "total_active_ideas": 507,
@@ -77,8 +77,8 @@ var FEDU_IDEAS_DATABASE = {
   ],
   "shooting_style_stats": {
     "walk-and-talk": 12,
-    "voice-over": 23,
-    "talking-head": 56,
+    "voice-over": 22,
+    "talking-head": 57,
     "storytelling": 57,
     "dien-anh": 285,
     "chuyen-canh": 71,
@@ -3156,7 +3156,7 @@ var FEDU_IDEAS_DATABASE = {
       "profile_url": "https://www.instagram.com/yuuxeun/",
       "video_count": 1,
       "top_industry": "Thời trang",
-      "sample_thumb": "https://media.fedu.vn/images/IG_%40%EC%8B%A0_%E1%84%8B%E1%85%B2%E1%84%8B%E1%85%B3%E1%86%AB_yueun_shin_DdQwL3Ahci1_Video_by_yuuxeun/shot_01_mid_thumb_thumb.webp",
+      "sample_thumb": "https://media.fedu.vn/images/IG_%40%EC%8B%A0_%E1%84%8B%E1%85%B2%E1%84%8B%E1%85%B3%E1%86%AB_yueun_shin_DdQwL3Ahci1_Video_by_yuuxeun/shot_01_mid.webp",
       "video_ids": [
         "IG_@신_유은_yueun_shin_DdQwL3Ahci1_Video_by_yuuxeun"
       ]
@@ -7150,15 +7150,15 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@joshdiazfilms_DgfvRcZtL9F_Feels_like_my_everyday_hoodie._Looks_like_I_h",
       "shortcode": "DgfvRcZtL9F",
-      "title_vi": "Thay bộ đồ chỉn chu rồi đi mua cà phê",
-      "quick_takeaway": "Video 20 cảnh giới thiệu từng món đồ trong nhà, cho thấy bộ đồ hoàn chỉnh ở cùng góc máy, rồi đưa bộ đồ ra phố qua chuyến đi mua cà phê.",
+      "title_vi": "Khoe bộ đồ mới qua một buổi đi cà phê",
+      "quick_takeaway": "Video 20 cảnh giới thiệu từng món đồ ở nhà, rồi cho thấy cả bộ đồ trong một chuyến đi cà phê ngày lễ.",
       "key_tech": "Establishing Hook Shot • Close-Up / Macro Detail Shot • Medium Tracking Shot • Low-key Lighting",
       "shooting_style": {
-        "id": "voice-over",
-        "name": "Lồng Tiếng",
-        "en_name": "Voice Over",
-        "icon": "🎙️",
-        "badge_color": "purple"
+        "id": "talking-head",
+        "name": "Nói Trực Diện",
+        "en_name": "Talking Head",
+        "icon": "🗣️",
+        "badge_color": "blue"
       },
       "industries": [
         {
@@ -7180,7 +7180,10 @@ var FEDU_IDEAS_DATABASE = {
         "áo khoác da",
         "cà phê mùa lễ",
         "ống kính mắt cá",
-        "lồng tiếng"
+        "lồng tiếng",
+        "khoe từng món",
+        "cà phê ngày lễ",
+        "dạo phố"
       ],
       "country": {
         "id": "us_eu",
@@ -7189,12 +7192,15 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Học viên biết cách giới thiệu quần áo qua một việc đời thường, xen câu nói trước máy với cảnh cận món đồ và cảnh đi phố.",
+      "purpose": "Học viên biết lồng sản phẩm vào một việc đời thường và xen lời nói trước máy với B-Roll (cảnh minh họa).",
       "tech_tags": [
         "phối đồ nam",
+        "khoe từng món",
+        "cà phê ngày lễ",
+        "ống kính mắt cá",
+        "dạo phố",
         "áo khoác da",
         "cà phê mùa lễ",
-        "ống kính mắt cá",
         "lồng tiếng",
         "Toàn cảnh (WS: lấy trọn không gian)",
         "Cận cảnh (CU: quay sát chi tiết)",
@@ -7397,8 +7403,8 @@ var FEDU_IDEAS_DATABASE = {
     {
       "id": "IG_@61585681904772_2231828057379144_Filmmakers_your_competitive_edge_isn’t_someth",
       "shortcode": "2231828057379144",
-      "title_vi": "Quay video cảm nhận khách hàng thành một câu chuyện",
-      "quick_takeaway": "Video 31 cảnh chỉ ra lỗi khoe thành tích trong video cảm nhận, rồi hướng dẫn đặt khách hàng làm nhân vật chính và để thông điệp công ty ở 10% cuối.",
+      "title_vi": "Quay video khách hàng kể chuyện thay vì khoe công ty",
+      "quick_takeaway": "Video 31 cảnh dạy cách đặt khách hàng làm nhân vật chính và để thông điệp công ty ở 10% cuối, giữ nhịp bằng đổi cỡ cảnh và chữ theo lời.",
       "key_tech": "Establishing Hook Shot • Low-key Lighting • Medium Tracking Shot • Close-Up / Macro Detail Shot • High-key Lighting",
       "shooting_style": {
         "id": "talking-head",
@@ -7432,7 +7438,8 @@ var FEDU_IDEAS_DATABASE = {
         "cảm nhận khách hàng",
         "chữ theo lời",
         "đổi cỡ cảnh",
-        "kể chuyện"
+        "kể chuyện",
+        "video khách hàng"
       ],
       "country": {
         "id": "us_eu",
@@ -7441,13 +7448,14 @@ var FEDU_IDEAS_DATABASE = {
         "flag": "🇺🇸/🇪🇺",
         "badge_color": "purple"
       },
-      "purpose": "Học viên biết tự nói trước máy với nhiều cỡ cảnh, chữ bật theo lời, và biết sắp lại câu chuyện khách hàng trước khi nhắc tới thương hiệu.",
+      "purpose": "Học viên biết sắp lại video cảm nhận khách hàng: kể chuyện của khách trước, nhắc tới công ty sau cùng.",
       "tech_tags": [
+        "video khách hàng",
         "nói trước máy",
-        "cảm nhận khách hàng",
-        "chữ theo lời",
         "đổi cỡ cảnh",
+        "chữ theo lời",
         "kể chuyện",
+        "cảm nhận khách hàng",
         "Nói trực diện (Talking Head)",
         "Cầm tay tự nhiên (Handheld)",
         "Đổi góc máy 35-45° (Multi-Cam A-Roll)",
@@ -12202,7 +12210,7 @@ var FEDU_IDEAS_DATABASE = {
       "gdrive_folder": "https://drive.google.com/open?id=11vu3OpH9_OhpFSQw7pG30sKqsN_mjXTA",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%40maxgoldberg_DfAbG-rkch0_maxgoldbergSKYLAR_-_Fated_Flame%40skylarvp_of_c/shot_01_mid.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40maxgoldberg_DfAbG-rkch0_maxgoldbergSKYLAR_-_Fated_Flame%40skylarvp_of_c/shot_01_mid_thumb.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40maxgoldberg_DfAbG-rkch0_maxgoldbergSKYLAR_-_Fated_Flame%40skylarvp_of_c/shot_02_mid.webp",
         "video_url": "https://media.fedu.vn/videos/swec_CEijzE",
         "video_url_original": "https://media.fedu.vn/videos/swec_CEijzE",
         "report_url": "reports/IG_@maxgoldberg_DfAbG-rkch0_maxgoldbergSKYLAR_-_Fated_Flame@skylarvp_of_c.html",
@@ -21526,7 +21534,7 @@ var FEDU_IDEAS_DATABASE = {
       "gdrive_folder": "",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%40medium.lady_DeNRxHJPgse_No_shade_no_shame%2C_please_put_down_your_phone/shot_01_mid.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40medium.lady_DeNRxHJPgse_No_shade_no_shame%2C_please_put_down_your_phone/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40medium.lady_DeNRxHJPgse_No_shade_no_shame%2C_please_put_down_your_phone/shot_01_mid_thumb_thumb.webp",
         "video_url": "https://media.fedu.vn/videos/8oIelIZi_4c",
         "video_url_original": "https://media.fedu.vn/videos/8oIelIZi_4c",
         "report_url": "reports/IG_@medium.lady_DeNRxHJPgse_No_shade_no_shame,_please_put_down_your_phone.html",
@@ -29735,8 +29743,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdbCdHFKZsP/",
       "gdrive_folder": "https://drive.google.com/open?id=1TrKEslz5f0-vToucfldVqxVIuHSb19Wp",
       "media": {
-        "thumb_hook": "https://media.fedu.vn/images/IG_%40hena_film_vlog_DY_0KNxvNJa_Unboxing_Cinematic_Flow/shot_01_mid_thumb_thumb.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40hena_film_vlog_DY_0KNxvNJa_Unboxing_Cinematic_Flow/shot_03_mid.webp",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40hena_film_vlog_DY_0KNxvNJa_Unboxing_Cinematic_Flow/shot_01_mid_thumb.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40hena_film_vlog_DcVzQCSP1MR_Healing_Homecoming_Daily_Vlog/shot_03_mid.webp",
         "video_url": "https://media.fedu.vn/videos/DdbCdHFKZsP.mp4",
         "video_url_original": "https://media.fedu.vn/videos/DdbCdHFKZsP.mp4",
         "report_url": "reports/IG_@hena_film_vlog_DdbCdHFKZsP_햇빛_없는_집,_음식_촬영_가능함🤔_제품제공.html",
@@ -30914,7 +30922,7 @@ var FEDU_IDEAS_DATABASE = {
       "gdrive_folder": "https://drive.google.com/open?id=1cnS_6mtlO52naIU-DIE-pRJoiEN8nys8",
       "media": {
         "thumb_hook": "https://media.fedu.vn/images/IG_%40Five_Oars_Coffee_Roasters_DcxcVGtxjNl_Video_by_focr.sg/shot_01_mid.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40Five_Oars_Coffee_Roasters_DcxcVGtxjNl_Video_by_focr.sg/shot_02_mid_thumb.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40Five_Oars_Coffee_Roasters_DcxcVGtxjNl_Video_by_focr.sg/shot_02_mid.webp",
         "video_url": "https://drive.google.com/uc?id=1QpXLSybzXgrShstQexi8sX3JS9oYgQR0&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1QpXLSybzXgrShstQexi8sX3JS9oYgQR0&export=download",
         "report_url": "reports/IG_@Five_Oars_Coffee_Roasters_DcxcVGtxjNl_Video_by_focr.sg.html",
@@ -31895,8 +31903,8 @@ var FEDU_IDEAS_DATABASE = {
       "ig_url": "https://www.instagram.com/reel/DdQwL3Ahci1/",
       "gdrive_folder": "https://drive.google.com/open?id=1gkuAgqETeupD5LAnmo3D_fF1Vrs6OuVi",
       "media": {
-        "thumb_hook": "https://media.fedu.vn/images/IG_%40%EC%8B%A0_%E1%84%8B%E1%85%B2%E1%84%8B%E1%85%B3%E1%86%AB_yueun_shin_DdQwL3Ahci1_Video_by_yuuxeun/shot_01_mid_thumb_thumb.webp",
-        "thumb_key": "https://media.fedu.vn/images/IG_%40%EC%8B%A0_%E1%84%8B%E1%85%B2%E1%84%8B%E1%85%B3%E1%86%AB_yueun_shin_DdQwL3Ahci1_Video_by_yuuxeun/shot_03_mid.webp",
+        "thumb_hook": "https://media.fedu.vn/images/IG_%40%EC%8B%A0_%E1%84%8B%E1%85%B2%E1%84%8B%E1%85%B3%E1%86%AB_yueun_shin_DdQwL3Ahci1_Video_by_yuuxeun/shot_01_mid.webp",
+        "thumb_key": "https://media.fedu.vn/images/IG_%40%EC%8B%A0_%E1%84%8B%E1%85%B2%E1%84%8B%E1%85%B3%E1%86%AB_yueun_shin_DdQwL3Ahci1_Video_by_yuuxeun/shot_03_mid_thumb_thumb.webp",
         "video_url": "https://drive.google.com/uc?id=1lGJO0xQWVDaI52hP2-Xd1r6tePvGJBOF&export=download",
         "video_url_original": "https://drive.google.com/uc?id=1lGJO0xQWVDaI52hP2-Xd1r6tePvGJBOF&export=download",
         "report_url": "reports/IG_@신_유은_yueun_shin_DdQwL3Ahci1_Video_by_yuuxeun.html",
